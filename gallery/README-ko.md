@@ -41,3 +41,41 @@
 - 레시피 `editorial-cover-v1` · 왼쪽 절반을 제목용으로 비워 두고 오른쪽에 큰 형태를 겹칩니다. 출력 이미지에는 글자를 넣지 않습니다.
 - 제작 출처 · 저장소에서 직접 작성한 SVG
 - 재사용 범위 · 프로젝트 내 스타일 비교용 예시
+
+### 페르소나 캐릭터 상황
+
+#### Persona Coding on Stool (S01)
+
+<img src="assets/persona-coding-stool-v1.png" width="360" alt="둥근 안경, 목넥 니트, 테이퍼드 바지, 단정한 스니커즈 차림의 무이목구비 남자 개발자가 오픈 스툴에 앉아 노트북으로 코딩하는 #193747 세선 일러스트입니다.">
+
+- 이미지 파일 · [persona-coding-stool-v1.png](assets/persona-coding-stool-v1.png) · 1024 × 1024 px
+- 팔레트 Profile Light (`profile-light-v1`) · background `#FFFFFF` · surface `#F3F6F7` · ink `#193747` · accent `#680C2C` · accent-tint `#FBE1E9`
+- 스타일 Faceless Fineline (`faceless-fineline-v1`) · 5.5-6등신 무이목구비 세선 캐릭커쳐, 균일한 #193747 잉크 외곽선, 안경과 여백 유지, 작업물에만 선택적 #680C2C 강조선
+- 피할 표현 · 이목구비(눈·눈썹·코·입), 인물 면 채색, 음영, 해칭, 굵은 만화 윤곽선, 이미지 안 문구
+- 레시피 `persona-spot-v1` · 머리부터 단정한 신발까지 전신이 보이는 5.5-6등신 무이목구비 개발자 인물을 충분한 흰 여백 중앙에 배치합니다. 인물은 #193747 선으로 두고 강조가 필요한 작업물 선에만 #680C2C를 씁니다.
+- 제작 출처 · gemini-nano-banana-3로 생성 후 이목구비 제거 및 #FFFFFF 배경 정규화 편집
+- 재사용 범위 · jyje 개인 프로젝트용 비교 샘플
+
+#### Persona Sketching on Tablet (S02)
+
+<img src="assets/persona-design-tablet-v1.png" width="360" alt="얇은 사각 안경, 오픈 노칼라 재킷, 일자 바지, 더비 슈즈 차림의 무이목구비 남자 개발자가 태블릿과 스타일러스를 들고 서 있는 #193747 세선 일러스트입니다.">
+
+- 이미지 파일 · [persona-design-tablet-v1.png](assets/persona-design-tablet-v1.png) · 1024 × 1024 px
+- 팔레트 Profile Light (`profile-light-v1`) · background `#FFFFFF` · surface `#F3F6F7` · ink `#193747` · accent `#680C2C` · accent-tint `#FBE1E9`
+- 스타일 Faceless Fineline (`faceless-fineline-v1`) · 5.5-6등신 무이목구비 세선 캐릭커쳐, 균일한 #193747 잉크 외곽선, 안경과 여백 유지, 작업물에만 선택적 #680C2C 강조선
+- 피할 표현 · 이목구비(눈·눈썹·코·입), 인물 면 채색, 음영, 해칭, 굵은 만화 윤곽선, 이미지 안 문구
+- 레시피 `persona-spot-v1` · 머리부터 단정한 신발까지 전신이 보이는 5.5-6등신 무이목구비 개발자 인물을 충분한 흰 여백 중앙에 배치합니다. 인물은 #193747 선으로 두고 강조가 필요한 작업물 선에만 #680C2C를 씁니다.
+- 제작 출처 · gemini-nano-banana-3로 생성 후 이목구비 제거 및 #FFFFFF 배경 정규화 편집
+- 재사용 범위 · jyje 개인 프로젝트용 비교 샘플
+
+#### Persona Connecting Nodes (S03)
+
+<img src="assets/persona-build-nodes-v1.png" width="360" alt="안경, 캐주얼 블레이저, 일자 바지, 더비 슈즈 차림의 무이목구비 남자 개발자가 #193747 세선으로 그려지고 손에 든 큐브와 점선 네트워크 노드만 #680C2C 강조선으로 표현된 일러스트입니다.">
+
+- 이미지 파일 · [persona-build-nodes-v1.png](assets/persona-build-nodes-v1.png) · 1024 × 1024 px
+- 팔레트 Profile Light (`profile-light-v1`) · background `#FFFFFF` · surface `#F3F6F7` · ink `#193747` · accent `#680C2C` · accent-tint `#FBE1E9`
+- 스타일 Faceless Fineline (`faceless-fineline-v1`) · 5.5-6등신 무이목구비 세선 캐릭커쳐, 균일한 #193747 잉크 외곽선, 안경과 여백 유지, 작업물에만 선택적 #680C2C 강조선
+- 피할 표현 · 이목구비(눈·눈썹·코·입), 인물 면 채색, 음영, 해칭, 굵은 만화 윤곽선, 이미지 안 문구
+- 레시피 `persona-spot-v1` · 머리부터 단정한 신발까지 전신이 보이는 5.5-6등신 무이목구비 개발자 인물을 충분한 흰 여백 중앙에 배치합니다. 인물은 #193747 선으로 두고 강조가 필요한 작업물 선에만 #680C2C를 씁니다.
+- 제작 출처 · gemini-nano-banana-3로 생성 후 이목구비 제거, 5.8등신 머리 비율 보정 및 #FFFFFF 배경 정규화 편집
+- 재사용 범위 · jyje 개인 프로젝트용 비교 샘플

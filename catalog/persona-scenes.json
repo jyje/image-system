@@ -1,0 +1,433 @@
+{
+  "version": "persona-system-v1",
+  "character": {
+    "baselineAsset": "persona-coding-stool-v1",
+    "style": "faceless-fineline-v1",
+    "defaultRecipe": "persona-spot-v1",
+    "wideRecipe": "persona-card-v1",
+    "proportions": "5.5-6 heads, full-body head-to-shoes visible",
+    "head": "Faceless blank face (no eyes, eyebrows, nose, or mouth) with clean ear contour, soft side-parted short hair (open white interior), and thin glasses",
+    "wardrobe": {
+      "baseline": "Neat mock-neck knit sweater, neatly pressed tapered trousers, plain minimalist sneakers",
+      "outerwearVariants": [
+        "Open collarless chore jacket over crewneck tee, straight trousers, minimal derby shoes",
+        "Casual tailored blazer over crewneck tee, straight trousers, minimal derby shoes"
+      ]
+    },
+    "paletteMapping": {
+      "light": {
+        "palette": "profile-light-v1",
+        "background": "#FFFFFF",
+        "surface": "#F3F6F7",
+        "ink": "#193747",
+        "accent": "#680C2C",
+        "accentTint": "#FBE1E9"
+      },
+      "dark": {
+        "palette": "profile-dark-v1",
+        "background": "#13242E",
+        "surface": "#1D343F",
+        "ink": "#E8F0F3",
+        "accent": "#F0A6BF",
+        "muted": "#365360"
+      }
+    }
+  },
+  "colorTiers": {
+    "tier-0": {
+      "name": { "en": "Monochrome line", "ko": "단색 세선" },
+      "rule": {
+        "en": "Draw the entire scene in #193747 ink on #FFFFFF (#E8F0F3 on #13242E in dark mode) with zero fills.",
+        "ko": "면 채우기 없이 전체를 #193747 잉크 선(#FFFFFF 바탕, 다크 모드 #E8F0F3 / #13242E)으로만 구성합니다."
+      },
+      "whenToUse": {
+        "en": "Reading-first surfaces such as long-form technical posts, documentation sections, and quiet profile intros.",
+        "ko": "글 가독성이 중심인 기술 문서, 블로그 본문, 차분한 프로필 소개 영역"
+      }
+    },
+    "tier-1": {
+      "name": { "en": "Prop accent line", "ko": "작업물 강조선" },
+      "rule": {
+        "en": "Keep the character strictly in #193747 line art and apply #680C2C (#F0A6BF in dark mode) only to active props, links, or status strokes with zero fills.",
+        "ko": "인물은 #193747 세선으로 유지하고 활성 작업물·연결선·상태 신호 선에만 면 채우기 없이 #680C2C(다크 모드 #F0A6BF)를 씁니다."
+      },
+      "whenToUse": {
+        "en": "System explanations, multi-step flows, debugging highlights, and conceptual feature spots.",
+        "ko": "시스템 구조 설명, 다단계 흐름, 디버깅 포인트, 핵심 기능 개념 삽화"
+      }
+    },
+    "tier-2": {
+      "name": { "en": "Subtle backdrop tint", "ko": "저채도 면 보조" },
+      "rule": {
+        "en": "Keep the character uncolored in #193747 line art, add one restrained #F3F6F7 surface or #FBE1E9 tint shape behind the focal prop or right-side panel (under 15% canvas area), and pair with one #680C2C accent stroke.",
+        "ko": "인물은 채색 없는 #193747 선을 유지하고 핵심 소품 뒤나 우측 영역에만 #F3F6F7 또는 #FBE1E9 보조 면(캔버스 15% 이하)과 #680C2C 강조선 하나를 더합니다."
+      },
+      "whenToUse": {
+        "en": "High-anchor placements such as landing heroes, empty states, wide presentation covers, milestones, and release notices.",
+        "ko": "대표 랜딩, 빈 상태 화면, 와이드 발표 표지, 마일스톤, 릴리스 안내처럼 시선 고정이 필요한 자리"
+      }
+    }
+  },
+  "scenes": [
+    {
+      "id": "S01",
+      "assetId": "persona-coding-stool-v1",
+      "category": "profile-core",
+      "status": "sample",
+      "recipe": "persona-spot-v1",
+      "colorTier": "tier-0",
+      "usage": { "en": "Profile intro and coding articles", "ko": "프로필 소개 및 코딩 글" },
+      "title": { "en": "Coding on minimalist stool", "ko": "오픈 스툴에서 코딩" },
+      "pose": {
+        "en": "Full-body 3/4 view seated on an open wireframe high stool typing calmly on a slim laptop on a thin-leg side stand.",
+        "ko": "오픈 와이어프레임 하이 스툴에 앉아 슬림 노트북으로 차분하게 코딩하는 전신 3/4 구도"
+      },
+      "colorNote": {
+        "en": "Pure #193747 line art on #FFFFFF; baseline anchor for the character series.",
+        "ko": "순수 #193747 단색 선(#FFFFFF 바탕). 전체 시리즈의 기준 시안"
+      }
+    },
+    {
+      "id": "S02",
+      "assetId": "persona-design-tablet-v1",
+      "category": "profile-core",
+      "status": "sample",
+      "recipe": "persona-spot-v1",
+      "colorTier": "tier-0",
+      "usage": { "en": "Architecture review and design notes", "ko": "구조 설계 및 리뷰 문서" },
+      "title": { "en": "Sketching architecture on tablet", "ko": "태블릿으로 구조 설계·설명" },
+      "pose": {
+        "en": "Full-body standing 3/4 view holding a slim tablet in the left hand and sketching or annotating with a stylus pen in the right hand.",
+        "ko": "왼손에 슬림 태블릿을 들고 오른손 스타일러스로 구조를 정리·설명하는 전신 서 있는 자세"
+      },
+      "colorNote": {
+        "en": "Pure #193747 line art on #FFFFFF for calm design and technical leadership contexts.",
+        "ko": "순수 #193747 단색 선으로 설계·기술 설명 영역에 차분하게 배치"
+      }
+    },
+    {
+      "id": "S03",
+      "assetId": "persona-build-nodes-v1",
+      "category": "profile-core",
+      "status": "sample",
+      "recipe": "persona-spot-v1",
+      "colorTier": "tier-1",
+      "usage": { "en": "Platform and systems overview", "ko": "플랫폼 및 시스템 개요" },
+      "title": { "en": "Connecting modular system nodes", "ko": "모듈 큐브와 노드 연결" },
+      "pose": {
+        "en": "Full-body standing 3/4 view holding a hollow wireframe cube linked by a dashed line to floating hollow network nodes.",
+        "ko": "와이어프레임 큐브를 손에 들고 점선으로 떠 있는 네트워크 노드를 연결하는 전신 자세"
+      },
+      "colorNote": {
+        "en": "#193747 figure with #680C2C accent line strictly on the wireframe cube, dashed link, and nodes.",
+        "ko": "인물은 #193747 선으로 유지하고 큐브·점선·노드망에만 #680C2C 강조선 적용"
+      }
+    },
+    {
+      "id": "S04",
+      "assetId": "persona-milestones-badges-v1",
+      "category": "profile-core",
+      "status": "planned",
+      "recipe": "persona-spot-v1",
+      "colorTier": "tier-2",
+      "usage": { "en": "Career timeline and credentials", "ko": "경력 타임라인 및 자격 소개" },
+      "title": { "en": "Career milestones and credentials", "ko": "경력 타임라인과 자격 배지" },
+      "pose": {
+        "en": "Full-body standing gesturing calmly toward three stacked minimal wireframe milestone markers (cloud, wheel, and code badge outlines).",
+        "ko": "세로로 정렬된 3개의 미니멀 와이어프레임 마일스톤을 차분히 가리키는 전신 자세"
+      },
+      "colorNote": {
+        "en": "#193747 figure, small #FBE1E9 soft circle behind the top milestone, and #680C2C stroke on the highlighted badge.",
+        "ko": "인물은 #193747, 최상단 배지 뒤에만 작은 #FBE1E9 연분홍 원과 #680C2C 강조선 적용"
+      }
+    },
+    {
+      "id": "S05",
+      "assetId": "persona-agent-team-v1",
+      "category": "ai-workflows",
+      "status": "planned",
+      "recipe": "persona-spot-v1",
+      "colorTier": "tier-1",
+      "usage": { "en": "Multi-agent architecture and guides", "ko": "멀티 에이전트 구조 및 가이드" },
+      "title": { "en": "Orchestrating multi-agent team", "ko": "멀티 에이전트 오케스트레이션" },
+      "pose": {
+        "en": "Full-body standing at left-of-center coordinating three floating wireframe agent diamonds joined by curved dashed message arcs.",
+        "ko": "중앙 왼쪽에 서서 점선 메시지 호로 연결된 3개의 와이어프레임 에이전트 노드를 조율하는 전신 자세"
+      },
+      "colorNote": {
+        "en": "#193747 figure; #680C2C line on the coordinator diamond and dashed message arcs.",
+        "ko": "인물은 #193747, 코디네이터 노드와 점선 메시지 경로에만 #680C2C 강조선 적용"
+      }
+    },
+    {
+      "id": "S06",
+      "assetId": "persona-chat-ops-v1",
+      "category": "ai-workflows",
+      "status": "planned",
+      "recipe": "persona-spot-v1",
+      "colorTier": "tier-1",
+      "usage": { "en": "Chat-driven workflows and onboarding", "ko": "대화형 워크플로 및 온보딩" },
+      "title": { "en": "Chat-driven agent workflow", "ko": "채팅 기반 인증·운영" },
+      "pose": {
+        "en": "Full-body standing holding a slim mobile frame while two minimal wireframe chat bubbles and a tiny verification check outline float nearby.",
+        "ko": "슬림한 모바일 기기를 들고 떠 있는 2개의 와이어프레임 말풍선과 인증 체크 윤곽을 확인하는 전신 자세"
+      },
+      "colorNote": {
+        "en": "#193747 figure and device; #680C2C line on the active reply bubble and verification check.",
+        "ko": "인물과 기기는 #193747, 응답 말풍선과 인증 체크 선에만 #680C2C 적용"
+      }
+    },
+    {
+      "id": "S07",
+      "assetId": "persona-ml-pipeline-v1",
+      "category": "ai-workflows",
+      "status": "planned",
+      "recipe": "persona-spot-v1",
+      "colorTier": "tier-1",
+      "usage": { "en": "ML pipelines and workflow automation", "ko": "ML 파이프라인 및 워크플로 자동화" },
+      "title": { "en": "Automated ML pipeline DAG", "ko": "자동화 ML 파이프라인" },
+      "pose": {
+        "en": "Full-body standing gesturing across a compact four-stage wireframe workflow graph linked by directional arrows.",
+        "ko": "화살표로 이어진 4단계 와이어프레임 파이프라인 그래프를 안내하는 전신 자세"
+      },
+      "colorNote": {
+        "en": "#193747 figure and idle nodes; #680C2C line on the active stage box and forward arrows.",
+        "ko": "인물과 대기 노드는 #193747, 현재 실행 단계와 화살표 선에만 #680C2C 적용"
+      }
+    },
+    {
+      "id": "S08",
+      "assetId": "persona-spatial-twin-v1",
+      "category": "ai-workflows",
+      "status": "planned",
+      "recipe": "persona-spot-v1",
+      "colorTier": "tier-1",
+      "usage": { "en": "Spatial computing and 3D mapping case studies", "ko": "공간 맵핑 및 3D 모델 사례" },
+      "title": { "en": "Inspecting spatial wireframe model", "ko": "공간 와이어프레임 모델 점검" },
+      "pose": {
+        "en": "Full-body standing examining a floating isometric wireframe terrain and building grid hovering above open hands.",
+        "ko": "양손 위에 떠 있는 아이소메트릭 와이어프레임 공간 그리드 블록을 살피는 전신 자세"
+      },
+      "colorNote": {
+        "en": "#193747 figure and base grid; #680C2C line on the highlighted landmark contour.",
+        "ko": "인물과 기본 격자는 #193747, 핵심 공간 기준 윤곽선에만 #680C2C 적용"
+      }
+    },
+    {
+      "id": "S09",
+      "assetId": "persona-home-cluster-v1",
+      "category": "infra-ops",
+      "status": "planned",
+      "recipe": "persona-spot-v1",
+      "colorTier": "tier-1",
+      "usage": { "en": "Cluster setup and hardware lab guides", "ko": "클러스터 구성 및 하드웨어 랩 문서" },
+      "title": { "en": "Assembling compact node cluster", "ko": "노드 클러스터 랙 구성" },
+      "pose": {
+        "en": "Full-body standing beside an open minimalist shelf holding a stacked multi-node wireframe rack with one dedicated accelerator unit.",
+        "ko": "오픈 선반 위 다중 노드 와이어프레임 랙과 연산 노드를 조립하는 전신 자세"
+      },
+      "colorNote": {
+        "en": "#193747 figure and rack; #680C2C accent stroke on the primary compute node link.",
+        "ko": "인물과 랙은 #193747, 핵심 연산 노드 연결선과 상태 표시선에만 #680C2C 적용"
+      }
+    },
+    {
+      "id": "S10",
+      "assetId": "persona-gitops-sync-v1",
+      "category": "infra-ops",
+      "status": "planned",
+      "recipe": "persona-spot-v1",
+      "colorTier": "tier-1",
+      "usage": { "en": "Continuous delivery and state sync docs", "ko": "지속적 배포 및 상태 동기화 문서" },
+      "title": { "en": "Declarative deployment sync", "ko": "선언형 배포 동기화" },
+      "pose": {
+        "en": "Full-body standing connecting a minimal wireframe branch fork on the left through a circular sync loop to a hexagon cluster node on the right.",
+        "ko": "왼쪽의 브랜치 분기선과 오른쪽 육각 클러스터 노드를 순환 동기화 화살표로 잇는 전신 자세"
+      },
+      "colorNote": {
+        "en": "#193747 figure and outer icons; #680C2C line on the circular sync arrow.",
+        "ko": "인물과 좌우 아이콘은 #193747, 중앙 순환 동기화 화살표 선에만 #680C2C 적용"
+      }
+    },
+    {
+      "id": "S11",
+      "assetId": "persona-observability-v1",
+      "category": "infra-ops",
+      "status": "planned",
+      "recipe": "persona-spot-v1",
+      "colorTier": "tier-1",
+      "usage": { "en": "Monitoring dashboards and operations notes", "ko": "모니터링 대시보드 및 운영 문서" },
+      "title": { "en": "Reading observability metrics", "ko": "관측성 메트릭 점검" },
+      "pose": {
+        "en": "Full-body standing in 3/4 profile observing a frameless floating wireframe time-series chart and compact metric grid.",
+        "ko": "테두리 없는 와이어프레임 시계열 그래프와 메트릭 격자를 차분히 살펴보는 전신 3/4 자세"
+      },
+      "colorNote": {
+        "en": "#193747 figure and chart axes; #680C2C stroke strictly on the plotted metric curve.",
+        "ko": "인물과 좌표축은 #193747, 핵심 메트릭 추세 곡선에만 #680C2C 적용"
+      }
+    },
+    {
+      "id": "S12",
+      "assetId": "persona-hybrid-balance-v1",
+      "category": "infra-ops",
+      "status": "planned",
+      "recipe": "persona-spot-v1",
+      "colorTier": "tier-2",
+      "usage": { "en": "Hybrid architecture and cost optimization stories", "ko": "하이브리드 아키텍처 및 비용 최적화" },
+      "title": { "en": "Balancing cloud and on-premise", "ko": "클라우드·온프레미스 균형 최적화" },
+      "pose": {
+        "en": "Full-body standing holding a level wireframe balance bar with a cloud outline on one side and a compact server box on the other.",
+        "ko": "한쪽의 클라우드 윤곽과 반대쪽 온프레미스 서버 상자를 수평으로 맞추는 전신 자세"
+      },
+      "colorNote": {
+        "en": "#193747 figure, subtle #F3F6F7 neutral backdrop behind the balanced trays, and #680C2C fulcrum line.",
+        "ko": "인물은 #193747, 저울 뒤에만 옅은 #F3F6F7 보조 면과 #680C2C 균형 중심선 적용"
+      }
+    },
+    {
+      "id": "S13",
+      "assetId": "persona-digital-garden-v1",
+      "category": "writing-talks",
+      "status": "planned",
+      "recipe": "persona-spot-v1",
+      "colorTier": "tier-0",
+      "usage": { "en": "Technical writing, wiki notes, and archives", "ko": "기술 글쓰기, 위키 노트, 아카이브" },
+      "title": { "en": "Tending linked knowledge notes", "ko": "연결된 지식 노트 정리" },
+      "pose": {
+        "en": "Full-body standing holding an open slim notebook while three small linked wireframe note cards drift gently upward.",
+        "ko": "펼친 얇은 노트를 들고 위로 연결되어 뻗어 나가는 3장의 와이어프레임 지식 카드를 바라보는 전신 자세"
+      },
+      "colorNote": {
+        "en": "Pure #193747 monochrome line by default for reading calm; optional Tier 1 #680C2C linking threads on section headers.",
+        "ko": "읽기 몰입을 위해 기본 #193747 단색 선 권장. 섹션 헤더에서만 연결선에 선택적 #680C2C 적용"
+      }
+    },
+    {
+      "id": "S14",
+      "assetId": "persona-pilot-curation-v1",
+      "category": "writing-talks",
+      "status": "planned",
+      "recipe": "persona-spot-v1",
+      "colorTier": "tier-1",
+      "usage": { "en": "Experiment indexes and starter templates", "ko": "실험 목록 및 파일럿 템플릿" },
+      "title": { "en": "Curating pilot experiments", "ko": "파일럿 실험 분류·선별" },
+      "pose": {
+        "en": "Full-body standing arranging three small wireframe experiment cards in a row and lifting one selected card slightly higher.",
+        "ko": "나란히 놓인 3장의 와이어프레임 실험 카드 중 하나를 선택해 들어 올리는 전신 자세"
+      },
+      "colorNote": {
+        "en": "#193747 figure and unselected cards; #680C2C outline strictly on the promoted card.",
+        "ko": "인물과 일반 카드는 #193747, 선택된 실험 카드 윤곽에만 #680C2C 적용"
+      }
+    },
+    {
+      "id": "S15",
+      "assetId": "persona-presenting-board-v1",
+      "category": "writing-talks",
+      "status": "planned",
+      "recipe": "persona-card-v1",
+      "colorTier": "tier-2",
+      "usage": { "en": "Presentation covers and wide editorial headers", "ko": "발표 표지 및 와이드 배너" },
+      "title": { "en": "Presenting technical deck", "ko": "기술 발표·와이드 안내" },
+      "pose": {
+        "en": "Full-body standing on the right third of a wide frame gesturing open-palm toward generous empty left-hand title space.",
+        "ko": "와이드 배너의 오른쪽 1/3에 서서 왼쪽 제목 여백을 향해 열린 손으로 안내하는 전신 자세"
+      },
+      "colorNote": {
+        "en": "#193747 figure on right, quiet #F3F6F7 vertical surface panel behind the figure, and #680C2C slim pointer accent.",
+        "ko": "오른쪽 인물은 #193747, 인물 뒤에만 옅은 #F3F6F7 세로 패널과 #680C2C 짧은 강조선 배치"
+      }
+    },
+    {
+      "id": "S16",
+      "assetId": "persona-curating-gallery-v1",
+      "category": "writing-talks",
+      "status": "planned",
+      "recipe": "persona-spot-v1",
+      "colorTier": "tier-2",
+      "usage": { "en": "Design reviews and visual curation guides", "ko": "디자인 리뷰 및 에셋 검수 가이드" },
+      "title": { "en": "Reviewing visual specimens", "ko": "시각 시안 비교·검수" },
+      "pose": {
+        "en": "Full-body standing comparing two floating wireframe image frames side-by-side while marking one with a fine pen.",
+        "ko": "나란히 떠 있는 2개의 와이어프레임 프레임을 비교하며 펜으로 승인 표시를 하는 전신 자세"
+      },
+      "colorNote": {
+        "en": "#193747 figure, pale #FBE1E9 tint inside the small approval badge, and #680C2C stroke on the chosen frame.",
+        "ko": "인물은 #193747, 승인된 프레임 테두리에 #680C2C 선과 작은 #FBE1E9 틴트 배지 적용"
+      }
+    },
+    {
+      "id": "S17",
+      "assetId": "persona-empty-state-v1",
+      "category": "ui-states",
+      "status": "planned",
+      "recipe": "persona-spot-v1",
+      "colorTier": "tier-2",
+      "usage": { "en": "Empty collections and first-run screens", "ko": "빈 목록 및 초기 화면" },
+      "title": { "en": "Quiet empty state", "ko": "차분한 빈 상태 화면" },
+      "pose": {
+        "en": "Full-body standing calmly beside a minimal empty wireframe tray on a slender stand with an inviting open hand.",
+        "ko": "가느다란 스탠드 위 비어 있는 와이어프레임 트레이 옆에 차분히 서서 안내하는 전신 자세"
+      },
+      "colorNote": {
+        "en": "#193747 figure, #F3F6F7 tray interior, soft #FBE1E9 circle behind the tray, and #680C2C single spark dot echoing quiet-tray-v1.",
+        "ko": "인물은 #193747, 트레이 배경에 #F3F6F7·#FBE1E9 보조 면과 #680C2C 점 하나로 quiet-tray-v1과 시각적 통일"
+      }
+    },
+    {
+      "id": "S18",
+      "assetId": "persona-debugging-v1",
+      "category": "ui-states",
+      "status": "planned",
+      "recipe": "persona-spot-v1",
+      "colorTier": "tier-1",
+      "usage": { "en": "Postmortems and troubleshooting guides", "ko": "장애 회고 및 트러블슈팅 문서" },
+      "title": { "en": "Debugging and root-cause triage", "ko": "디버깅과 원인 추적" },
+      "pose": {
+        "en": "Full-body standing leaning slightly forward holding a minimal wireframe magnifier over a short floating code-line block.",
+        "ko": "몸을 살짝 기울여 미니멀 돋보기로 떠 있는 코드·로그 블록의 문제 구간을 살피는 전신 자세"
+      },
+      "colorNote": {
+        "en": "#193747 figure and code lines; #680C2C stroke exclusively on the single flagged line inside the lens.",
+        "ko": "인물과 일반 로그는 #193747, 돋보기 안 문제 라인 한 줄에만 #680C2C 강조선 적용"
+      }
+    },
+    {
+      "id": "S19",
+      "assetId": "persona-not-found-v1",
+      "category": "ui-states",
+      "status": "planned",
+      "recipe": "persona-spot-v1",
+      "colorTier": "tier-1",
+      "usage": { "en": "404 routes and maintenance fallbacks", "ko": "404 경로 없음 및 점검 안내" },
+      "title": { "en": "Route not found or maintenance", "ko": "경로 없음(404) 및 점검 안내" },
+      "pose": {
+        "en": "Full-body standing holding a folded minimal wireframe map while looking toward a short dotted path ending in an open circle.",
+        "ko": "접힌 와이어프레임 지도를 들고 열린 원으로 끊긴 점선 경로를 차분히 바라보는 전신 자세"
+      },
+      "colorNote": {
+        "en": "#193747 figure and map; #680C2C stroke on the dotted path endpoint only.",
+        "ko": "인물과 지도는 #193747, 끊긴 점선 끝 지점에만 #680C2C 강조선 적용"
+      }
+    },
+    {
+      "id": "S20",
+      "assetId": "persona-shipped-v1",
+      "category": "ui-states",
+      "status": "planned",
+      "recipe": "persona-spot-v1",
+      "colorTier": "tier-2",
+      "usage": { "en": "Release notes and completion states", "ko": "릴리스 노트 및 완료 화면" },
+      "title": { "en": "Release shipped and verified", "ko": "릴리스 배포 완료" },
+      "pose": {
+        "en": "Full-body standing upright holding a compact wireframe release box with a crisp upward checkmark spark hovering above it.",
+        "ko": "작은 와이어프레임 릴리스 상자를 들고 위로 떠오르는 깔끔한 체크 스파크를 확인하는 전신 자세"
+      },
+      "colorNote": {
+        "en": "#193747 figure and box; small #FBE1E9 soft halo behind the spark and #680C2C stroke on the checkmark.",
+        "ko": "인물과 상자는 #193747, 체크 스파크 뒤 작은 #FBE1E9 원과 #680C2C 체크선 적용"
+      }
+    }
+  ]
+}

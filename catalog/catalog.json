@@ -8,6 +8,10 @@
     "editorial-banner": {
       "en": "Document and presentation banner",
       "ko": "문서·발표 배너"
+    },
+    "persona-scene": {
+      "en": "Persona character scene",
+      "ko": "페르소나 캐릭터 상황"
     }
   },
   "palettes": {
@@ -54,6 +58,17 @@
         "en": "Photographic textures, strong gradients, and elements that fill the left-hand space.",
         "ko": "사진 질감, 강한 그라디언트, 왼쪽 여백을 가리는 요소"
       }
+    },
+    "faceless-fineline-v1": {
+      "name": "Faceless Fineline",
+      "direction": {
+        "en": "5.5-6 head faceless caricature with thin uniform #193747 ink outlines, glasses, open white interiors, and optional #680C2C accent strokes on active props only.",
+        "ko": "5.5-6등신 무이목구비 세선 캐릭커쳐, 균일한 #193747 잉크 외곽선, 안경과 여백 유지, 작업물에만 선택적 #680C2C 강조선"
+      },
+      "avoid": {
+        "en": "Facial features (eyes, eyebrows, nose, mouth), solid color fills on the figure, shading, crosshatching, thick cartoon outlines, and text inside the image.",
+        "ko": "이목구비(눈·눈썹·코·입), 인물 면 채색, 음영, 해칭, 굵은 만화 윤곽선, 이미지 안 문구"
+      }
     }
   },
   "recipes": {
@@ -81,6 +96,32 @@
       "composition": {
         "en": "Leave the left half open for a title and layer large shapes on the right. Keep text out of the image.",
         "ko": "왼쪽 절반을 제목용으로 비워 두고 오른쪽에 큰 형태를 겹칩니다. 출력 이미지에는 글자를 넣지 않습니다."
+      }
+    },
+    "persona-spot-v1": {
+      "useCase": "persona-scene",
+      "palette": "profile-light-v1",
+      "style": "faceless-fineline-v1",
+      "size": [
+        1024,
+        1024
+      ],
+      "composition": {
+        "en": "Center a full-body 5.5-6 head faceless developer figure from hair to neat shoes with generous white margin. Keep the figure in #193747 ink and reserve #680C2C for active props when emphasis is needed.",
+        "ko": "머리부터 단정한 신발까지 전신이 보이는 5.5-6등신 무이목구비 개발자 인물을 충분한 흰 여백 중앙에 배치합니다. 인물은 #193747 선으로 두고 강조가 필요한 작업물 선에만 #680C2C를 씁니다."
+      }
+    },
+    "persona-card-v1": {
+      "useCase": "persona-scene",
+      "palette": "profile-light-v1",
+      "style": "faceless-fineline-v1",
+      "size": [
+        1200,
+        630
+      ],
+      "composition": {
+        "en": "Place the 5.5-6 head faceless developer figure on the right third with an optional #F3F6F7 or #FBE1E9 subtle backdrop shape, leaving the left two-thirds open for slide or document titles.",
+        "ko": "와이드 화면 오른쪽 1/3에 5.5-6등신 무이목구비 개발자 인물을 두고 필요시 #F3F6F7 또는 #FBE1E9 보조 면을 더해 왼쪽 2/3 제목 여백을 비워 둡니다."
       }
     }
   },
@@ -120,6 +161,60 @@
       "rights": {
         "en": "For style comparison within this project.",
         "ko": "프로젝트 내 스타일 비교용 예시"
+      }
+    },
+    "persona-coding-stool-v1": {
+      "title": "Persona Coding on Stool (S01)",
+      "recipe": "persona-spot-v1",
+      "status": "sample",
+      "file": "persona-coding-stool-v1.png",
+      "alt": {
+        "en": "A faceless male developer wearing round glasses, a mock-neck sweater, tapered trousers, and minimalist sneakers sits on an open wireframe stool typing on a slim laptop in #193747 fine ink lines.",
+        "ko": "둥근 안경, 목넥 니트, 테이퍼드 바지, 단정한 스니커즈 차림의 무이목구비 남자 개발자가 오픈 스툴에 앉아 노트북으로 코딩하는 #193747 세선 일러스트입니다."
+      },
+      "source": {
+        "en": "Generated with gemini-nano-banana-3 and edited to remove facial features and normalize pure #FFFFFF background.",
+        "ko": "gemini-nano-banana-3로 생성 후 이목구비 제거 및 #FFFFFF 배경 정규화 편집"
+      },
+      "rights": {
+        "en": "Original comparison sample for jyje personal projects.",
+        "ko": "jyje 개인 프로젝트용 비교 샘플"
+      }
+    },
+    "persona-design-tablet-v1": {
+      "title": "Persona Sketching on Tablet (S02)",
+      "recipe": "persona-spot-v1",
+      "status": "sample",
+      "file": "persona-design-tablet-v1.png",
+      "alt": {
+        "en": "A faceless male developer wearing slim rectangular glasses, an open collarless jacket over a tee, straight trousers, and derby shoes stands holding a tablet and stylus in #193747 fine ink lines.",
+        "ko": "얇은 사각 안경, 오픈 노칼라 재킷, 일자 바지, 더비 슈즈 차림의 무이목구비 남자 개발자가 태블릿과 스타일러스를 들고 서 있는 #193747 세선 일러스트입니다."
+      },
+      "source": {
+        "en": "Generated with gemini-nano-banana-3 and edited to remove facial features and normalize pure #FFFFFF background.",
+        "ko": "gemini-nano-banana-3로 생성 후 이목구비 제거 및 #FFFFFF 배경 정규화 편집"
+      },
+      "rights": {
+        "en": "Original comparison sample for jyje personal projects.",
+        "ko": "jyje 개인 프로젝트용 비교 샘플"
+      }
+    },
+    "persona-build-nodes-v1": {
+      "title": "Persona Connecting Nodes (S03)",
+      "recipe": "persona-spot-v1",
+      "status": "sample",
+      "file": "persona-build-nodes-v1.png",
+      "alt": {
+        "en": "A faceless male developer wearing glasses, a casual blazer, straight trousers, and derby shoes stands in #193747 fine ink lines while holding a #680C2C wireframe cube connected by dashed lines to floating nodes.",
+        "ko": "안경, 캐주얼 블레이저, 일자 바지, 더비 슈즈 차림의 무이목구비 남자 개발자가 #193747 세선으로 그려지고 손에 든 큐브와 점선 네트워크 노드만 #680C2C 강조선으로 표현된 일러스트입니다."
+      },
+      "source": {
+        "en": "Generated with gemini-nano-banana-3, edited to remove facial features, rescaled head to 5.8-head proportions, and normalized to #FFFFFF.",
+        "ko": "gemini-nano-banana-3로 생성 후 이목구비 제거, 5.8등신 머리 비율 보정 및 #FFFFFF 배경 정규화 편집"
+      },
+      "rights": {
+        "en": "Original comparison sample for jyje personal projects.",
+        "ko": "jyje 개인 프로젝트용 비교 샘플"
       }
     }
   }
