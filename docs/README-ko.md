@@ -4,6 +4,7 @@
 
 - [큐레이션과 검수](curation-ko.md)
 - [페르소나 일러스트레이션 시스템](persona-system-ko.md)
+- [외부 아이콘 링크 (Lobe Icons)](icon-links-ko.md)
 - [공개 디자인 시스템 사례](references-ko.md)
 - [갤러리](../gallery/README-ko.md)
 - [카탈로그](../catalog/catalog.json)

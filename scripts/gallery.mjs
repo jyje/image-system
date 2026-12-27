@@ -1,19 +1,21 @@
 import assert from "node:assert/strict";
-import { existsSync, lstatSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, lstatSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { buildSite } from "../site/build.mjs";
 import { assetFiles } from "./asset-files.mjs";
 
 const catalogUrl = new URL("../catalog/catalog.json", import.meta.url);
+const externalIconsUrl = new URL("../catalog/external-icons.json", import.meta.url);
 const galleryUrl = new URL("../gallery/", import.meta.url);
 const assetsUrl = new URL("assets/", galleryUrl);
 const versionedId = /^[a-z0-9]+(?:-[a-z0-9]+)*-v[1-9][0-9]*$/;
+const slugId = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const imageExtensions = ["svg", "gif", "png", "jpg", "jpeg", "webp", "avif"];
 
 const locales = {
   en: {
     file: "README.md",
     title: "Image Gallery",
-    resources: "[Catalog](../catalog/catalog.json) · [Curation and review](../docs/curation.md)",
+    resources: "[Catalog](../catalog/catalog.json) · [External Icons](../catalog/external-icons.json) · [Curation and review](../docs/curation.md)",
     defaultPalette: "Default palette",
     accent: "Accent",
     approved: "Approved assets",
@@ -27,11 +29,16 @@ const locales = {
     recipe: "Recipe",
     source: "Source",
     rights: "Reuse terms",
+    externalIcons: "External icon links",
+    iconCol: "Icon",
+    nameCol: "Name",
+    usageCol: "Use case",
+    linksCol: "External SVG links",
   },
   ko: {
     file: "README-ko.md",
     title: "이미지 갤러리",
-    resources: "[카탈로그](../catalog/catalog.json) · [등록과 검수](../docs/curation-ko.md)",
+    resources: "[카탈로그](../catalog/catalog.json) · [외부 아이콘](../catalog/external-icons.json) · [등록과 검수](../docs/curation-ko.md)",
     defaultPalette: "기본 팔레트",
     accent: "강조색",
     approved: "승인 자산",
@@ -45,6 +52,11 @@ const locales = {
     recipe: "레시피",
     source: "제작 출처",
     rights: "재사용 범위",
+    externalIcons: "외부 아이콘 링크",
+    iconCol: "미리보기",
+    nameCol: "이름",
+    usageCol: "활용 맥락",
+    linksCol: "외부 SVG 링크",
   },
 };
 
@@ -67,6 +79,11 @@ function requireTranslation(value, label) {
   }
 }
 
+function requireHttpsUrl(value, label) {
+  requireText(value, label);
+  assert(value.startsWith("https://"), `${label} must be an https:// URL`);
+}
+
 function versionedEntries(record, label) {
   return entries(record, label).map(([id, value]) => {
     requireText(id, label);
@@ -78,7 +95,7 @@ function versionedEntries(record, label) {
 
 function validate({ defaultPalette, useCases, palettes, styles, recipes, assets }) {
   for (const [id, name] of entries(useCases, "useCases")) {
-    assert(/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(id) && !/\s/.test(id), `Invalid use case: ${id}`);
+    assert(slugId.test(id) && !/\s/.test(id), `Invalid use case: ${id}`);
     requireTranslation(name, id);
   }
 
@@ -135,6 +152,44 @@ function validate({ defaultPalette, useCases, palettes, styles, recipes, assets 
   }
 }
 
+function validateExternalIcons(data) {
+  if (!data) return;
+  entries(data, "externalIcons");
+  entries(data.provider, "externalIcons.provider");
+  requireText(data.provider.name, "externalIcons.provider.name");
+  requireHttpsUrl(data.provider.catalogUrl, "externalIcons.provider.catalogUrl");
+  requireHttpsUrl(data.provider.repositoryUrl, "externalIcons.provider.repositoryUrl");
+  requireTranslation(data.provider.policy, "externalIcons.provider.policy");
+
+  for (const [id, name] of entries(data.categories, "externalIcons.categories")) {
+    assert(slugId.test(id), `Invalid external icon category: ${id}`);
+    requireTranslation(name, `externalIcons.categories.${id}`);
+  }
+
+  assert(Array.isArray(data.icons) && data.icons.length > 0, "externalIcons.icons must be a non-empty array");
+  const localFiles = readdirSync(assetsUrl);
+  const seen = new Set();
+  for (const icon of data.icons) {
+    entries(icon, "externalIcons.icon");
+    requireText(icon.slug, "externalIcons.icon.slug");
+    assert(slugId.test(icon.slug), `Invalid external icon slug: ${icon.slug}`);
+    assert(!seen.has(icon.slug), `Duplicate external icon slug: ${icon.slug}`);
+    seen.add(icon.slug);
+    requireText(icon.name, `${icon.slug}.name`);
+    assert(Object.hasOwn(data.categories, icon.category), `${icon.slug}: unknown category ${icon.category}`);
+    requireTranslation(icon.usage, `${icon.slug}.usage`);
+    const variants = entries(icon.variants, `${icon.slug}.variants`);
+    assert(Object.hasOwn(icon.variants, "mono"), `${icon.slug}: mono variant is required`);
+    for (const [variant, url] of variants) {
+      assert(["mono", "color"].includes(variant), `${icon.slug}: invalid variant ${variant}`);
+      requireHttpsUrl(url, `${icon.slug}.variants.${variant}`);
+      assert(url.endsWith(".svg"), `${icon.slug}.variants.${variant} must be an .svg URL`);
+    }
+    const vendored = localFiles.find((file) => file.startsWith(`${icon.slug}.`) || file.startsWith(`${icon.slug}-`));
+    assert(!vendored, `${icon.slug}: external icon originals must never be stored locally (found ${vendored})`);
+  }
+}
+
 function escapeText(value) {
   return value.replace(/[&<>"'`*_[\]~\\]/g, (character) => `&#${character.codePointAt(0)};`);
 }
@@ -162,7 +217,33 @@ function renderCard(asset, { recipes, palettes, styles }, language, labels) {
   ].join("\n\n");
 }
 
-function render(catalog, language, labels) {
+function renderExternalIconsMarkdown(externalIcons, language, labels) {
+  if (!externalIcons) return [];
+  const blocks = [
+    `## ${labels.externalIcons} (${escapeText(externalIcons.provider.name)})`,
+    `${escapeText(externalIcons.provider.policy[language])} [${escapeText(externalIcons.provider.name)}](${externalIcons.provider.catalogUrl})`,
+  ];
+  for (const [id, name] of Object.entries(externalIcons.categories)) {
+    const matching = externalIcons.icons.filter((icon) => icon.category === id);
+    if (matching.length === 0) continue;
+    const rows = matching.map((icon) => {
+      const previewUrl = icon.variants.color ?? icon.variants.mono;
+      const links = Object.entries(icon.variants).map(([variant, url]) => `[${variant}](${url})`).join(" · ");
+      return `| <img src="${previewUrl}" width="24" height="24" alt="${escapeText(icon.name)}"> | ${escapeText(icon.name)} (\`${icon.slug}\`) | ${escapeText(icon.usage[language])} | ${links} |`;
+    });
+    blocks.push(
+      `### ${escapeText(name[language])}`,
+      [
+        `| ${labels.iconCol} | ${labels.nameCol} | ${labels.usageCol} | ${labels.linksCol} |`,
+        "| :---: | --- | --- | --- |",
+        ...rows,
+      ].join("\n"),
+    );
+  }
+  return blocks;
+}
+
+function render(catalog, externalIcons, language, labels) {
   const palette = catalog.palettes[catalog.defaultPalette];
   const sections = [
     `# ${labels.title}`,
@@ -186,13 +267,14 @@ function render(catalog, language, labels) {
       sections.push(`### ${escapeText(name[language])}`, ...matching.map((asset) => renderCard(asset, catalog, language, labels)));
     }
   }
+  sections.push(...renderExternalIconsMarkdown(externalIcons, language, labels));
   return `${sections.join("\n\n")}\n`;
 }
 
-function updateMarkdown(catalog, mode) {
+function updateMarkdown(catalog, externalIcons, mode) {
   for (const [language, labels] of Object.entries(locales)) {
     const output = new URL(labels.file, galleryUrl);
-    const markdown = render(catalog, language, labels);
+    const markdown = render(catalog, externalIcons, language, labels);
     if (mode === "build") {
       writeFileSync(output, markdown);
       console.log(`Updated gallery/${labels.file}.`);
@@ -204,7 +286,8 @@ function updateMarkdown(catalog, mode) {
     }
   }
   if (mode === "check") {
-    console.log(`English and Korean gallery checks passed (${Object.keys(catalog.assets).length} assets).`);
+    const iconCount = externalIcons ? externalIcons.icons.length : 0;
+    console.log(`English and Korean gallery checks passed (${Object.keys(catalog.assets).length} assets, ${iconCount} external icon links).`);
   }
 }
 
@@ -212,11 +295,13 @@ try {
   const [mode, ...extraArgs] = process.argv.slice(2);
   assert(["build", "check", "site"].includes(mode) && extraArgs.length === 0, "Usage: node scripts/gallery.mjs <build|check|site>");
   const catalog = JSON.parse(readFileSync(catalogUrl, "utf8"));
+  const externalIcons = existsSync(externalIconsUrl) ? JSON.parse(readFileSync(externalIconsUrl, "utf8")) : null;
   validate(catalog);
+  validateExternalIcons(externalIcons);
   if (mode === "site") {
-    buildSite(catalog, assetsUrl);
+    buildSite(catalog, assetsUrl, externalIcons);
   } else {
-    updateMarkdown(catalog, mode);
+    updateMarkdown(catalog, externalIcons, mode);
   }
 } catch (error) {
   console.error(error.message);

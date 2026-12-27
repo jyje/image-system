@@ -9,6 +9,7 @@
   "scripts": {
     "build": "node scripts/gallery.mjs build",
     "check": "node scripts/gallery.mjs check",
+    "render:png": "node scripts/render-pngs.mjs",
     "site": "node scripts/gallery.mjs site"
   }
 }

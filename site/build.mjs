@@ -13,8 +13,9 @@ const rawBase = "https://raw.githubusercontent.com/jyje/image-system/main/";
 const copy = {
   en: {
     title: "Image System",
-    description: "A collection of illustrations and brand assets.",
+    description: "Categorized illustrations, diagram assets, brand marks, and linked external icons.",
     languages: "Languages",
+    categoriesNav: "Categories",
     brandLabel: "Brand",
     brandTitle: "jyje logo",
     logoPreviews: "PNG size previews",
@@ -22,17 +23,22 @@ const copy = {
     filePicker: "Image format and size",
     approved: "Approved images",
     sample: "Comparison samples",
-    sampleNote: "These images are for style comparison.",
+    sampleNote: "Grouped by use case. Every vector asset ships with matching SVG and PNG files.",
     empty: "No images are available yet.",
     copyButton: "Copy URL",
-    copied: "Raw URL copied.",
+    copied: "URL copied.",
     manual: "Copy the selected URL.",
     templateCredit: "Gallery template",
+    externalLabel: "External links only",
+    externalTitle: "Lobe Icons",
+    externalCatalog: "Open catalog",
+    iconVariantPicker: "Icon style variant",
   },
   ko: {
     title: "Image System",
-    description: "일러스트레이션과 브랜드 이미지 모음입니다.",
+    description: "카테고리별 일러스트·도식 에셋, 브랜드 로고, 외부 아이콘 링크 모음입니다.",
     languages: "언어",
+    categoriesNav: "카테고리",
     brandLabel: "브랜드",
     brandTitle: "jyje 로고",
     logoPreviews: "PNG 크기별 미리보기",
@@ -40,12 +46,16 @@ const copy = {
     filePicker: "이미지 형식과 크기",
     approved: "승인 이미지",
     sample: "비교용 샘플",
-    sampleNote: "스타일을 비교하기 위한 이미지입니다.",
+    sampleNote: "유즈케이스 카테고리별로 정리했습니다. 모든 벡터 에셋은 동일한 SVG·PNG 쌍으로 제공합니다.",
     empty: "표시할 이미지가 아직 없습니다.",
     copyButton: "URL 복사",
-    copied: "Raw URL을 복사했습니다.",
+    copied: "URL을 복사했습니다.",
     manual: "선택된 URL을 복사하세요.",
     templateCredit: "갤러리 템플릿",
+    externalLabel: "외부 링크 전용",
+    externalTitle: "Lobe Icons",
+    externalCatalog: "카탈로그 열기",
+    iconVariantPicker: "아이콘 스타일 선택",
   },
 };
 
@@ -104,30 +114,102 @@ function renderCard(asset, catalog, language, labels, assetBase) {
     </a>
     <div class="photo-caption">
       <p class="index-label">${escapeHtml(catalog.useCases[recipe.useCase][language])}</p>
-      <h3>${escapeHtml(asset.title)}</h3>
+      <h4>${escapeHtml(asset.title)}</h4>
       <p class="metadata">${escapeHtml(metadata.join(" · "))}</p>
       ${renderActions(assetBase, "gallery/assets/", assetFiles(asset), labels)}
     </div>
   </article>`;
 }
 
-function renderPage(markup, catalog, visible, logoSizes, language, labels) {
+function renderExternalIconCard(icon, language, labels) {
+  const entries = Object.entries(icon.variants);
+  const preferred = icon.variants.color ? ["color", icon.variants.color] : entries[0];
+  const ordered = icon.variants.color ? [preferred, ["mono", icon.variants.mono]] : entries;
+  const id = `ext-${icon.slug}-variant`;
+  const picker = ordered.length === 1
+    ? `<code id="${id}">${escapeHtml(icon.slug)}.svg</code>`
+    : `<select id="${id}" aria-label="${labels.iconVariantPicker}">
+        ${ordered.map(([variant, url]) => `<option value="${escapeHtml(url)}" data-raw="${escapeHtml(url)}">${escapeHtml(variant)} (${escapeHtml(icon.slug)})</option>`).join("\n        ")}
+      </select>`;
+  return `<article class="icon-card" data-asset>
+    <a class="icon-preview" href="${escapeHtml(preferred[1])}" target="_blank" rel="noopener noreferrer" data-preview>
+      <img src="${escapeHtml(preferred[1])}" width="48" height="48" alt="${escapeHtml(icon.name)}" loading="lazy">
+    </a>
+    <div class="icon-body">
+      <h4>${escapeHtml(icon.name)}</h4>
+      <p class="metadata">${escapeHtml(icon.usage[language])}</p>
+      <div class="actions">
+        ${picker}
+        <button type="button" aria-describedby="${id}" data-copy="${escapeHtml(preferred[1])}" data-copied="${labels.copied}" data-manual="${labels.manual}">${labels.copyButton}</button>
+        <input type="url" aria-label="External SVG URL" readonly hidden>
+        <span class="copy-status" role="status"></span>
+      </div>
+    </div>
+  </article>`;
+}
+
+function renderExternalIconsSection(externalIcons, language, labels) {
+  if (!externalIcons) return "";
+  const groups = [];
+  for (const [id, name] of Object.entries(externalIcons.categories)) {
+    const matching = externalIcons.icons.filter((icon) => icon.category === id);
+    if (!matching.length) continue;
+    groups.push(`<div class="category-group" id="icons-${id}">
+      <h3 class="category-title">${escapeHtml(name[language])} <span class="count">${matching.length}</span></h3>
+      <div class="icon-grid">
+        ${matching.map((icon) => renderExternalIconCard(icon, language, labels)).join("\n        ")}
+      </div>
+    </div>`);
+  }
+  return `<section class="external-icons" id="external-icons" aria-labelledby="external-icons-heading">
+      <div class="section-heading">
+        <p class="index-label">${labels.externalLabel}</p>
+        <h2 id="external-icons-heading">${labels.externalTitle}</h2>
+        <p>${escapeHtml(externalIcons.provider.policy[language])} <a href="${escapeHtml(externalIcons.provider.catalogUrl)}" target="_blank" rel="noopener noreferrer">${labels.externalCatalog}</a></p>
+      </div>
+      ${groups.join("\n      ")}
+    </section>`;
+}
+
+function renderPage(markup, catalog, externalIcons, visible, logoSizes, language, labels) {
   const root = language === "en" ? "./" : "../";
   const assetBase = `${root}assets/`;
   const sections = [];
+  const navLinks = [];
+
   for (const status of ["approved", "sample"]) {
     const assets = visible.filter((asset) => asset.status === status);
     if (!assets.length) continue;
+    const categoryGroups = [];
+    for (const [useCaseId, useCaseName] of Object.entries(catalog.useCases)) {
+      const matching = assets.filter((asset) => catalog.recipes[asset.recipe].useCase === useCaseId);
+      if (!matching.length) continue;
+      const anchorId = `${status}-${useCaseId}`;
+      navLinks.push(`<a href="#${anchorId}">${escapeHtml(useCaseName[language])} (${matching.length})</a>`);
+      categoryGroups.push(`<div class="category-group" id="${anchorId}">
+        <h3 class="category-title">${escapeHtml(useCaseName[language])} <span class="count">${matching.length}</span></h3>
+        <div class="gallery-grid">
+          ${matching.map((asset) => renderCard(asset, catalog, language, labels, assetBase)).join("\n          ")}
+        </div>
+      </div>`);
+    }
     sections.push(`<section class="collection" aria-labelledby="${status}-heading">
       <div class="section-heading">
         <h2 id="${status}-heading">${labels[status]}</h2>
         ${status === "sample" ? `<p>${labels.sampleNote}</p>` : ""}
       </div>
-      <div class="gallery-grid">
-        ${assets.map((asset) => renderCard(asset, catalog, language, labels, assetBase)).join("\n        ")}
-      </div>
+      ${categoryGroups.join("\n      ")}
     </section>`);
   }
+
+  if (externalIcons) {
+    navLinks.push(`<a href="#external-icons">${labels.externalTitle} (${externalIcons.icons.length})</a>`);
+  }
+  navLinks.push(`<a href="#brand-heading">${labels.brandTitle}</a>`);
+
+  const categoryNav = `<nav class="category-nav" aria-label="${labels.categoriesNav}">
+      ${navLinks.join("\n      ")}
+    </nav>`;
 
   const logoSteps = logoSizes.map(({ file, width, height }) => {
     const size = width === height ? `${width} px` : `${width} × ${height} px`;
@@ -142,7 +224,9 @@ function renderPage(markup, catalog, visible, logoSizes, language, labels) {
     root,
     englishCurrent: language === "en" ? ' aria-current="page"' : "",
     koreanCurrent: language === "ko" ? ' aria-current="page"' : "",
+    categoryNav,
     collection: sections.join("\n    ") || `<p>${labels.empty}</p>`,
+    externalIcons: renderExternalIconsSection(externalIcons, language, labels),
     logoSteps: logoSteps.length
       ? `<ul class="logo-steps" aria-label="${labels.logoPreviews}">\n        ${logoSteps.join("\n        ")}\n      </ul>`
       : "",
@@ -151,7 +235,7 @@ function renderPage(markup, catalog, visible, logoSizes, language, labels) {
   return markup.replace(/\{\{(\w+)\}\}/g, (_, key) => values[key]);
 }
 
-export function buildSite(catalog, assetsUrl) {
+export function buildSite(catalog, assetsUrl, externalIcons = null) {
   const visible = Object.values(catalog.assets).filter((asset) => asset.status !== "archived");
   const markup = readFileSync(template, "utf8");
   const logoSizes = findLogoSizes();
@@ -173,7 +257,7 @@ export function buildSite(catalog, assetsUrl) {
     }
     mkdirSync(join(staging, "ko"));
     for (const [language, file] of [["en", "index.html"], ["ko", "ko/index.html"]]) {
-      writeFileSync(join(staging, file), renderPage(markup, catalog, visible, logoSizes, language, copy[language]));
+      writeFileSync(join(staging, file), renderPage(markup, catalog, externalIcons, visible, logoSizes, language, copy[language]));
     }
     copyFileSync(new URL("ko-redirect.html", import.meta.url), join(staging, "ko.html"));
     writeFileSync(join(staging, ".nojekyll"), "");
