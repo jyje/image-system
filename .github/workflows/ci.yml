@@ -20,5 +20,6 @@ jobs:
         with:
           node-version: '22'
           package-manager-cache: false
-      - run: node scripts/gallery.mjs check
-      - run: node scripts/gallery.mjs site
+      - run: corepack enable
+      - run: pnpm check
+      - run: pnpm site

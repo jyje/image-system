@@ -42,7 +42,7 @@ flowchart LR
 - 등록 항목은 이미지 경로, 용도와 레시피, 대체 텍스트, 제작 출처(`source`), 재사용 범위(`rights`)를 갖습니다. 갤러리 설명은 카탈로그에 `{ "en": "...", "ko": "..." }` 형식으로 기록합니다. 초기 생성 실험에서는 도구와 실행 조건을 `source`에 기록할 수 있습니다.
 - `file`을 대표 미리보기로 쓰고, 같은 이미지를 다른 형식이나 크기로 저장했다면 `variants`에 추가합니다. `quiet-tray-v1.svg`, `quiet-tray-v1.png`, `quiet-tray-v1-200x200.png`처럼 파일명에 같은 자산 ID를 씁니다. SVG, GIF, PNG, JPG, JPEG, WebP, AVIF를 지원하며, 구도나 주제가 달라지면 별도 자산 ID로 등록합니다.
 - `sample`은 비교용 예시, `approved`는 검수를 통과한 자산, `archived`는 활성 갤러리에서 내린 자산입니다. 보관 상태의 파일과 기록은 이전 사용처 추적에 활용합니다.
-- 등록 후 `node scripts/gallery.mjs build`와 `node scripts/gallery.mjs check`를 실행합니다. 자동 검증은 카탈로그와 영문·국문 갤러리의 동기화를 확인합니다. 실제 배치와 권한은 사람이 검수합니다.
+- 등록 후 `pnpm build`와 `pnpm check`를 실행합니다. 자동 검증은 카탈로그와 영문·국문 갤러리의 동기화를 확인합니다. 실제 배치와 권한은 사람이 검수합니다.
 
 ## 다른 프로젝트에서 재사용하기
 

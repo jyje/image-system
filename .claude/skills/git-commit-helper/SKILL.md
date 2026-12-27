@@ -46,5 +46,5 @@ Example
 
 1. Read the repository status, staged diff, and recent history. Scope the commit to the user's request. Keep related catalog, image, and generated gallery changes together. Preserve unrelated staged and unstaged work.
 2. Review file paths before staging. Keep credentials, private references, raw batches, local paths, and session metadata out of committed content and messages.
-3. Run the checks appropriate to the change. For gallery changes run `node scripts/gallery.mjs check` from the repository root.
+3. Run the checks appropriate to the change. For gallery changes run `pnpm check` from the repository root.
 4. When authorized to commit, stage explicit paths or hunks, review the staged diff, and run `git diff --cached --check` before committing. Verify the resulting hash, paths, and status. Keep push, release, and history rewriting separate from local commit authorization.

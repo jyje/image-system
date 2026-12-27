@@ -18,16 +18,17 @@ jyje 개인 프로젝트에 쓸 이미지를 만들고 다시 쓰는 저장소�
 
 GitHub나 Markdown 미리보기에서 [갤러리](gallery/README-ko.md)를 엽니다. 초기 방향을 비교할 수 있는 자체 제작 SVG 샘플 2종이 들어 있습니다. 샘플과 사용 승인 자산은 구분해 표시합니다.
 
-Node.js 22에서 갤러리를 갱신하고 검증할 수 있습니다. 외부 패키지 설치가 필요 없습니다.
+Node.js 22에서 Corepack과 pnpm으로 갤러리를 갱신하고 검증할 수 있습니다. 스크립트는 Node.js 기본 모듈만 사용합니다.
 
 ```sh
-node scripts/gallery.mjs build
-node scripts/gallery.mjs check
+corepack enable
+pnpm build
+pnpm check
 ```
 
 ## 정적 갤러리 미리보기
 
-`node scripts/gallery.mjs site`를 실행해 같은 카탈로그에서 영문·국문 페이지를 생성합니다. 영문은 `dist/gallery/index.html`, 국문은 `dist/gallery/ko/index.html`을 엽니다. 로컬에서 언어 전환을 보려면 `dist/gallery/`를 HTTP로 제공합니다. 이미지에 파일이 여러 개면 메뉴에서 형식이나 크기를 고릅니다. **URL 복사** 버튼은 선택한 파일의 `raw.githubusercontent.com` 주소를 복사합니다.
+`pnpm site`를 실행해 같은 카탈로그에서 영문·국문 페이지를 생성합니다. 영문은 `dist/gallery/index.html`, 국문은 `dist/gallery/ko/index.html`을 엽니다. 로컬에서 언어 전환을 보려면 `dist/gallery/`를 HTTP로 제공합니다. 이미지에 파일이 여러 개면 메뉴에서 형식이나 크기를 고릅니다. **URL 복사** 버튼은 선택한 파일의 `raw.githubusercontent.com` 주소를 복사합니다.
 
 복사한 Raw URL은 `main`의 파일을 가리킵니다. 갤러리에 표시하는 파일이 모두 `main`에 올라간 것을 확인한 뒤, `dist/gallery/`의 내용을 `gh-pages` 브랜치 루트에 게시합니다.
 

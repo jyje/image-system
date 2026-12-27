@@ -18,16 +18,17 @@ The default accent is the red-bean tone `#680C2C` shared by `jyje/profile` and `
 
 Browse the [gallery](gallery/README.md) on GitHub or in a Markdown preview. It includes two original SVG specimens for comparing candidate directions. The gallery separates specimens from approved assets.
 
-Use Node.js 22 to rebuild and check the gallery. These commands use only Node.js built-ins.
+Use Node.js 22 with Corepack and pnpm to rebuild and check the gallery. The scripts use only Node.js built-ins.
 
 ```sh
-node scripts/gallery.mjs build
-node scripts/gallery.mjs check
+corepack enable
+pnpm build
+pnpm check
 ```
 
 ## Static gallery preview
 
-Run `node scripts/gallery.mjs site` to build the English and Korean pages from the same catalog. Open `dist/gallery/index.html` for English or `dist/gallery/ko/index.html` for Korean. To preview language navigation locally, serve `dist/gallery/` over HTTP. When an image has multiple files, choose a format or size from its menu. **Copy URL** copies the selected file's `raw.githubusercontent.com` URL.
+Run `pnpm site` to build the English and Korean pages from the same catalog. Open `dist/gallery/index.html` for English or `dist/gallery/ko/index.html` for Korean. To preview language navigation locally, serve `dist/gallery/` over HTTP. When an image has multiple files, choose a format or size from its menu. **Copy URL** copies the selected file's `raw.githubusercontent.com` URL.
 
 Copied Raw URLs follow the file on `main`. Make sure each gallery file is available on `main` before publishing the contents of `dist/gallery/` to the root of `gh-pages`.
 

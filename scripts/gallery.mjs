@@ -199,7 +199,7 @@ function updateMarkdown(catalog, mode) {
     } else {
       assert(
         existsSync(output) && readFileSync(output, "utf8") === markdown,
-        `gallery/${labels.file} is missing or out of date. Run node scripts/gallery.mjs build.`,
+        `gallery/${labels.file} is missing or out of date. Run pnpm build.`,
       );
     }
   }
