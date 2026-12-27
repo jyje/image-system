@@ -27,26 +27,39 @@
       <h1>Image System</h1>
       <p>카테고리별 일러스트·도식 에셋, 브랜드 로고, 외부 아이콘 링크 모음입니다.</p>
     </div>
-    <nav class="category-nav" aria-label="카테고리">
-      <a href="#sample-empty-state">제품 빈 상태·UI 스팟 (6)</a>
-      <a href="#sample-editorial-banner">문서·OG 커버 배너 (6)</a>
-      <a href="#sample-architecture-concept">아키텍처 개념 도식 (4)</a>
-      <a href="#sample-repo-chrome">README·저장소 장식 (5)</a>
-      <a href="#sample-presentation-backdrop">발표·배경 패턴 (5)</a>
-      <a href="#sample-doc-marker">문서 성숙도 마커 (3)</a>
-      <a href="#sample-persona-scene">페르소나 캐릭터 상황 (3)</a>
-      <a href="#external-icons">Lobe Icons (25)</a>
-      <a href="#brand-heading">jyje 로고</a>
-    </nav>
-    <section class="collection" aria-labelledby="sample-heading">
+    <div class="gallery-toolbar">
+      <div class="search-row">
+        <label class="sr-only" for="gallery-search">에셋 및 태그 검색</label>
+        <input type="search" id="gallery-search" class="search-input" placeholder="제목, 태그, 포맷 검색 (예: agent, 에이전트, k8s, dark, png)" autocomplete="off">
+        <button type="button" id="search-clear" class="clear-btn" hidden>지우기</button>
+      </div>
+      <div class="category-filters" role="group" aria-label="카테고리 필터">
+        <button type="button" class="filter-pill" data-filter="all" aria-pressed="true">전체 <span class="pill-count">58</span></button>
+        <button type="button" class="filter-pill" data-filter="empty-state" aria-pressed="false">제품 빈 상태·UI 스팟 <span class="pill-count">6</span></button>
+        <button type="button" class="filter-pill" data-filter="editorial-banner" aria-pressed="false">문서·OG 커버 배너 <span class="pill-count">6</span></button>
+        <button type="button" class="filter-pill" data-filter="architecture-concept" aria-pressed="false">아키텍처 개념 도식 <span class="pill-count">4</span></button>
+        <button type="button" class="filter-pill" data-filter="repo-chrome" aria-pressed="false">README·저장소 장식 <span class="pill-count">5</span></button>
+        <button type="button" class="filter-pill" data-filter="presentation-backdrop" aria-pressed="false">발표·배경 패턴 <span class="pill-count">5</span></button>
+        <button type="button" class="filter-pill" data-filter="doc-marker" aria-pressed="false">문서 성숙도 마커 <span class="pill-count">3</span></button>
+        <button type="button" class="filter-pill" data-filter="persona-scene" aria-pressed="false">페르소나 캐릭터 상황 <span class="pill-count">3</span></button>
+        <button type="button" class="filter-pill" data-filter="external-icons" aria-pressed="false">Lobe Icons <span class="pill-count">25</span></button>
+        <button type="button" class="filter-pill" data-filter="brand" aria-pressed="false">jyje 로고 <span class="pill-count">1</span></button>
+      </div>
+      <div class="filter-meta">
+        <p id="filter-status" class="filter-status" role="status" data-template="전체 {total}개 중 {shown}개 표시 중" data-total="58">전체 58개 중 58개 표시 중</p>
+        <button type="button" id="filter-reset" class="reset-btn" hidden>필터 초기화</button>
+      </div>
+    </div>
+    <p id="empty-filter-state" class="empty-filter-state" hidden>일치하는 에셋이나 아이콘이 없습니다.</p>
+    <section class="collection" data-section aria-labelledby="sample-heading">
       <div class="section-heading">
         <h2 id="sample-heading">비교용 샘플</h2>
-        <p>유즈케이스 카테고리별로 정리했습니다. 모든 벡터 에셋은 동일한 SVG·PNG 쌍으로 제공합니다.</p>
+        <p>카테고리 필터나 태그 검색으로 바로 찾을 수 있습니다. 존재하는 파일 유형만 복사 버튼이 표시됩니다.</p>
       </div>
-      <div class="category-group" id="sample-empty-state">
-        <h3 class="category-title">제품 빈 상태·UI 스팟 <span class="count">6</span></h3>
+      <div class="category-group" data-group>
+        <h3 class="category-title">제품 빈 상태·UI 스팟 <span class="count" data-group-count>6</span></h3>
         <div class="gallery-grid">
-          <article class="photo-card" data-asset>
+          <article class="photo-card" data-asset data-filter-item data-category="empty-state" data-tags="empty-state,tray,ui,spot,light" data-search="quiet-tray-v1 quiet tray empty-state tray ui spot light svg png empty-state product empty and ui states 제품 빈 상태·ui 스팟 profile light soft outline a red-bean colored dot and short strokes float above a light gray tray against a pale pink circle. 연분홍 원을 배경으로 옅은 회색 트레이 위에 팥죽색 원과 짧은 선이 떠 있습니다.">
     <a class="photo-wrapper" href="../assets/quiet-tray-v1.svg" data-preview>
       <img class="photo-img" src="../assets/quiet-tray-v1.svg" width="400" height="400" alt="연분홍 원을 배경으로 옅은 회색 트레이 위에 팥죽색 원과 짧은 선이 떠 있습니다." loading="lazy">
     </a>
@@ -54,22 +67,22 @@
       <p class="index-label">제품 빈 상태·UI 스팟</p>
       <h4>Quiet Tray</h4>
       <p class="metadata">Profile Light · Soft Outline · 400 × 400</p>
+      <div class="tag-list">
+      <button type="button" class="tag-chip" data-tag="empty-state">#empty-state</button>
+      <button type="button" class="tag-chip" data-tag="tray">#tray</button>
+      <button type="button" class="tag-chip" data-tag="ui">#ui</button>
+      <button type="button" class="tag-chip" data-tag="spot">#spot</button>
+      <button type="button" class="tag-chip" data-tag="light">#light</button>
+    </div>
       <div class="actions">
-    <select id="quiet-tray-v1.svg-file" aria-label="이미지 형식과 크기">
-      <optgroup label="SVG">
-        <option value="../assets/quiet-tray-v1.svg" data-raw="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/quiet-tray-v1.svg">quiet-tray-v1.svg</option>
-      </optgroup>
-      <optgroup label="PNG">
-        <option value="../assets/quiet-tray-v1.png" data-raw="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/quiet-tray-v1.png">quiet-tray-v1.png</option>
-      </optgroup>
-    </select>
-    <button type="button" aria-describedby="quiet-tray-v1.svg-file" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/quiet-tray-v1.svg" data-copied="URL을 복사했습니다." data-manual="선택된 URL을 복사하세요.">URL 복사</button>
-    <input type="url" aria-label="GitHub Raw URL" readonly hidden>
+    <button type="button" class="copy-btn primary" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/quiet-tray-v1.svg" data-preview-src="../assets/quiet-tray-v1.svg" data-copied="SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">SVG 복사</button>
+    <button type="button" class="copy-btn secondary" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/quiet-tray-v1.png" data-preview-src="../assets/quiet-tray-v1.png" data-copied="PNG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">PNG 복사</button>
+    <input type="url" aria-label="Raw URL" readonly hidden>
     <span class="copy-status" role="status"></span>
   </div>
     </div>
   </article>
-          <article class="photo-card" data-asset>
+          <article class="photo-card" data-asset data-filter-item data-category="empty-state" data-tags="empty-state,search,no-results,ui,spot,light" data-search="spot-search-empty-v1 search empty empty-state search no-results ui spot light svg png empty-state product empty and ui states 제품 빈 상태·ui 스팟 profile light soft outline a minimal rounded card and a magnifying glass with a dashed lens and red-bean center dot sit over a pale pink circle. 연분홍 원 위에 간결한 카드와 점선 렌즈·팥죽색 중심점이 있는 돋보기가 놓여 있습니다.">
     <a class="photo-wrapper" href="../assets/spot-search-empty-v1.svg" data-preview>
       <img class="photo-img" src="../assets/spot-search-empty-v1.svg" width="400" height="400" alt="연분홍 원 위에 간결한 카드와 점선 렌즈·팥죽색 중심점이 있는 돋보기가 놓여 있습니다." loading="lazy">
     </a>
@@ -77,22 +90,23 @@
       <p class="index-label">제품 빈 상태·UI 스팟</p>
       <h4>Search Empty</h4>
       <p class="metadata">Profile Light · Soft Outline · 400 × 400</p>
+      <div class="tag-list">
+      <button type="button" class="tag-chip" data-tag="empty-state">#empty-state</button>
+      <button type="button" class="tag-chip" data-tag="search">#search</button>
+      <button type="button" class="tag-chip" data-tag="no-results">#no-results</button>
+      <button type="button" class="tag-chip" data-tag="ui">#ui</button>
+      <button type="button" class="tag-chip" data-tag="spot">#spot</button>
+      <button type="button" class="tag-chip" data-tag="light">#light</button>
+    </div>
       <div class="actions">
-    <select id="spot-search-empty-v1.svg-file" aria-label="이미지 형식과 크기">
-      <optgroup label="SVG">
-        <option value="../assets/spot-search-empty-v1.svg" data-raw="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/spot-search-empty-v1.svg">spot-search-empty-v1.svg</option>
-      </optgroup>
-      <optgroup label="PNG">
-        <option value="../assets/spot-search-empty-v1.png" data-raw="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/spot-search-empty-v1.png">spot-search-empty-v1.png</option>
-      </optgroup>
-    </select>
-    <button type="button" aria-describedby="spot-search-empty-v1.svg-file" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/spot-search-empty-v1.svg" data-copied="URL을 복사했습니다." data-manual="선택된 URL을 복사하세요.">URL 복사</button>
-    <input type="url" aria-label="GitHub Raw URL" readonly hidden>
+    <button type="button" class="copy-btn primary" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/spot-search-empty-v1.svg" data-preview-src="../assets/spot-search-empty-v1.svg" data-copied="SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">SVG 복사</button>
+    <button type="button" class="copy-btn secondary" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/spot-search-empty-v1.png" data-preview-src="../assets/spot-search-empty-v1.png" data-copied="PNG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">PNG 복사</button>
+    <input type="url" aria-label="Raw URL" readonly hidden>
     <span class="copy-status" role="status"></span>
   </div>
     </div>
   </article>
-          <article class="photo-card" data-asset>
+          <article class="photo-card" data-asset data-filter-item data-category="empty-state" data-tags="sync,loading,orbit,gitops,ui,spot,light" data-search="spot-syncing-orbit-v1 syncing orbit sync loading orbit gitops ui spot light svg png empty-state product empty and ui states 제품 빈 상태·ui 스팟 profile light soft outline two circular sync arrows sit inside a dashed orbital ring marked by two red-bean nodes on a pale pink circle. 연분홍 원 위의 점선 궤도 안에 순환 동기화 화살표와 2개의 팥죽색 노드가 배치되어 있습니다.">
     <a class="photo-wrapper" href="../assets/spot-syncing-orbit-v1.svg" data-preview>
       <img class="photo-img" src="../assets/spot-syncing-orbit-v1.svg" width="400" height="400" alt="연분홍 원 위의 점선 궤도 안에 순환 동기화 화살표와 2개의 팥죽색 노드가 배치되어 있습니다." loading="lazy">
     </a>
@@ -100,22 +114,24 @@
       <p class="index-label">제품 빈 상태·UI 스팟</p>
       <h4>Syncing Orbit</h4>
       <p class="metadata">Profile Light · Soft Outline · 400 × 400</p>
+      <div class="tag-list">
+      <button type="button" class="tag-chip" data-tag="sync">#sync</button>
+      <button type="button" class="tag-chip" data-tag="loading">#loading</button>
+      <button type="button" class="tag-chip" data-tag="orbit">#orbit</button>
+      <button type="button" class="tag-chip" data-tag="gitops">#gitops</button>
+      <button type="button" class="tag-chip" data-tag="ui">#ui</button>
+      <button type="button" class="tag-chip" data-tag="spot">#spot</button>
+      <button type="button" class="tag-chip" data-tag="light">#light</button>
+    </div>
       <div class="actions">
-    <select id="spot-syncing-orbit-v1.svg-file" aria-label="이미지 형식과 크기">
-      <optgroup label="SVG">
-        <option value="../assets/spot-syncing-orbit-v1.svg" data-raw="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/spot-syncing-orbit-v1.svg">spot-syncing-orbit-v1.svg</option>
-      </optgroup>
-      <optgroup label="PNG">
-        <option value="../assets/spot-syncing-orbit-v1.png" data-raw="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/spot-syncing-orbit-v1.png">spot-syncing-orbit-v1.png</option>
-      </optgroup>
-    </select>
-    <button type="button" aria-describedby="spot-syncing-orbit-v1.svg-file" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/spot-syncing-orbit-v1.svg" data-copied="URL을 복사했습니다." data-manual="선택된 URL을 복사하세요.">URL 복사</button>
-    <input type="url" aria-label="GitHub Raw URL" readonly hidden>
+    <button type="button" class="copy-btn primary" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/spot-syncing-orbit-v1.svg" data-preview-src="../assets/spot-syncing-orbit-v1.svg" data-copied="SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">SVG 복사</button>
+    <button type="button" class="copy-btn secondary" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/spot-syncing-orbit-v1.png" data-preview-src="../assets/spot-syncing-orbit-v1.png" data-copied="PNG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">PNG 복사</button>
+    <input type="url" aria-label="Raw URL" readonly hidden>
     <span class="copy-status" role="status"></span>
   </div>
     </div>
   </article>
-          <article class="photo-card" data-asset>
+          <article class="photo-card" data-asset data-filter-item data-category="empty-state" data-tags="error,offline,404,disconnect,ui,spot,light" data-search="spot-link-broken-v1 link broken error offline 404 disconnect ui spot light svg png empty-state product empty and ui states 제품 빈 상태·ui 스팟 profile light soft outline two compact node cards separated by a broken red-bean link and short alert strokes over a pale pink circle. 연분홍 원 위 두 개의 노드 카드 사이에 끊어진 팥죽색 연결선과 짧은 신호선이 표시되어 있습니다.">
     <a class="photo-wrapper" href="../assets/spot-link-broken-v1.svg" data-preview>
       <img class="photo-img" src="../assets/spot-link-broken-v1.svg" width="400" height="400" alt="연분홍 원 위 두 개의 노드 카드 사이에 끊어진 팥죽색 연결선과 짧은 신호선이 표시되어 있습니다." loading="lazy">
     </a>
@@ -123,22 +139,24 @@
       <p class="index-label">제품 빈 상태·UI 스팟</p>
       <h4>Link Broken</h4>
       <p class="metadata">Profile Light · Soft Outline · 400 × 400</p>
+      <div class="tag-list">
+      <button type="button" class="tag-chip" data-tag="error">#error</button>
+      <button type="button" class="tag-chip" data-tag="offline">#offline</button>
+      <button type="button" class="tag-chip" data-tag="404">#404</button>
+      <button type="button" class="tag-chip" data-tag="disconnect">#disconnect</button>
+      <button type="button" class="tag-chip" data-tag="ui">#ui</button>
+      <button type="button" class="tag-chip" data-tag="spot">#spot</button>
+      <button type="button" class="tag-chip" data-tag="light">#light</button>
+    </div>
       <div class="actions">
-    <select id="spot-link-broken-v1.svg-file" aria-label="이미지 형식과 크기">
-      <optgroup label="SVG">
-        <option value="../assets/spot-link-broken-v1.svg" data-raw="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/spot-link-broken-v1.svg">spot-link-broken-v1.svg</option>
-      </optgroup>
-      <optgroup label="PNG">
-        <option value="../assets/spot-link-broken-v1.png" data-raw="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/spot-link-broken-v1.png">spot-link-broken-v1.png</option>
-      </optgroup>
-    </select>
-    <button type="button" aria-describedby="spot-link-broken-v1.svg-file" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/spot-link-broken-v1.svg" data-copied="URL을 복사했습니다." data-manual="선택된 URL을 복사하세요.">URL 복사</button>
-    <input type="url" aria-label="GitHub Raw URL" readonly hidden>
+    <button type="button" class="copy-btn primary" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/spot-link-broken-v1.svg" data-preview-src="../assets/spot-link-broken-v1.svg" data-copied="SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">SVG 복사</button>
+    <button type="button" class="copy-btn secondary" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/spot-link-broken-v1.png" data-preview-src="../assets/spot-link-broken-v1.png" data-copied="PNG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">PNG 복사</button>
+    <input type="url" aria-label="Raw URL" readonly hidden>
     <span class="copy-status" role="status"></span>
   </div>
     </div>
   </article>
-          <article class="photo-card" data-asset>
+          <article class="photo-card" data-asset data-filter-item data-category="empty-state" data-tags="auth,security,rbac,shield,ui,spot,light" data-search="spot-access-gate-v1 access gate auth security rbac shield ui spot light svg png empty-state product empty and ui states 제품 빈 상태·ui 스팟 profile light soft outline a clean outlined shield with a light gray inner plate and red-bean keyhole silhouette over a pale pink circle. 연분홍 원 위에 옅은 회색 내부 면과 팥죽색 열쇠구멍 실루엣이 담긴 방패가 있습니다.">
     <a class="photo-wrapper" href="../assets/spot-access-gate-v1.svg" data-preview>
       <img class="photo-img" src="../assets/spot-access-gate-v1.svg" width="400" height="400" alt="연분홍 원 위에 옅은 회색 내부 면과 팥죽색 열쇠구멍 실루엣이 담긴 방패가 있습니다." loading="lazy">
     </a>
@@ -146,22 +164,24 @@
       <p class="index-label">제품 빈 상태·UI 스팟</p>
       <h4>Access Gate</h4>
       <p class="metadata">Profile Light · Soft Outline · 400 × 400</p>
+      <div class="tag-list">
+      <button type="button" class="tag-chip" data-tag="auth">#auth</button>
+      <button type="button" class="tag-chip" data-tag="security">#security</button>
+      <button type="button" class="tag-chip" data-tag="rbac">#rbac</button>
+      <button type="button" class="tag-chip" data-tag="shield">#shield</button>
+      <button type="button" class="tag-chip" data-tag="ui">#ui</button>
+      <button type="button" class="tag-chip" data-tag="spot">#spot</button>
+      <button type="button" class="tag-chip" data-tag="light">#light</button>
+    </div>
       <div class="actions">
-    <select id="spot-access-gate-v1.svg-file" aria-label="이미지 형식과 크기">
-      <optgroup label="SVG">
-        <option value="../assets/spot-access-gate-v1.svg" data-raw="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/spot-access-gate-v1.svg">spot-access-gate-v1.svg</option>
-      </optgroup>
-      <optgroup label="PNG">
-        <option value="../assets/spot-access-gate-v1.png" data-raw="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/spot-access-gate-v1.png">spot-access-gate-v1.png</option>
-      </optgroup>
-    </select>
-    <button type="button" aria-describedby="spot-access-gate-v1.svg-file" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/spot-access-gate-v1.svg" data-copied="URL을 복사했습니다." data-manual="선택된 URL을 복사하세요.">URL 복사</button>
-    <input type="url" aria-label="GitHub Raw URL" readonly hidden>
+    <button type="button" class="copy-btn primary" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/spot-access-gate-v1.svg" data-preview-src="../assets/spot-access-gate-v1.svg" data-copied="SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">SVG 복사</button>
+    <button type="button" class="copy-btn secondary" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/spot-access-gate-v1.png" data-preview-src="../assets/spot-access-gate-v1.png" data-copied="PNG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">PNG 복사</button>
+    <input type="url" aria-label="Raw URL" readonly hidden>
     <span class="copy-status" role="status"></span>
   </div>
     </div>
   </article>
-          <article class="photo-card" data-asset>
+          <article class="photo-card" data-asset data-filter-item data-category="empty-state" data-tags="success,deploy,release,check,ui,spot,light" data-search="spot-deploy-ready-v1 deploy ready success deploy release check ui spot light svg png empty-state product empty and ui states 제품 빈 상태·ui 스팟 profile light soft outline a minimal window frame showing a crisp red-bean checkmark with celebratory spark strokes above it on a pale pink circle. 연분홍 원 위 간결한 창 프레임 안에 팥죽색 체크 표시가 있고 위쪽에 짧은 스파크 선이 떠 있습니다.">
     <a class="photo-wrapper" href="../assets/spot-deploy-ready-v1.svg" data-preview>
       <img class="photo-img" src="../assets/spot-deploy-ready-v1.svg" width="400" height="400" alt="연분홍 원 위 간결한 창 프레임 안에 팥죽색 체크 표시가 있고 위쪽에 짧은 스파크 선이 떠 있습니다." loading="lazy">
     </a>
@@ -169,27 +189,29 @@
       <p class="index-label">제품 빈 상태·UI 스팟</p>
       <h4>Deploy Ready</h4>
       <p class="metadata">Profile Light · Soft Outline · 400 × 400</p>
+      <div class="tag-list">
+      <button type="button" class="tag-chip" data-tag="success">#success</button>
+      <button type="button" class="tag-chip" data-tag="deploy">#deploy</button>
+      <button type="button" class="tag-chip" data-tag="release">#release</button>
+      <button type="button" class="tag-chip" data-tag="check">#check</button>
+      <button type="button" class="tag-chip" data-tag="ui">#ui</button>
+      <button type="button" class="tag-chip" data-tag="spot">#spot</button>
+      <button type="button" class="tag-chip" data-tag="light">#light</button>
+    </div>
       <div class="actions">
-    <select id="spot-deploy-ready-v1.svg-file" aria-label="이미지 형식과 크기">
-      <optgroup label="SVG">
-        <option value="../assets/spot-deploy-ready-v1.svg" data-raw="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/spot-deploy-ready-v1.svg">spot-deploy-ready-v1.svg</option>
-      </optgroup>
-      <optgroup label="PNG">
-        <option value="../assets/spot-deploy-ready-v1.png" data-raw="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/spot-deploy-ready-v1.png">spot-deploy-ready-v1.png</option>
-      </optgroup>
-    </select>
-    <button type="button" aria-describedby="spot-deploy-ready-v1.svg-file" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/spot-deploy-ready-v1.svg" data-copied="URL을 복사했습니다." data-manual="선택된 URL을 복사하세요.">URL 복사</button>
-    <input type="url" aria-label="GitHub Raw URL" readonly hidden>
+    <button type="button" class="copy-btn primary" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/spot-deploy-ready-v1.svg" data-preview-src="../assets/spot-deploy-ready-v1.svg" data-copied="SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">SVG 복사</button>
+    <button type="button" class="copy-btn secondary" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/spot-deploy-ready-v1.png" data-preview-src="../assets/spot-deploy-ready-v1.png" data-copied="PNG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">PNG 복사</button>
+    <input type="url" aria-label="Raw URL" readonly hidden>
     <span class="copy-status" role="status"></span>
   </div>
     </div>
   </article>
         </div>
       </div>
-      <div class="category-group" id="sample-editorial-banner">
-        <h3 class="category-title">문서·OG 커버 배너 <span class="count">6</span></h3>
+      <div class="category-group" data-group>
+        <h3 class="category-title">문서·OG 커버 배너 <span class="count" data-group-count>6</span></h3>
         <div class="gallery-grid">
-          <article class="photo-card" data-asset>
+          <article class="photo-card" data-asset data-filter-item data-category="editorial-banner" data-tags="banner,cover,wave,editorial,dark" data-search="tideline-v1 tideline banner cover wave editorial dark svg png editorial-banner document and og cover banner 문서·og 커버 배너 profile dark layered cutout a pink sun and layered waves sit on the right against a dark blue-gray background. 짙은 청회색 바탕 오른쪽에 분홍색 해와 겹겹이 쌓인 파도가 있습니다.">
     <a class="photo-wrapper" href="../assets/tideline-v1.svg" data-preview>
       <img class="photo-img" src="../assets/tideline-v1.svg" width="800" height="450" alt="짙은 청회색 바탕 오른쪽에 분홍색 해와 겹겹이 쌓인 파도가 있습니다." loading="lazy">
     </a>
@@ -197,22 +219,22 @@
       <p class="index-label">문서·OG 커버 배너</p>
       <h4>Tideline</h4>
       <p class="metadata">Profile Dark · Layered Cutout · 800 × 450</p>
+      <div class="tag-list">
+      <button type="button" class="tag-chip" data-tag="banner">#banner</button>
+      <button type="button" class="tag-chip" data-tag="cover">#cover</button>
+      <button type="button" class="tag-chip" data-tag="wave">#wave</button>
+      <button type="button" class="tag-chip" data-tag="editorial">#editorial</button>
+      <button type="button" class="tag-chip" data-tag="dark">#dark</button>
+    </div>
       <div class="actions">
-    <select id="tideline-v1.svg-file" aria-label="이미지 형식과 크기">
-      <optgroup label="SVG">
-        <option value="../assets/tideline-v1.svg" data-raw="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/tideline-v1.svg">tideline-v1.svg</option>
-      </optgroup>
-      <optgroup label="PNG">
-        <option value="../assets/tideline-v1.png" data-raw="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/tideline-v1.png">tideline-v1.png</option>
-      </optgroup>
-    </select>
-    <button type="button" aria-describedby="tideline-v1.svg-file" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/tideline-v1.svg" data-copied="URL을 복사했습니다." data-manual="선택된 URL을 복사하세요.">URL 복사</button>
-    <input type="url" aria-label="GitHub Raw URL" readonly hidden>
+    <button type="button" class="copy-btn primary" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/tideline-v1.svg" data-preview-src="../assets/tideline-v1.svg" data-copied="SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">SVG 복사</button>
+    <button type="button" class="copy-btn secondary" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/tideline-v1.png" data-preview-src="../assets/tideline-v1.png" data-copied="PNG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">PNG 복사</button>
+    <input type="url" aria-label="Raw URL" readonly hidden>
     <span class="copy-status" role="status"></span>
   </div>
     </div>
   </article>
-          <article class="photo-card" data-asset>
+          <article class="photo-card" data-asset data-filter-item data-category="editorial-banner" data-tags="og,cover,agent,llm,mesh,network,dark" data-search="cover-agent-mesh-v1 agent mesh cover og cover agent llm mesh network dark svg png editorial-banner document and og cover banner 문서·og 커버 배너 profile dark layered cutout a dark slate banner leaving the left open for titles and showing an orbital network of pink and pale nodes on the right. 왼쪽 제목 여백을 비운 짙은 청회색 배너 오른쪽에 분홍과 미색 노드의 순환 네트워크가 배치되어 있습니다.">
     <a class="photo-wrapper" href="../assets/cover-agent-mesh-v1.svg" data-preview>
       <img class="photo-img" src="../assets/cover-agent-mesh-v1.svg" width="1200" height="630" alt="왼쪽 제목 여백을 비운 짙은 청회색 배너 오른쪽에 분홍과 미색 노드의 순환 네트워크가 배치되어 있습니다." loading="lazy">
     </a>
@@ -220,22 +242,24 @@
       <p class="index-label">문서·OG 커버 배너</p>
       <h4>Agent Mesh Cover</h4>
       <p class="metadata">Profile Dark · Layered Cutout · 1200 × 630</p>
+      <div class="tag-list">
+      <button type="button" class="tag-chip" data-tag="og">#og</button>
+      <button type="button" class="tag-chip" data-tag="cover">#cover</button>
+      <button type="button" class="tag-chip" data-tag="agent">#agent</button>
+      <button type="button" class="tag-chip" data-tag="llm">#llm</button>
+      <button type="button" class="tag-chip" data-tag="mesh">#mesh</button>
+      <button type="button" class="tag-chip" data-tag="network">#network</button>
+      <button type="button" class="tag-chip" data-tag="dark">#dark</button>
+    </div>
       <div class="actions">
-    <select id="cover-agent-mesh-v1.svg-file" aria-label="이미지 형식과 크기">
-      <optgroup label="SVG">
-        <option value="../assets/cover-agent-mesh-v1.svg" data-raw="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/cover-agent-mesh-v1.svg">cover-agent-mesh-v1.svg</option>
-      </optgroup>
-      <optgroup label="PNG">
-        <option value="../assets/cover-agent-mesh-v1.png" data-raw="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/cover-agent-mesh-v1.png">cover-agent-mesh-v1.png</option>
-      </optgroup>
-    </select>
-    <button type="button" aria-describedby="cover-agent-mesh-v1.svg-file" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/cover-agent-mesh-v1.svg" data-copied="URL을 복사했습니다." data-manual="선택된 URL을 복사하세요.">URL 복사</button>
-    <input type="url" aria-label="GitHub Raw URL" readonly hidden>
+    <button type="button" class="copy-btn primary" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/cover-agent-mesh-v1.svg" data-preview-src="../assets/cover-agent-mesh-v1.svg" data-copied="SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">SVG 복사</button>
+    <button type="button" class="copy-btn secondary" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/cover-agent-mesh-v1.png" data-preview-src="../assets/cover-agent-mesh-v1.png" data-copied="PNG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">PNG 복사</button>
+    <input type="url" aria-label="Raw URL" readonly hidden>
     <span class="copy-status" role="status"></span>
   </div>
     </div>
   </article>
-          <article class="photo-card" data-asset>
+          <article class="photo-card" data-asset data-filter-item data-category="editorial-banner" data-tags="og,cover,kubernetes,k8s,cluster,infra,dark" data-search="cover-cluster-strata-v1 cluster strata cover og cover kubernetes k8s cluster infra dark svg png editorial-banner document and og cover banner 문서·og 커버 배너 profile dark layered cutout a dark banner with three hexagonal cluster nodes linked by dashed pink lines on the right side. 짙은 바탕 오른쪽에 분홍 점선으로 연결된 3개의 육각 클러스터 노드가 놓인 커버 배너입니다.">
     <a class="photo-wrapper" href="../assets/cover-cluster-strata-v1.svg" data-preview>
       <img class="photo-img" src="../assets/cover-cluster-strata-v1.svg" width="1200" height="630" alt="짙은 바탕 오른쪽에 분홍 점선으로 연결된 3개의 육각 클러스터 노드가 놓인 커버 배너입니다." loading="lazy">
     </a>
@@ -243,22 +267,24 @@
       <p class="index-label">문서·OG 커버 배너</p>
       <h4>Cluster Strata Cover</h4>
       <p class="metadata">Profile Dark · Layered Cutout · 1200 × 630</p>
+      <div class="tag-list">
+      <button type="button" class="tag-chip" data-tag="og">#og</button>
+      <button type="button" class="tag-chip" data-tag="cover">#cover</button>
+      <button type="button" class="tag-chip" data-tag="kubernetes">#kubernetes</button>
+      <button type="button" class="tag-chip" data-tag="k8s">#k8s</button>
+      <button type="button" class="tag-chip" data-tag="cluster">#cluster</button>
+      <button type="button" class="tag-chip" data-tag="infra">#infra</button>
+      <button type="button" class="tag-chip" data-tag="dark">#dark</button>
+    </div>
       <div class="actions">
-    <select id="cover-cluster-strata-v1.svg-file" aria-label="이미지 형식과 크기">
-      <optgroup label="SVG">
-        <option value="../assets/cover-cluster-strata-v1.svg" data-raw="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/cover-cluster-strata-v1.svg">cover-cluster-strata-v1.svg</option>
-      </optgroup>
-      <optgroup label="PNG">
-        <option value="../assets/cover-cluster-strata-v1.png" data-raw="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/cover-cluster-strata-v1.png">cover-cluster-strata-v1.png</option>
-      </optgroup>
-    </select>
-    <button type="button" aria-describedby="cover-cluster-strata-v1.svg-file" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/cover-cluster-strata-v1.svg" data-copied="URL을 복사했습니다." data-manual="선택된 URL을 복사하세요.">URL 복사</button>
-    <input type="url" aria-label="GitHub Raw URL" readonly hidden>
+    <button type="button" class="copy-btn primary" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/cover-cluster-strata-v1.svg" data-preview-src="../assets/cover-cluster-strata-v1.svg" data-copied="SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">SVG 복사</button>
+    <button type="button" class="copy-btn secondary" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/cover-cluster-strata-v1.png" data-preview-src="../assets/cover-cluster-strata-v1.png" data-copied="PNG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">PNG 복사</button>
+    <input type="url" aria-label="Raw URL" readonly hidden>
     <span class="copy-status" role="status"></span>
   </div>
     </div>
   </article>
-          <article class="photo-card" data-asset>
+          <article class="photo-card" data-asset data-filter-item data-category="editorial-banner" data-tags="og,cover,mlops,pipeline,cicd,gitops,dark" data-search="cover-pipeline-ribbon-v1 pipeline ribbon cover og cover mlops pipeline cicd gitops dark svg png editorial-banner document and og cover banner 문서·og 커버 배너 profile dark layered cutout a dark banner showing a stepped workflow ribbon rising through three stage nodes with a pink active segment on the right. 짙은 바탕 오른쪽에 분홍 활성 구간을 포함한 3단계 계단형 파이프라인 리본이 상승하는 커버 배너입니다.">
     <a class="photo-wrapper" href="../assets/cover-pipeline-ribbon-v1.svg" data-preview>
       <img class="photo-img" src="../assets/cover-pipeline-ribbon-v1.svg" width="1200" height="630" alt="짙은 바탕 오른쪽에 분홍 활성 구간을 포함한 3단계 계단형 파이프라인 리본이 상승하는 커버 배너입니다." loading="lazy">
     </a>
@@ -266,22 +292,24 @@
       <p class="index-label">문서·OG 커버 배너</p>
       <h4>Pipeline Ribbon Cover</h4>
       <p class="metadata">Profile Dark · Layered Cutout · 1200 × 630</p>
+      <div class="tag-list">
+      <button type="button" class="tag-chip" data-tag="og">#og</button>
+      <button type="button" class="tag-chip" data-tag="cover">#cover</button>
+      <button type="button" class="tag-chip" data-tag="mlops">#mlops</button>
+      <button type="button" class="tag-chip" data-tag="pipeline">#pipeline</button>
+      <button type="button" class="tag-chip" data-tag="cicd">#cicd</button>
+      <button type="button" class="tag-chip" data-tag="gitops">#gitops</button>
+      <button type="button" class="tag-chip" data-tag="dark">#dark</button>
+    </div>
       <div class="actions">
-    <select id="cover-pipeline-ribbon-v1.svg-file" aria-label="이미지 형식과 크기">
-      <optgroup label="SVG">
-        <option value="../assets/cover-pipeline-ribbon-v1.svg" data-raw="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/cover-pipeline-ribbon-v1.svg">cover-pipeline-ribbon-v1.svg</option>
-      </optgroup>
-      <optgroup label="PNG">
-        <option value="../assets/cover-pipeline-ribbon-v1.png" data-raw="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/cover-pipeline-ribbon-v1.png">cover-pipeline-ribbon-v1.png</option>
-      </optgroup>
-    </select>
-    <button type="button" aria-describedby="cover-pipeline-ribbon-v1.svg-file" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/cover-pipeline-ribbon-v1.svg" data-copied="URL을 복사했습니다." data-manual="선택된 URL을 복사하세요.">URL 복사</button>
-    <input type="url" aria-label="GitHub Raw URL" readonly hidden>
+    <button type="button" class="copy-btn primary" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/cover-pipeline-ribbon-v1.svg" data-preview-src="../assets/cover-pipeline-ribbon-v1.svg" data-copied="SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">SVG 복사</button>
+    <button type="button" class="copy-btn secondary" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/cover-pipeline-ribbon-v1.png" data-preview-src="../assets/cover-pipeline-ribbon-v1.png" data-copied="PNG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">PNG 복사</button>
+    <input type="url" aria-label="Raw URL" readonly hidden>
     <span class="copy-status" role="status"></span>
   </div>
     </div>
   </article>
-          <article class="photo-card" data-asset>
+          <article class="photo-card" data-asset data-filter-item data-category="editorial-banner" data-tags="og,cover,spatial,3d,cv,digital-twin,dark" data-search="cover-spatial-contour-v1 spatial contour cover og cover spatial 3d cv digital-twin dark svg png editorial-banner document and og cover banner 문서·og 커버 배너 profile dark layered cutout a dark banner with stacked isometric wireframe planes and a glowing pink top diamond on the right. 짙은 바탕 오른쪽에 적층된 아이소메트릭 와이어프레임 평면과 분홍색 상단 마름모가 배치된 배너입니다.">
     <a class="photo-wrapper" href="../assets/cover-spatial-contour-v1.svg" data-preview>
       <img class="photo-img" src="../assets/cover-spatial-contour-v1.svg" width="1200" height="630" alt="짙은 바탕 오른쪽에 적층된 아이소메트릭 와이어프레임 평면과 분홍색 상단 마름모가 배치된 배너입니다." loading="lazy">
     </a>
@@ -289,22 +317,24 @@
       <p class="index-label">문서·OG 커버 배너</p>
       <h4>Spatial Contour Cover</h4>
       <p class="metadata">Profile Dark · Layered Cutout · 1200 × 630</p>
+      <div class="tag-list">
+      <button type="button" class="tag-chip" data-tag="og">#og</button>
+      <button type="button" class="tag-chip" data-tag="cover">#cover</button>
+      <button type="button" class="tag-chip" data-tag="spatial">#spatial</button>
+      <button type="button" class="tag-chip" data-tag="3d">#3d</button>
+      <button type="button" class="tag-chip" data-tag="cv">#cv</button>
+      <button type="button" class="tag-chip" data-tag="digital-twin">#digital-twin</button>
+      <button type="button" class="tag-chip" data-tag="dark">#dark</button>
+    </div>
       <div class="actions">
-    <select id="cover-spatial-contour-v1.svg-file" aria-label="이미지 형식과 크기">
-      <optgroup label="SVG">
-        <option value="../assets/cover-spatial-contour-v1.svg" data-raw="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/cover-spatial-contour-v1.svg">cover-spatial-contour-v1.svg</option>
-      </optgroup>
-      <optgroup label="PNG">
-        <option value="../assets/cover-spatial-contour-v1.png" data-raw="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/cover-spatial-contour-v1.png">cover-spatial-contour-v1.png</option>
-      </optgroup>
-    </select>
-    <button type="button" aria-describedby="cover-spatial-contour-v1.svg-file" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/cover-spatial-contour-v1.svg" data-copied="URL을 복사했습니다." data-manual="선택된 URL을 복사하세요.">URL 복사</button>
-    <input type="url" aria-label="GitHub Raw URL" readonly hidden>
+    <button type="button" class="copy-btn primary" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/cover-spatial-contour-v1.svg" data-preview-src="../assets/cover-spatial-contour-v1.svg" data-copied="SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">SVG 복사</button>
+    <button type="button" class="copy-btn secondary" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/cover-spatial-contour-v1.png" data-preview-src="../assets/cover-spatial-contour-v1.png" data-copied="PNG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">PNG 복사</button>
+    <input type="url" aria-label="Raw URL" readonly hidden>
     <span class="copy-status" role="status"></span>
   </div>
     </div>
   </article>
-          <article class="photo-card" data-asset>
+          <article class="photo-card" data-asset data-filter-item data-category="editorial-banner" data-tags="og,cover,blog,wiki,notes,digital-garden,light" data-search="cover-garden-sheets-v1 garden sheets cover og cover blog wiki notes digital-garden light svg png editorial-banner document and og cover banner 문서·og 커버 배너 profile light layered cutout a light banner with open white space on the left and two overlapping note sheets linked by a dashed red-bean line on the right. 왼쪽 흰 여백을 비우고 오른쪽 연분홍 원 위에 팥죽색 점선으로 이어진 두 장의 노트가 겹쳐 있는 배너입니다.">
     <a class="photo-wrapper" href="../assets/cover-garden-sheets-v1.svg" data-preview>
       <img class="photo-img" src="../assets/cover-garden-sheets-v1.svg" width="1200" height="630" alt="왼쪽 흰 여백을 비우고 오른쪽 연분홍 원 위에 팥죽색 점선으로 이어진 두 장의 노트가 겹쳐 있는 배너입니다." loading="lazy">
     </a>
@@ -312,27 +342,29 @@
       <p class="index-label">문서·OG 커버 배너</p>
       <h4>Garden Sheets Cover</h4>
       <p class="metadata">Profile Light · Layered Cutout · 1200 × 630</p>
+      <div class="tag-list">
+      <button type="button" class="tag-chip" data-tag="og">#og</button>
+      <button type="button" class="tag-chip" data-tag="cover">#cover</button>
+      <button type="button" class="tag-chip" data-tag="blog">#blog</button>
+      <button type="button" class="tag-chip" data-tag="wiki">#wiki</button>
+      <button type="button" class="tag-chip" data-tag="notes">#notes</button>
+      <button type="button" class="tag-chip" data-tag="digital-garden">#digital-garden</button>
+      <button type="button" class="tag-chip" data-tag="light">#light</button>
+    </div>
       <div class="actions">
-    <select id="cover-garden-sheets-v1.svg-file" aria-label="이미지 형식과 크기">
-      <optgroup label="SVG">
-        <option value="../assets/cover-garden-sheets-v1.svg" data-raw="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/cover-garden-sheets-v1.svg">cover-garden-sheets-v1.svg</option>
-      </optgroup>
-      <optgroup label="PNG">
-        <option value="../assets/cover-garden-sheets-v1.png" data-raw="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/cover-garden-sheets-v1.png">cover-garden-sheets-v1.png</option>
-      </optgroup>
-    </select>
-    <button type="button" aria-describedby="cover-garden-sheets-v1.svg-file" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/cover-garden-sheets-v1.svg" data-copied="URL을 복사했습니다." data-manual="선택된 URL을 복사하세요.">URL 복사</button>
-    <input type="url" aria-label="GitHub Raw URL" readonly hidden>
+    <button type="button" class="copy-btn primary" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/cover-garden-sheets-v1.svg" data-preview-src="../assets/cover-garden-sheets-v1.svg" data-copied="SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">SVG 복사</button>
+    <button type="button" class="copy-btn secondary" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/cover-garden-sheets-v1.png" data-preview-src="../assets/cover-garden-sheets-v1.png" data-copied="PNG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">PNG 복사</button>
+    <input type="url" aria-label="Raw URL" readonly hidden>
     <span class="copy-status" role="status"></span>
   </div>
     </div>
   </article>
         </div>
       </div>
-      <div class="category-group" id="sample-architecture-concept">
-        <h3 class="category-title">아키텍처 개념 도식 <span class="count">4</span></h3>
+      <div class="category-group" data-group>
+        <h3 class="category-title">아키텍처 개념 도식 <span class="count" data-group-count>4</span></h3>
         <div class="gallery-grid">
-          <article class="photo-card" data-asset>
+          <article class="photo-card" data-asset data-filter-item data-category="architecture-concept" data-tags="architecture,diagram,agent,loop,llm,workflow" data-search="concept-agent-loop-v1 agent loop concept architecture diagram agent loop llm workflow svg png architecture-concept architecture concept diagram 아키텍처 개념 도식 profile light technical diagram four rounded stage blocks arranged around a circular orbit with one red-bean active arc and central core. 원형 궤도 둘레에 4개의 단계 블록이 배치되고 하나의 팥죽색 활성 호와 중심 코어가 강조된 개념 도식입니다.">
     <a class="photo-wrapper" href="../assets/concept-agent-loop-v1.svg" data-preview>
       <img class="photo-img" src="../assets/concept-agent-loop-v1.svg" width="600" height="360" alt="원형 궤도 둘레에 4개의 단계 블록이 배치되고 하나의 팥죽색 활성 호와 중심 코어가 강조된 개념 도식입니다." loading="lazy">
     </a>
@@ -340,22 +372,23 @@
       <p class="index-label">아키텍처 개념 도식</p>
       <h4>Agent Loop Concept</h4>
       <p class="metadata">Profile Light · Technical Diagram · 600 × 360</p>
+      <div class="tag-list">
+      <button type="button" class="tag-chip" data-tag="architecture">#architecture</button>
+      <button type="button" class="tag-chip" data-tag="diagram">#diagram</button>
+      <button type="button" class="tag-chip" data-tag="agent">#agent</button>
+      <button type="button" class="tag-chip" data-tag="loop">#loop</button>
+      <button type="button" class="tag-chip" data-tag="llm">#llm</button>
+      <button type="button" class="tag-chip" data-tag="workflow">#workflow</button>
+    </div>
       <div class="actions">
-    <select id="concept-agent-loop-v1.svg-file" aria-label="이미지 형식과 크기">
-      <optgroup label="SVG">
-        <option value="../assets/concept-agent-loop-v1.svg" data-raw="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/concept-agent-loop-v1.svg">concept-agent-loop-v1.svg</option>
-      </optgroup>
-      <optgroup label="PNG">
-        <option value="../assets/concept-agent-loop-v1.png" data-raw="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/concept-agent-loop-v1.png">concept-agent-loop-v1.png</option>
-      </optgroup>
-    </select>
-    <button type="button" aria-describedby="concept-agent-loop-v1.svg-file" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/concept-agent-loop-v1.svg" data-copied="URL을 복사했습니다." data-manual="선택된 URL을 복사하세요.">URL 복사</button>
-    <input type="url" aria-label="GitHub Raw URL" readonly hidden>
+    <button type="button" class="copy-btn primary" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/concept-agent-loop-v1.svg" data-preview-src="../assets/concept-agent-loop-v1.svg" data-copied="SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">SVG 복사</button>
+    <button type="button" class="copy-btn secondary" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/concept-agent-loop-v1.png" data-preview-src="../assets/concept-agent-loop-v1.png" data-copied="PNG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">PNG 복사</button>
+    <input type="url" aria-label="Raw URL" readonly hidden>
     <span class="copy-status" role="status"></span>
   </div>
     </div>
   </article>
-          <article class="photo-card" data-asset>
+          <article class="photo-card" data-asset data-filter-item data-category="architecture-concept" data-tags="architecture,diagram,hybrid,cloud,on-prem,infra" data-search="concept-hybrid-bridge-v1 hybrid bridge concept architecture diagram hybrid cloud on-prem infra svg png architecture-concept architecture concept diagram 아키텍처 개념 도식 profile light technical diagram a minimalist cloud outline on the left and a three-tier server rack on the right connected by a dashed red-bean bridge. 왼쪽의 클라우드 윤곽과 오른쪽 3단 서버 랙이 팥죽색 점선 브리지로 연결된 개념 도식입니다.">
     <a class="photo-wrapper" href="../assets/concept-hybrid-bridge-v1.svg" data-preview>
       <img class="photo-img" src="../assets/concept-hybrid-bridge-v1.svg" width="600" height="360" alt="왼쪽의 클라우드 윤곽과 오른쪽 3단 서버 랙이 팥죽색 점선 브리지로 연결된 개념 도식입니다." loading="lazy">
     </a>
@@ -363,22 +396,23 @@
       <p class="index-label">아키텍처 개념 도식</p>
       <h4>Hybrid Bridge Concept</h4>
       <p class="metadata">Profile Light · Technical Diagram · 600 × 360</p>
+      <div class="tag-list">
+      <button type="button" class="tag-chip" data-tag="architecture">#architecture</button>
+      <button type="button" class="tag-chip" data-tag="diagram">#diagram</button>
+      <button type="button" class="tag-chip" data-tag="hybrid">#hybrid</button>
+      <button type="button" class="tag-chip" data-tag="cloud">#cloud</button>
+      <button type="button" class="tag-chip" data-tag="on-prem">#on-prem</button>
+      <button type="button" class="tag-chip" data-tag="infra">#infra</button>
+    </div>
       <div class="actions">
-    <select id="concept-hybrid-bridge-v1.svg-file" aria-label="이미지 형식과 크기">
-      <optgroup label="SVG">
-        <option value="../assets/concept-hybrid-bridge-v1.svg" data-raw="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/concept-hybrid-bridge-v1.svg">concept-hybrid-bridge-v1.svg</option>
-      </optgroup>
-      <optgroup label="PNG">
-        <option value="../assets/concept-hybrid-bridge-v1.png" data-raw="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/concept-hybrid-bridge-v1.png">concept-hybrid-bridge-v1.png</option>
-      </optgroup>
-    </select>
-    <button type="button" aria-describedby="concept-hybrid-bridge-v1.svg-file" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/concept-hybrid-bridge-v1.svg" data-copied="URL을 복사했습니다." data-manual="선택된 URL을 복사하세요.">URL 복사</button>
-    <input type="url" aria-label="GitHub Raw URL" readonly hidden>
+    <button type="button" class="copy-btn primary" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/concept-hybrid-bridge-v1.svg" data-preview-src="../assets/concept-hybrid-bridge-v1.svg" data-copied="SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">SVG 복사</button>
+    <button type="button" class="copy-btn secondary" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/concept-hybrid-bridge-v1.png" data-preview-src="../assets/concept-hybrid-bridge-v1.png" data-copied="PNG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">PNG 복사</button>
+    <input type="url" aria-label="Raw URL" readonly hidden>
     <span class="copy-status" role="status"></span>
   </div>
     </div>
   </article>
-          <article class="photo-card" data-asset>
+          <article class="photo-card" data-asset data-filter-item data-category="architecture-concept" data-tags="architecture,diagram,mlops,dag,pipeline,training" data-search="concept-ml-dag-v1 ml pipeline dag concept architecture diagram mlops dag pipeline training svg png architecture-concept architecture concept diagram 아키텍처 개념 도식 profile light technical diagram four sequential square pipeline nodes with dashed feedback arcs and the third stage highlighted in red-bean and pale pink. 점선 피드백 경로와 함께 4개의 순차 파이프라인 노드가 이어지고 세 번째 단계가 팥죽색으로 강조된 도식입니다.">
     <a class="photo-wrapper" href="../assets/concept-ml-dag-v1.svg" data-preview>
       <img class="photo-img" src="../assets/concept-ml-dag-v1.svg" width="600" height="360" alt="점선 피드백 경로와 함께 4개의 순차 파이프라인 노드가 이어지고 세 번째 단계가 팥죽색으로 강조된 도식입니다." loading="lazy">
     </a>
@@ -386,22 +420,23 @@
       <p class="index-label">아키텍처 개념 도식</p>
       <h4>ML Pipeline DAG Concept</h4>
       <p class="metadata">Profile Light · Technical Diagram · 600 × 360</p>
+      <div class="tag-list">
+      <button type="button" class="tag-chip" data-tag="architecture">#architecture</button>
+      <button type="button" class="tag-chip" data-tag="diagram">#diagram</button>
+      <button type="button" class="tag-chip" data-tag="mlops">#mlops</button>
+      <button type="button" class="tag-chip" data-tag="dag">#dag</button>
+      <button type="button" class="tag-chip" data-tag="pipeline">#pipeline</button>
+      <button type="button" class="tag-chip" data-tag="training">#training</button>
+    </div>
       <div class="actions">
-    <select id="concept-ml-dag-v1.svg-file" aria-label="이미지 형식과 크기">
-      <optgroup label="SVG">
-        <option value="../assets/concept-ml-dag-v1.svg" data-raw="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/concept-ml-dag-v1.svg">concept-ml-dag-v1.svg</option>
-      </optgroup>
-      <optgroup label="PNG">
-        <option value="../assets/concept-ml-dag-v1.png" data-raw="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/concept-ml-dag-v1.png">concept-ml-dag-v1.png</option>
-      </optgroup>
-    </select>
-    <button type="button" aria-describedby="concept-ml-dag-v1.svg-file" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/concept-ml-dag-v1.svg" data-copied="URL을 복사했습니다." data-manual="선택된 URL을 복사하세요.">URL 복사</button>
-    <input type="url" aria-label="GitHub Raw URL" readonly hidden>
+    <button type="button" class="copy-btn primary" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/concept-ml-dag-v1.svg" data-preview-src="../assets/concept-ml-dag-v1.svg" data-copied="SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">SVG 복사</button>
+    <button type="button" class="copy-btn secondary" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/concept-ml-dag-v1.png" data-preview-src="../assets/concept-ml-dag-v1.png" data-copied="PNG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">PNG 복사</button>
+    <input type="url" aria-label="Raw URL" readonly hidden>
     <span class="copy-status" role="status"></span>
   </div>
     </div>
   </article>
-          <article class="photo-card" data-asset>
+          <article class="photo-card" data-asset data-filter-item data-category="architecture-concept" data-tags="architecture,diagram,security,sandbox,guardrail,devsecops" data-search="concept-guardrail-box-v1 guardrail sandbox concept architecture diagram security sandbox guardrail devsecops svg png architecture-concept architecture concept diagram 아키텍처 개념 도식 profile light technical diagram three nested rounded boundary frames with a dashed outer perimeter, a red-bean guardrail border, and a pale pink core. 점선 외곽 경계, 팥죽색 가드레일 프레임, 연분홍 핵심 영역이 중첩된 샌드박스 개념 도식입니다.">
     <a class="photo-wrapper" href="../assets/concept-guardrail-box-v1.svg" data-preview>
       <img class="photo-img" src="../assets/concept-guardrail-box-v1.svg" width="600" height="360" alt="점선 외곽 경계, 팥죽색 가드레일 프레임, 연분홍 핵심 영역이 중첩된 샌드박스 개념 도식입니다." loading="lazy">
     </a>
@@ -409,27 +444,28 @@
       <p class="index-label">아키텍처 개념 도식</p>
       <h4>Guardrail Sandbox Concept</h4>
       <p class="metadata">Profile Light · Technical Diagram · 600 × 360</p>
+      <div class="tag-list">
+      <button type="button" class="tag-chip" data-tag="architecture">#architecture</button>
+      <button type="button" class="tag-chip" data-tag="diagram">#diagram</button>
+      <button type="button" class="tag-chip" data-tag="security">#security</button>
+      <button type="button" class="tag-chip" data-tag="sandbox">#sandbox</button>
+      <button type="button" class="tag-chip" data-tag="guardrail">#guardrail</button>
+      <button type="button" class="tag-chip" data-tag="devsecops">#devsecops</button>
+    </div>
       <div class="actions">
-    <select id="concept-guardrail-box-v1.svg-file" aria-label="이미지 형식과 크기">
-      <optgroup label="SVG">
-        <option value="../assets/concept-guardrail-box-v1.svg" data-raw="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/concept-guardrail-box-v1.svg">concept-guardrail-box-v1.svg</option>
-      </optgroup>
-      <optgroup label="PNG">
-        <option value="../assets/concept-guardrail-box-v1.png" data-raw="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/concept-guardrail-box-v1.png">concept-guardrail-box-v1.png</option>
-      </optgroup>
-    </select>
-    <button type="button" aria-describedby="concept-guardrail-box-v1.svg-file" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/concept-guardrail-box-v1.svg" data-copied="URL을 복사했습니다." data-manual="선택된 URL을 복사하세요.">URL 복사</button>
-    <input type="url" aria-label="GitHub Raw URL" readonly hidden>
+    <button type="button" class="copy-btn primary" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/concept-guardrail-box-v1.svg" data-preview-src="../assets/concept-guardrail-box-v1.svg" data-copied="SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">SVG 복사</button>
+    <button type="button" class="copy-btn secondary" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/concept-guardrail-box-v1.png" data-preview-src="../assets/concept-guardrail-box-v1.png" data-copied="PNG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">PNG 복사</button>
+    <input type="url" aria-label="Raw URL" readonly hidden>
     <span class="copy-status" role="status"></span>
   </div>
     </div>
   </article>
         </div>
       </div>
-      <div class="category-group" id="sample-repo-chrome">
-        <h3 class="category-title">README·저장소 장식 <span class="count">5</span></h3>
+      <div class="category-group" data-group>
+        <h3 class="category-title">README·저장소 장식 <span class="count" data-group-count>5</span></h3>
         <div class="gallery-grid">
-          <article class="photo-card" data-asset>
+          <article class="photo-card" data-asset data-filter-item data-category="repo-chrome" data-tags="readme,header,banner,github,light" data-search="banner-readme-light-v1 readme header light readme header banner github light svg png repo-chrome readme and repository chrome readme·저장소 장식 profile light layered cutout a wide white readme header strip with a subtle red-bean rule on the bottom left and concentric geometric rings on the right. 왼쪽 하단에 팥죽색 기준선, 오른쪽에 동심원 기하학 마크가 놓인 라이트 readme 헤더 스트립입니다.">
     <a class="photo-wrapper" href="../assets/banner-readme-light-v1.svg" data-preview>
       <img class="photo-img" src="../assets/banner-readme-light-v1.svg" width="1280" height="240" alt="왼쪽 하단에 팥죽색 기준선, 오른쪽에 동심원 기하학 마크가 놓인 라이트 README 헤더 스트립입니다." loading="lazy">
     </a>
@@ -437,22 +473,22 @@
       <p class="index-label">README·저장소 장식</p>
       <h4>README Header Light</h4>
       <p class="metadata">Profile Light · Layered Cutout · 1280 × 240</p>
+      <div class="tag-list">
+      <button type="button" class="tag-chip" data-tag="readme">#readme</button>
+      <button type="button" class="tag-chip" data-tag="header">#header</button>
+      <button type="button" class="tag-chip" data-tag="banner">#banner</button>
+      <button type="button" class="tag-chip" data-tag="github">#github</button>
+      <button type="button" class="tag-chip" data-tag="light">#light</button>
+    </div>
       <div class="actions">
-    <select id="banner-readme-light-v1.svg-file" aria-label="이미지 형식과 크기">
-      <optgroup label="SVG">
-        <option value="../assets/banner-readme-light-v1.svg" data-raw="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/banner-readme-light-v1.svg">banner-readme-light-v1.svg</option>
-      </optgroup>
-      <optgroup label="PNG">
-        <option value="../assets/banner-readme-light-v1.png" data-raw="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/banner-readme-light-v1.png">banner-readme-light-v1.png</option>
-      </optgroup>
-    </select>
-    <button type="button" aria-describedby="banner-readme-light-v1.svg-file" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/banner-readme-light-v1.svg" data-copied="URL을 복사했습니다." data-manual="선택된 URL을 복사하세요.">URL 복사</button>
-    <input type="url" aria-label="GitHub Raw URL" readonly hidden>
+    <button type="button" class="copy-btn primary" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/banner-readme-light-v1.svg" data-preview-src="../assets/banner-readme-light-v1.svg" data-copied="SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">SVG 복사</button>
+    <button type="button" class="copy-btn secondary" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/banner-readme-light-v1.png" data-preview-src="../assets/banner-readme-light-v1.png" data-copied="PNG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">PNG 복사</button>
+    <input type="url" aria-label="Raw URL" readonly hidden>
     <span class="copy-status" role="status"></span>
   </div>
     </div>
   </article>
-          <article class="photo-card" data-asset>
+          <article class="photo-card" data-asset data-filter-item data-category="repo-chrome" data-tags="readme,header,banner,github,dark" data-search="banner-readme-dark-v1 readme header dark readme header banner github dark svg png repo-chrome readme and repository chrome readme·저장소 장식 profile dark layered cutout a wide dark slate readme header strip paired with the light variant, featuring a pink bottom rule and concentric rings on the right. 라이트 배너와 짝을 이루는 짙은 청회색 readme 헤더 스트립으로, 분홍 기준선과 우측 동심원 마크가 있습니다.">
     <a class="photo-wrapper" href="../assets/banner-readme-dark-v1.svg" data-preview>
       <img class="photo-img" src="../assets/banner-readme-dark-v1.svg" width="1280" height="240" alt="라이트 배너와 짝을 이루는 짙은 청회색 README 헤더 스트립으로, 분홍 기준선과 우측 동심원 마크가 있습니다." loading="lazy">
     </a>
@@ -460,22 +496,22 @@
       <p class="index-label">README·저장소 장식</p>
       <h4>README Header Dark</h4>
       <p class="metadata">Profile Dark · Layered Cutout · 1280 × 240</p>
+      <div class="tag-list">
+      <button type="button" class="tag-chip" data-tag="readme">#readme</button>
+      <button type="button" class="tag-chip" data-tag="header">#header</button>
+      <button type="button" class="tag-chip" data-tag="banner">#banner</button>
+      <button type="button" class="tag-chip" data-tag="github">#github</button>
+      <button type="button" class="tag-chip" data-tag="dark">#dark</button>
+    </div>
       <div class="actions">
-    <select id="banner-readme-dark-v1.svg-file" aria-label="이미지 형식과 크기">
-      <optgroup label="SVG">
-        <option value="../assets/banner-readme-dark-v1.svg" data-raw="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/banner-readme-dark-v1.svg">banner-readme-dark-v1.svg</option>
-      </optgroup>
-      <optgroup label="PNG">
-        <option value="../assets/banner-readme-dark-v1.png" data-raw="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/banner-readme-dark-v1.png">banner-readme-dark-v1.png</option>
-      </optgroup>
-    </select>
-    <button type="button" aria-describedby="banner-readme-dark-v1.svg-file" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/banner-readme-dark-v1.svg" data-copied="URL을 복사했습니다." data-manual="선택된 URL을 복사하세요.">URL 복사</button>
-    <input type="url" aria-label="GitHub Raw URL" readonly hidden>
+    <button type="button" class="copy-btn primary" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/banner-readme-dark-v1.svg" data-preview-src="../assets/banner-readme-dark-v1.svg" data-copied="SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">SVG 복사</button>
+    <button type="button" class="copy-btn secondary" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/banner-readme-dark-v1.png" data-preview-src="../assets/banner-readme-dark-v1.png" data-copied="PNG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">PNG 복사</button>
+    <input type="url" aria-label="Raw URL" readonly hidden>
     <span class="copy-status" role="status"></span>
   </div>
     </div>
   </article>
-          <article class="photo-card" data-asset>
+          <article class="photo-card" data-asset data-filter-item data-category="repo-chrome" data-tags="readme,divider,separator,rule,markdown" data-search="divider-redbean-rule-v1 red-bean rule divider readme divider separator rule markdown svg png repo-chrome readme and repository chrome readme·저장소 장식 profile light soft outline a thin horizontal divider line centered on a red-bean dot flanked by two subtle slate dots. 양옆의 작은 청회색 점과 중앙 팥죽색 점을 중심으로 이어진 얇은 수평 구분선입니다.">
     <a class="photo-wrapper" href="../assets/divider-redbean-rule-v1.svg" data-preview>
       <img class="photo-img" src="../assets/divider-redbean-rule-v1.svg" width="800" height="24" alt="양옆의 작은 청회색 점과 중앙 팥죽색 점을 중심으로 이어진 얇은 수평 구분선입니다." loading="lazy">
     </a>
@@ -483,22 +519,22 @@
       <p class="index-label">README·저장소 장식</p>
       <h4>Red-bean Rule Divider</h4>
       <p class="metadata">Profile Light · Soft Outline · 800 × 24</p>
+      <div class="tag-list">
+      <button type="button" class="tag-chip" data-tag="readme">#readme</button>
+      <button type="button" class="tag-chip" data-tag="divider">#divider</button>
+      <button type="button" class="tag-chip" data-tag="separator">#separator</button>
+      <button type="button" class="tag-chip" data-tag="rule">#rule</button>
+      <button type="button" class="tag-chip" data-tag="markdown">#markdown</button>
+    </div>
       <div class="actions">
-    <select id="divider-redbean-rule-v1.svg-file" aria-label="이미지 형식과 크기">
-      <optgroup label="SVG">
-        <option value="../assets/divider-redbean-rule-v1.svg" data-raw="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/divider-redbean-rule-v1.svg">divider-redbean-rule-v1.svg</option>
-      </optgroup>
-      <optgroup label="PNG">
-        <option value="../assets/divider-redbean-rule-v1.png" data-raw="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/divider-redbean-rule-v1.png">divider-redbean-rule-v1.png</option>
-      </optgroup>
-    </select>
-    <button type="button" aria-describedby="divider-redbean-rule-v1.svg-file" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/divider-redbean-rule-v1.svg" data-copied="URL을 복사했습니다." data-manual="선택된 URL을 복사하세요.">URL 복사</button>
-    <input type="url" aria-label="GitHub Raw URL" readonly hidden>
+    <button type="button" class="copy-btn primary" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/divider-redbean-rule-v1.svg" data-preview-src="../assets/divider-redbean-rule-v1.svg" data-copied="SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">SVG 복사</button>
+    <button type="button" class="copy-btn secondary" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/divider-redbean-rule-v1.png" data-preview-src="../assets/divider-redbean-rule-v1.png" data-copied="PNG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">PNG 복사</button>
+    <input type="url" aria-label="Raw URL" readonly hidden>
     <span class="copy-status" role="status"></span>
   </div>
     </div>
   </article>
-          <article class="photo-card" data-asset>
+          <article class="photo-card" data-asset data-filter-item data-category="repo-chrome" data-tags="stamp,badge,pilot,experiment,repo" data-search="stamp-pilot-v1 pilot seal stamp stamp badge pilot experiment repo svg png repo-chrome readme and repository chrome readme·저장소 장식 profile light soft outline a circular stamp with a dashed outer ring, solid inner ring, and four-point red-bean spark at the center. 점선 외곽 원과 실선 내부 원 중앙에 4방향 팥죽색 스파크가 담긴 파일럿 스탬프입니다.">
     <a class="photo-wrapper" href="../assets/stamp-pilot-v1.svg" data-preview>
       <img class="photo-img" src="../assets/stamp-pilot-v1.svg" width="160" height="160" alt="점선 외곽 원과 실선 내부 원 중앙에 4방향 팥죽색 스파크가 담긴 파일럿 스탬프입니다." loading="lazy">
     </a>
@@ -506,22 +542,22 @@
       <p class="index-label">README·저장소 장식</p>
       <h4>Pilot Seal Stamp</h4>
       <p class="metadata">Profile Light · Soft Outline · 160 × 160</p>
+      <div class="tag-list">
+      <button type="button" class="tag-chip" data-tag="stamp">#stamp</button>
+      <button type="button" class="tag-chip" data-tag="badge">#badge</button>
+      <button type="button" class="tag-chip" data-tag="pilot">#pilot</button>
+      <button type="button" class="tag-chip" data-tag="experiment">#experiment</button>
+      <button type="button" class="tag-chip" data-tag="repo">#repo</button>
+    </div>
       <div class="actions">
-    <select id="stamp-pilot-v1.svg-file" aria-label="이미지 형식과 크기">
-      <optgroup label="SVG">
-        <option value="../assets/stamp-pilot-v1.svg" data-raw="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/stamp-pilot-v1.svg">stamp-pilot-v1.svg</option>
-      </optgroup>
-      <optgroup label="PNG">
-        <option value="../assets/stamp-pilot-v1.png" data-raw="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/stamp-pilot-v1.png">stamp-pilot-v1.png</option>
-      </optgroup>
-    </select>
-    <button type="button" aria-describedby="stamp-pilot-v1.svg-file" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/stamp-pilot-v1.svg" data-copied="URL을 복사했습니다." data-manual="선택된 URL을 복사하세요.">URL 복사</button>
-    <input type="url" aria-label="GitHub Raw URL" readonly hidden>
+    <button type="button" class="copy-btn primary" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/stamp-pilot-v1.svg" data-preview-src="../assets/stamp-pilot-v1.svg" data-copied="SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">SVG 복사</button>
+    <button type="button" class="copy-btn secondary" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/stamp-pilot-v1.png" data-preview-src="../assets/stamp-pilot-v1.png" data-copied="PNG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">PNG 복사</button>
+    <input type="url" aria-label="Raw URL" readonly hidden>
     <span class="copy-status" role="status"></span>
   </div>
     </div>
   </article>
-          <article class="photo-card" data-asset>
+          <article class="photo-card" data-asset data-filter-item data-category="repo-chrome" data-tags="stamp,badge,active,production,verified,repo" data-search="stamp-active-v1 active seal stamp stamp badge active production verified repo svg png repo-chrome readme and repository chrome readme·저장소 장식 profile light soft outline a circular stamp with a pale pink border band, dark ink inner ring, and crisp red-bean checkmark at the center. 연분홍 외곽 링과 진한 잉크 내부 원 중앙에 팥죽색 체크 표시가 담긴 활성 상태 스탬프입니다.">
     <a class="photo-wrapper" href="../assets/stamp-active-v1.svg" data-preview>
       <img class="photo-img" src="../assets/stamp-active-v1.svg" width="160" height="160" alt="연분홍 외곽 링과 진한 잉크 내부 원 중앙에 팥죽색 체크 표시가 담긴 활성 상태 스탬프입니다." loading="lazy">
     </a>
@@ -529,27 +565,28 @@
       <p class="index-label">README·저장소 장식</p>
       <h4>Active Seal Stamp</h4>
       <p class="metadata">Profile Light · Soft Outline · 160 × 160</p>
+      <div class="tag-list">
+      <button type="button" class="tag-chip" data-tag="stamp">#stamp</button>
+      <button type="button" class="tag-chip" data-tag="badge">#badge</button>
+      <button type="button" class="tag-chip" data-tag="active">#active</button>
+      <button type="button" class="tag-chip" data-tag="production">#production</button>
+      <button type="button" class="tag-chip" data-tag="verified">#verified</button>
+      <button type="button" class="tag-chip" data-tag="repo">#repo</button>
+    </div>
       <div class="actions">
-    <select id="stamp-active-v1.svg-file" aria-label="이미지 형식과 크기">
-      <optgroup label="SVG">
-        <option value="../assets/stamp-active-v1.svg" data-raw="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/stamp-active-v1.svg">stamp-active-v1.svg</option>
-      </optgroup>
-      <optgroup label="PNG">
-        <option value="../assets/stamp-active-v1.png" data-raw="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/stamp-active-v1.png">stamp-active-v1.png</option>
-      </optgroup>
-    </select>
-    <button type="button" aria-describedby="stamp-active-v1.svg-file" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/stamp-active-v1.svg" data-copied="URL을 복사했습니다." data-manual="선택된 URL을 복사하세요.">URL 복사</button>
-    <input type="url" aria-label="GitHub Raw URL" readonly hidden>
+    <button type="button" class="copy-btn primary" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/stamp-active-v1.svg" data-preview-src="../assets/stamp-active-v1.svg" data-copied="SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">SVG 복사</button>
+    <button type="button" class="copy-btn secondary" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/stamp-active-v1.png" data-preview-src="../assets/stamp-active-v1.png" data-copied="PNG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">PNG 복사</button>
+    <input type="url" aria-label="Raw URL" readonly hidden>
     <span class="copy-status" role="status"></span>
   </div>
     </div>
   </article>
         </div>
       </div>
-      <div class="category-group" id="sample-presentation-backdrop">
-        <h3 class="category-title">발표·배경 패턴 <span class="count">5</span></h3>
+      <div class="category-group" data-group>
+        <h3 class="category-title">발표·배경 패턴 <span class="count" data-group-count>5</span></h3>
         <div class="gallery-grid">
-          <article class="photo-card" data-asset>
+          <article class="photo-card" data-asset data-filter-item data-category="presentation-backdrop" data-tags="slide,presentation,slidev,cover,16x9,dark" data-search="slide-cover-dark-v1 slide cover dark slide presentation slidev cover 16x9 dark svg png presentation-backdrop presentation and pattern backdrop 발표·배경 패턴 profile dark layered cutout a 16:9 dark presentation title canvas with a pink rule at the bottom left and layered curves and a pink circle on the right. 왼쪽 하단 분홍 기준선과 오른쪽 겹친 곡선·분홍 원으로 구성된 16:9 다크 발표 표지 캔버스입니다.">
     <a class="photo-wrapper" href="../assets/slide-cover-dark-v1.svg" data-preview>
       <img class="photo-img" src="../assets/slide-cover-dark-v1.svg" width="1600" height="900" alt="왼쪽 하단 분홍 기준선과 오른쪽 겹친 곡선·분홍 원으로 구성된 16:9 다크 발표 표지 캔버스입니다." loading="lazy">
     </a>
@@ -557,22 +594,23 @@
       <p class="index-label">발표·배경 패턴</p>
       <h4>Slide Cover Dark</h4>
       <p class="metadata">Profile Dark · Layered Cutout · 1600 × 900</p>
+      <div class="tag-list">
+      <button type="button" class="tag-chip" data-tag="slide">#slide</button>
+      <button type="button" class="tag-chip" data-tag="presentation">#presentation</button>
+      <button type="button" class="tag-chip" data-tag="slidev">#slidev</button>
+      <button type="button" class="tag-chip" data-tag="cover">#cover</button>
+      <button type="button" class="tag-chip" data-tag="16x9">#16x9</button>
+      <button type="button" class="tag-chip" data-tag="dark">#dark</button>
+    </div>
       <div class="actions">
-    <select id="slide-cover-dark-v1.svg-file" aria-label="이미지 형식과 크기">
-      <optgroup label="SVG">
-        <option value="../assets/slide-cover-dark-v1.svg" data-raw="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/slide-cover-dark-v1.svg">slide-cover-dark-v1.svg</option>
-      </optgroup>
-      <optgroup label="PNG">
-        <option value="../assets/slide-cover-dark-v1.png" data-raw="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/slide-cover-dark-v1.png">slide-cover-dark-v1.png</option>
-      </optgroup>
-    </select>
-    <button type="button" aria-describedby="slide-cover-dark-v1.svg-file" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/slide-cover-dark-v1.svg" data-copied="URL을 복사했습니다." data-manual="선택된 URL을 복사하세요.">URL 복사</button>
-    <input type="url" aria-label="GitHub Raw URL" readonly hidden>
+    <button type="button" class="copy-btn primary" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/slide-cover-dark-v1.svg" data-preview-src="../assets/slide-cover-dark-v1.svg" data-copied="SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">SVG 복사</button>
+    <button type="button" class="copy-btn secondary" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/slide-cover-dark-v1.png" data-preview-src="../assets/slide-cover-dark-v1.png" data-copied="PNG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">PNG 복사</button>
+    <input type="url" aria-label="Raw URL" readonly hidden>
     <span class="copy-status" role="status"></span>
   </div>
     </div>
   </article>
-          <article class="photo-card" data-asset>
+          <article class="photo-card" data-asset data-filter-item data-category="presentation-backdrop" data-tags="slide,presentation,slidev,divider,chapter,16x9,dark" data-search="slide-section-divider-v1 slide section divider slide presentation slidev divider chapter 16x9 dark svg png presentation-backdrop presentation and pattern backdrop 발표·배경 패턴 profile dark layered cutout a 16:9 dark section divider slide with a vertical pink bar separating a left geometric emblem column from a wide open right area. 왼쪽 기하학 엠블럼 영역과 넓은 오른쪽 본문 영역을 분홍 수직선으로 나눈 16:9 다크 챕터 전환 배경입니다.">
     <a class="photo-wrapper" href="../assets/slide-section-divider-v1.svg" data-preview>
       <img class="photo-img" src="../assets/slide-section-divider-v1.svg" width="1600" height="900" alt="왼쪽 기하학 엠블럼 영역과 넓은 오른쪽 본문 영역을 분홍 수직선으로 나눈 16:9 다크 챕터 전환 배경입니다." loading="lazy">
     </a>
@@ -580,22 +618,24 @@
       <p class="index-label">발표·배경 패턴</p>
       <h4>Slide Section Divider</h4>
       <p class="metadata">Profile Dark · Layered Cutout · 1600 × 900</p>
+      <div class="tag-list">
+      <button type="button" class="tag-chip" data-tag="slide">#slide</button>
+      <button type="button" class="tag-chip" data-tag="presentation">#presentation</button>
+      <button type="button" class="tag-chip" data-tag="slidev">#slidev</button>
+      <button type="button" class="tag-chip" data-tag="divider">#divider</button>
+      <button type="button" class="tag-chip" data-tag="chapter">#chapter</button>
+      <button type="button" class="tag-chip" data-tag="16x9">#16x9</button>
+      <button type="button" class="tag-chip" data-tag="dark">#dark</button>
+    </div>
       <div class="actions">
-    <select id="slide-section-divider-v1.svg-file" aria-label="이미지 형식과 크기">
-      <optgroup label="SVG">
-        <option value="../assets/slide-section-divider-v1.svg" data-raw="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/slide-section-divider-v1.svg">slide-section-divider-v1.svg</option>
-      </optgroup>
-      <optgroup label="PNG">
-        <option value="../assets/slide-section-divider-v1.png" data-raw="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/slide-section-divider-v1.png">slide-section-divider-v1.png</option>
-      </optgroup>
-    </select>
-    <button type="button" aria-describedby="slide-section-divider-v1.svg-file" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/slide-section-divider-v1.svg" data-copied="URL을 복사했습니다." data-manual="선택된 URL을 복사하세요.">URL 복사</button>
-    <input type="url" aria-label="GitHub Raw URL" readonly hidden>
+    <button type="button" class="copy-btn primary" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/slide-section-divider-v1.svg" data-preview-src="../assets/slide-section-divider-v1.svg" data-copied="SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">SVG 복사</button>
+    <button type="button" class="copy-btn secondary" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/slide-section-divider-v1.png" data-preview-src="../assets/slide-section-divider-v1.png" data-copied="PNG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">PNG 복사</button>
+    <input type="url" aria-label="Raw URL" readonly hidden>
     <span class="copy-status" role="status"></span>
   </div>
     </div>
   </article>
-          <article class="photo-card" data-asset>
+          <article class="photo-card" data-asset data-filter-item data-category="presentation-backdrop" data-tags="slide,presentation,slidev,cover,16x9,light" data-search="slide-cover-light-v1 slide cover light slide presentation slidev cover 16x9 light svg png presentation-backdrop presentation and pattern backdrop 발표·배경 패턴 profile light layered cutout a 16:9 light presentation canvas with open white title space on the left and concentric pink, white, and ink circles on the right. 왼쪽 순백 제목 영역과 오른쪽 연분홍·흰색·잉크 동심원 마크로 구성된 16:9 라이트 발표 표지 배경입니다.">
     <a class="photo-wrapper" href="../assets/slide-cover-light-v1.svg" data-preview>
       <img class="photo-img" src="../assets/slide-cover-light-v1.svg" width="1600" height="900" alt="왼쪽 순백 제목 영역과 오른쪽 연분홍·흰색·잉크 동심원 마크로 구성된 16:9 라이트 발표 표지 배경입니다." loading="lazy">
     </a>
@@ -603,22 +643,23 @@
       <p class="index-label">발표·배경 패턴</p>
       <h4>Slide Cover Light</h4>
       <p class="metadata">Profile Light · Layered Cutout · 1600 × 900</p>
+      <div class="tag-list">
+      <button type="button" class="tag-chip" data-tag="slide">#slide</button>
+      <button type="button" class="tag-chip" data-tag="presentation">#presentation</button>
+      <button type="button" class="tag-chip" data-tag="slidev">#slidev</button>
+      <button type="button" class="tag-chip" data-tag="cover">#cover</button>
+      <button type="button" class="tag-chip" data-tag="16x9">#16x9</button>
+      <button type="button" class="tag-chip" data-tag="light">#light</button>
+    </div>
       <div class="actions">
-    <select id="slide-cover-light-v1.svg-file" aria-label="이미지 형식과 크기">
-      <optgroup label="SVG">
-        <option value="../assets/slide-cover-light-v1.svg" data-raw="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/slide-cover-light-v1.svg">slide-cover-light-v1.svg</option>
-      </optgroup>
-      <optgroup label="PNG">
-        <option value="../assets/slide-cover-light-v1.png" data-raw="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/slide-cover-light-v1.png">slide-cover-light-v1.png</option>
-      </optgroup>
-    </select>
-    <button type="button" aria-describedby="slide-cover-light-v1.svg-file" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/slide-cover-light-v1.svg" data-copied="URL을 복사했습니다." data-manual="선택된 URL을 복사하세요.">URL 복사</button>
-    <input type="url" aria-label="GitHub Raw URL" readonly hidden>
+    <button type="button" class="copy-btn primary" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/slide-cover-light-v1.svg" data-preview-src="../assets/slide-cover-light-v1.svg" data-copied="SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">SVG 복사</button>
+    <button type="button" class="copy-btn secondary" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/slide-cover-light-v1.png" data-preview-src="../assets/slide-cover-light-v1.png" data-copied="PNG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">PNG 복사</button>
+    <input type="url" aria-label="Raw URL" readonly hidden>
     <span class="copy-status" role="status"></span>
   </div>
     </div>
   </article>
-          <article class="photo-card" data-asset>
+          <article class="photo-card" data-asset data-filter-item data-category="presentation-backdrop" data-tags="pattern,texture,dot-grid,background,tile,light" data-search="pattern-dot-light-v1 dot matrix pattern light pattern texture dot-grid background tile light svg png presentation-backdrop presentation and pattern backdrop 발표·배경 패턴 profile light geometric pattern a seamless white background tile dotted with faint slate coordinates and sparse red-bean intersections. 옅은 청회색 좌표 점과 드문 팥죽색 교차점이 반복되는 심리스 화이트 패턴 타일입니다.">
     <a class="photo-wrapper" href="../assets/pattern-dot-light-v1.svg" data-preview>
       <img class="photo-img" src="../assets/pattern-dot-light-v1.svg" width="400" height="400" alt="옅은 청회색 좌표 점과 드문 팥죽색 교차점이 반복되는 심리스 화이트 패턴 타일입니다." loading="lazy">
     </a>
@@ -626,22 +667,23 @@
       <p class="index-label">발표·배경 패턴</p>
       <h4>Dot Matrix Pattern Light</h4>
       <p class="metadata">Profile Light · Geometric Pattern · 400 × 400</p>
+      <div class="tag-list">
+      <button type="button" class="tag-chip" data-tag="pattern">#pattern</button>
+      <button type="button" class="tag-chip" data-tag="texture">#texture</button>
+      <button type="button" class="tag-chip" data-tag="dot-grid">#dot-grid</button>
+      <button type="button" class="tag-chip" data-tag="background">#background</button>
+      <button type="button" class="tag-chip" data-tag="tile">#tile</button>
+      <button type="button" class="tag-chip" data-tag="light">#light</button>
+    </div>
       <div class="actions">
-    <select id="pattern-dot-light-v1.svg-file" aria-label="이미지 형식과 크기">
-      <optgroup label="SVG">
-        <option value="../assets/pattern-dot-light-v1.svg" data-raw="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/pattern-dot-light-v1.svg">pattern-dot-light-v1.svg</option>
-      </optgroup>
-      <optgroup label="PNG">
-        <option value="../assets/pattern-dot-light-v1.png" data-raw="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/pattern-dot-light-v1.png">pattern-dot-light-v1.png</option>
-      </optgroup>
-    </select>
-    <button type="button" aria-describedby="pattern-dot-light-v1.svg-file" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/pattern-dot-light-v1.svg" data-copied="URL을 복사했습니다." data-manual="선택된 URL을 복사하세요.">URL 복사</button>
-    <input type="url" aria-label="GitHub Raw URL" readonly hidden>
+    <button type="button" class="copy-btn primary" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/pattern-dot-light-v1.svg" data-preview-src="../assets/pattern-dot-light-v1.svg" data-copied="SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">SVG 복사</button>
+    <button type="button" class="copy-btn secondary" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/pattern-dot-light-v1.png" data-preview-src="../assets/pattern-dot-light-v1.png" data-copied="PNG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">PNG 복사</button>
+    <input type="url" aria-label="Raw URL" readonly hidden>
     <span class="copy-status" role="status"></span>
   </div>
     </div>
   </article>
-          <article class="photo-card" data-asset>
+          <article class="photo-card" data-asset data-filter-item data-category="presentation-backdrop" data-tags="pattern,texture,blueprint,grid,background,tile,dark" data-search="pattern-blueprint-dark-v1 blueprint grid pattern dark pattern texture blueprint grid background tile dark svg png presentation-backdrop presentation and pattern backdrop 발표·배경 패턴 profile dark geometric pattern a seamless dark slate architectural grid tile with major and minor lines and subtle pink corner dots. 주·보조 격자선과 은은한 분홍 교차점이 반복되는 짙은 청회색 블루프린트 패턴 타일입니다.">
     <a class="photo-wrapper" href="../assets/pattern-blueprint-dark-v1.svg" data-preview>
       <img class="photo-img" src="../assets/pattern-blueprint-dark-v1.svg" width="400" height="400" alt="주·보조 격자선과 은은한 분홍 교차점이 반복되는 짙은 청회색 블루프린트 패턴 타일입니다." loading="lazy">
     </a>
@@ -649,27 +691,29 @@
       <p class="index-label">발표·배경 패턴</p>
       <h4>Blueprint Grid Pattern Dark</h4>
       <p class="metadata">Profile Dark · Geometric Pattern · 400 × 400</p>
+      <div class="tag-list">
+      <button type="button" class="tag-chip" data-tag="pattern">#pattern</button>
+      <button type="button" class="tag-chip" data-tag="texture">#texture</button>
+      <button type="button" class="tag-chip" data-tag="blueprint">#blueprint</button>
+      <button type="button" class="tag-chip" data-tag="grid">#grid</button>
+      <button type="button" class="tag-chip" data-tag="background">#background</button>
+      <button type="button" class="tag-chip" data-tag="tile">#tile</button>
+      <button type="button" class="tag-chip" data-tag="dark">#dark</button>
+    </div>
       <div class="actions">
-    <select id="pattern-blueprint-dark-v1.svg-file" aria-label="이미지 형식과 크기">
-      <optgroup label="SVG">
-        <option value="../assets/pattern-blueprint-dark-v1.svg" data-raw="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/pattern-blueprint-dark-v1.svg">pattern-blueprint-dark-v1.svg</option>
-      </optgroup>
-      <optgroup label="PNG">
-        <option value="../assets/pattern-blueprint-dark-v1.png" data-raw="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/pattern-blueprint-dark-v1.png">pattern-blueprint-dark-v1.png</option>
-      </optgroup>
-    </select>
-    <button type="button" aria-describedby="pattern-blueprint-dark-v1.svg-file" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/pattern-blueprint-dark-v1.svg" data-copied="URL을 복사했습니다." data-manual="선택된 URL을 복사하세요.">URL 복사</button>
-    <input type="url" aria-label="GitHub Raw URL" readonly hidden>
+    <button type="button" class="copy-btn primary" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/pattern-blueprint-dark-v1.svg" data-preview-src="../assets/pattern-blueprint-dark-v1.svg" data-copied="SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">SVG 복사</button>
+    <button type="button" class="copy-btn secondary" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/pattern-blueprint-dark-v1.png" data-preview-src="../assets/pattern-blueprint-dark-v1.png" data-copied="PNG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">PNG 복사</button>
+    <input type="url" aria-label="Raw URL" readonly hidden>
     <span class="copy-status" role="status"></span>
   </div>
     </div>
   </article>
         </div>
       </div>
-      <div class="category-group" id="sample-doc-marker">
-        <h3 class="category-title">문서 성숙도 마커 <span class="count">3</span></h3>
+      <div class="category-group" data-group>
+        <h3 class="category-title">문서 성숙도 마커 <span class="count" data-group-count>3</span></h3>
         <div class="gallery-grid">
-          <article class="photo-card" data-asset>
+          <article class="photo-card" data-asset data-filter-item data-category="doc-marker" data-tags="marker,docs,digital-garden,draft,seedling" data-search="marker-seedling-v1 seedling note marker marker docs digital-garden draft seedling svg png doc-marker document maturity marker 문서 성숙도 마커 profile light soft outline a small minimalist single-leaf sprout outlined in ink and red-bean inside a light gray circle. 옅은 회색 원 안에 잉크 줄기와 팥죽색 윤곽의 잎 하나로 표현된 초안 성숙도 마커입니다.">
     <a class="photo-wrapper" href="../assets/marker-seedling-v1.svg" data-preview>
       <img class="photo-img" src="../assets/marker-seedling-v1.svg" width="96" height="96" alt="옅은 회색 원 안에 잉크 줄기와 팥죽색 윤곽의 잎 하나로 표현된 초안 성숙도 마커입니다." loading="lazy">
     </a>
@@ -677,22 +721,22 @@
       <p class="index-label">문서 성숙도 마커</p>
       <h4>Seedling Note Marker</h4>
       <p class="metadata">Profile Light · Soft Outline · 96 × 96</p>
+      <div class="tag-list">
+      <button type="button" class="tag-chip" data-tag="marker">#marker</button>
+      <button type="button" class="tag-chip" data-tag="docs">#docs</button>
+      <button type="button" class="tag-chip" data-tag="digital-garden">#digital-garden</button>
+      <button type="button" class="tag-chip" data-tag="draft">#draft</button>
+      <button type="button" class="tag-chip" data-tag="seedling">#seedling</button>
+    </div>
       <div class="actions">
-    <select id="marker-seedling-v1.svg-file" aria-label="이미지 형식과 크기">
-      <optgroup label="SVG">
-        <option value="../assets/marker-seedling-v1.svg" data-raw="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/marker-seedling-v1.svg">marker-seedling-v1.svg</option>
-      </optgroup>
-      <optgroup label="PNG">
-        <option value="../assets/marker-seedling-v1.png" data-raw="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/marker-seedling-v1.png">marker-seedling-v1.png</option>
-      </optgroup>
-    </select>
-    <button type="button" aria-describedby="marker-seedling-v1.svg-file" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/marker-seedling-v1.svg" data-copied="URL을 복사했습니다." data-manual="선택된 URL을 복사하세요.">URL 복사</button>
-    <input type="url" aria-label="GitHub Raw URL" readonly hidden>
+    <button type="button" class="copy-btn primary" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/marker-seedling-v1.svg" data-preview-src="../assets/marker-seedling-v1.svg" data-copied="SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">SVG 복사</button>
+    <button type="button" class="copy-btn secondary" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/marker-seedling-v1.png" data-preview-src="../assets/marker-seedling-v1.png" data-copied="PNG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">PNG 복사</button>
+    <input type="url" aria-label="Raw URL" readonly hidden>
     <span class="copy-status" role="status"></span>
   </div>
     </div>
   </article>
-          <article class="photo-card" data-asset>
+          <article class="photo-card" data-asset data-filter-item data-category="doc-marker" data-tags="marker,docs,digital-garden,wip,budding" data-search="marker-budding-v1 budding note marker marker docs digital-garden wip budding svg png doc-marker document maturity marker 문서 성숙도 마커 profile light soft outline a small minimalist two-leaf stem with one white leaf and one red-bean tinted leaf inside a light gray circle. 옅은 회색 원 안에 흰 잎과 팥죽색 잎 두 장이 뻗은 발전 단계 성숙도 마커입니다.">
     <a class="photo-wrapper" href="../assets/marker-budding-v1.svg" data-preview>
       <img class="photo-img" src="../assets/marker-budding-v1.svg" width="96" height="96" alt="옅은 회색 원 안에 흰 잎과 팥죽색 잎 두 장이 뻗은 발전 단계 성숙도 마커입니다." loading="lazy">
     </a>
@@ -700,22 +744,22 @@
       <p class="index-label">문서 성숙도 마커</p>
       <h4>Budding Note Marker</h4>
       <p class="metadata">Profile Light · Soft Outline · 96 × 96</p>
+      <div class="tag-list">
+      <button type="button" class="tag-chip" data-tag="marker">#marker</button>
+      <button type="button" class="tag-chip" data-tag="docs">#docs</button>
+      <button type="button" class="tag-chip" data-tag="digital-garden">#digital-garden</button>
+      <button type="button" class="tag-chip" data-tag="wip">#wip</button>
+      <button type="button" class="tag-chip" data-tag="budding">#budding</button>
+    </div>
       <div class="actions">
-    <select id="marker-budding-v1.svg-file" aria-label="이미지 형식과 크기">
-      <optgroup label="SVG">
-        <option value="../assets/marker-budding-v1.svg" data-raw="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/marker-budding-v1.svg">marker-budding-v1.svg</option>
-      </optgroup>
-      <optgroup label="PNG">
-        <option value="../assets/marker-budding-v1.png" data-raw="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/marker-budding-v1.png">marker-budding-v1.png</option>
-      </optgroup>
-    </select>
-    <button type="button" aria-describedby="marker-budding-v1.svg-file" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/marker-budding-v1.svg" data-copied="URL을 복사했습니다." data-manual="선택된 URL을 복사하세요.">URL 복사</button>
-    <input type="url" aria-label="GitHub Raw URL" readonly hidden>
+    <button type="button" class="copy-btn primary" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/marker-budding-v1.svg" data-preview-src="../assets/marker-budding-v1.svg" data-copied="SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">SVG 복사</button>
+    <button type="button" class="copy-btn secondary" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/marker-budding-v1.png" data-preview-src="../assets/marker-budding-v1.png" data-copied="PNG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">PNG 복사</button>
+    <input type="url" aria-label="Raw URL" readonly hidden>
     <span class="copy-status" role="status"></span>
   </div>
     </div>
   </article>
-          <article class="photo-card" data-asset>
+          <article class="photo-card" data-asset data-filter-item data-category="doc-marker" data-tags="marker,docs,digital-garden,mature,evergreen" data-search="marker-evergreen-v1 evergreen note marker marker docs digital-garden mature evergreen svg png doc-marker document maturity marker 문서 성숙도 마커 profile light soft outline a crisp geometric evergreen tree outline with a red-bean center dot inside a pale pink circle. 연분홍 원 안에 팥죽색 중심점이 있는 기하학 상록수 윤곽으로 표현된 완성 단계 마커입니다.">
     <a class="photo-wrapper" href="../assets/marker-evergreen-v1.svg" data-preview>
       <img class="photo-img" src="../assets/marker-evergreen-v1.svg" width="96" height="96" alt="연분홍 원 안에 팥죽색 중심점이 있는 기하학 상록수 윤곽으로 표현된 완성 단계 마커입니다." loading="lazy">
     </a>
@@ -723,27 +767,27 @@
       <p class="index-label">문서 성숙도 마커</p>
       <h4>Evergreen Note Marker</h4>
       <p class="metadata">Profile Light · Soft Outline · 96 × 96</p>
+      <div class="tag-list">
+      <button type="button" class="tag-chip" data-tag="marker">#marker</button>
+      <button type="button" class="tag-chip" data-tag="docs">#docs</button>
+      <button type="button" class="tag-chip" data-tag="digital-garden">#digital-garden</button>
+      <button type="button" class="tag-chip" data-tag="mature">#mature</button>
+      <button type="button" class="tag-chip" data-tag="evergreen">#evergreen</button>
+    </div>
       <div class="actions">
-    <select id="marker-evergreen-v1.svg-file" aria-label="이미지 형식과 크기">
-      <optgroup label="SVG">
-        <option value="../assets/marker-evergreen-v1.svg" data-raw="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/marker-evergreen-v1.svg">marker-evergreen-v1.svg</option>
-      </optgroup>
-      <optgroup label="PNG">
-        <option value="../assets/marker-evergreen-v1.png" data-raw="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/marker-evergreen-v1.png">marker-evergreen-v1.png</option>
-      </optgroup>
-    </select>
-    <button type="button" aria-describedby="marker-evergreen-v1.svg-file" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/marker-evergreen-v1.svg" data-copied="URL을 복사했습니다." data-manual="선택된 URL을 복사하세요.">URL 복사</button>
-    <input type="url" aria-label="GitHub Raw URL" readonly hidden>
+    <button type="button" class="copy-btn primary" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/marker-evergreen-v1.svg" data-preview-src="../assets/marker-evergreen-v1.svg" data-copied="SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">SVG 복사</button>
+    <button type="button" class="copy-btn secondary" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/marker-evergreen-v1.png" data-preview-src="../assets/marker-evergreen-v1.png" data-copied="PNG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">PNG 복사</button>
+    <input type="url" aria-label="Raw URL" readonly hidden>
     <span class="copy-status" role="status"></span>
   </div>
     </div>
   </article>
         </div>
       </div>
-      <div class="category-group" id="sample-persona-scene">
-        <h3 class="category-title">페르소나 캐릭터 상황 <span class="count">3</span></h3>
+      <div class="category-group" data-group>
+        <h3 class="category-title">페르소나 캐릭터 상황 <span class="count" data-group-count>3</span></h3>
         <div class="gallery-grid">
-          <article class="photo-card" data-asset>
+          <article class="photo-card" data-asset data-filter-item data-category="persona-scene" data-tags="persona,character,coding,laptop,developer,faceless,fineline" data-search="persona-coding-stool-v1 persona coding on stool (s01) persona character coding laptop developer faceless fineline png persona-scene persona character scene 페르소나 캐릭터 상황 profile light faceless fineline a faceless male developer wearing round glasses, a mock-neck sweater, tapered trousers, and minimalist sneakers sits on an open wireframe stool typing on a slim laptop in #193747 fine ink lines. 둥근 안경, 목넥 니트, 테이퍼드 바지, 단정한 스니커즈 차림의 무이목구비 남자 개발자가 오픈 스툴에 앉아 노트북으로 코딩하는 #193747 세선 일러스트입니다.">
     <a class="photo-wrapper" href="../assets/persona-coding-stool-v1.png" data-preview>
       <img class="photo-img" src="../assets/persona-coding-stool-v1.png" width="1024" height="1024" alt="둥근 안경, 목넥 니트, 테이퍼드 바지, 단정한 스니커즈 차림의 무이목구비 남자 개발자가 오픈 스툴에 앉아 노트북으로 코딩하는 #193747 세선 일러스트입니다." loading="lazy">
     </a>
@@ -751,15 +795,23 @@
       <p class="index-label">페르소나 캐릭터 상황</p>
       <h4>Persona Coding on Stool (S01)</h4>
       <p class="metadata">Profile Light · Faceless Fineline · 1024 × 1024</p>
+      <div class="tag-list">
+      <button type="button" class="tag-chip" data-tag="persona">#persona</button>
+      <button type="button" class="tag-chip" data-tag="character">#character</button>
+      <button type="button" class="tag-chip" data-tag="coding">#coding</button>
+      <button type="button" class="tag-chip" data-tag="laptop">#laptop</button>
+      <button type="button" class="tag-chip" data-tag="developer">#developer</button>
+      <button type="button" class="tag-chip" data-tag="faceless">#faceless</button>
+      <button type="button" class="tag-chip" data-tag="fineline">#fineline</button>
+    </div>
       <div class="actions">
-    <code id="persona-coding-stool-v1.png-file">persona-coding-stool-v1.png</code>
-    <button type="button" aria-describedby="persona-coding-stool-v1.png-file" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/persona-coding-stool-v1.png" data-copied="URL을 복사했습니다." data-manual="선택된 URL을 복사하세요.">URL 복사</button>
-    <input type="url" aria-label="GitHub Raw URL" readonly hidden>
+    <button type="button" class="copy-btn primary" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/persona-coding-stool-v1.png" data-preview-src="../assets/persona-coding-stool-v1.png" data-copied="PNG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">PNG 복사</button>
+    <input type="url" aria-label="Raw URL" readonly hidden>
     <span class="copy-status" role="status"></span>
   </div>
     </div>
   </article>
-          <article class="photo-card" data-asset>
+          <article class="photo-card" data-asset data-filter-item data-category="persona-scene" data-tags="persona,character,design,explain,tablet,developer,faceless,fineline" data-search="persona-design-tablet-v1 persona sketching on tablet (s02) persona character design explain tablet developer faceless fineline png persona-scene persona character scene 페르소나 캐릭터 상황 profile light faceless fineline a faceless male developer wearing slim rectangular glasses, an open collarless jacket over a tee, straight trousers, and derby shoes stands holding a tablet and stylus in #193747 fine ink lines. 얇은 사각 안경, 오픈 노칼라 재킷, 일자 바지, 더비 슈즈 차림의 무이목구비 남자 개발자가 태블릿과 스타일러스를 들고 서 있는 #193747 세선 일러스트입니다.">
     <a class="photo-wrapper" href="../assets/persona-design-tablet-v1.png" data-preview>
       <img class="photo-img" src="../assets/persona-design-tablet-v1.png" width="1024" height="1024" alt="얇은 사각 안경, 오픈 노칼라 재킷, 일자 바지, 더비 슈즈 차림의 무이목구비 남자 개발자가 태블릿과 스타일러스를 들고 서 있는 #193747 세선 일러스트입니다." loading="lazy">
     </a>
@@ -767,15 +819,24 @@
       <p class="index-label">페르소나 캐릭터 상황</p>
       <h4>Persona Sketching on Tablet (S02)</h4>
       <p class="metadata">Profile Light · Faceless Fineline · 1024 × 1024</p>
+      <div class="tag-list">
+      <button type="button" class="tag-chip" data-tag="persona">#persona</button>
+      <button type="button" class="tag-chip" data-tag="character">#character</button>
+      <button type="button" class="tag-chip" data-tag="design">#design</button>
+      <button type="button" class="tag-chip" data-tag="explain">#explain</button>
+      <button type="button" class="tag-chip" data-tag="tablet">#tablet</button>
+      <button type="button" class="tag-chip" data-tag="developer">#developer</button>
+      <button type="button" class="tag-chip" data-tag="faceless">#faceless</button>
+      <button type="button" class="tag-chip" data-tag="fineline">#fineline</button>
+    </div>
       <div class="actions">
-    <code id="persona-design-tablet-v1.png-file">persona-design-tablet-v1.png</code>
-    <button type="button" aria-describedby="persona-design-tablet-v1.png-file" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/persona-design-tablet-v1.png" data-copied="URL을 복사했습니다." data-manual="선택된 URL을 복사하세요.">URL 복사</button>
-    <input type="url" aria-label="GitHub Raw URL" readonly hidden>
+    <button type="button" class="copy-btn primary" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/persona-design-tablet-v1.png" data-preview-src="../assets/persona-design-tablet-v1.png" data-copied="PNG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">PNG 복사</button>
+    <input type="url" aria-label="Raw URL" readonly hidden>
     <span class="copy-status" role="status"></span>
   </div>
     </div>
   </article>
-          <article class="photo-card" data-asset>
+          <article class="photo-card" data-asset data-filter-item data-category="persona-scene" data-tags="persona,character,build,nodes,architecture,developer,faceless,fineline" data-search="persona-build-nodes-v1 persona connecting nodes (s03) persona character build nodes architecture developer faceless fineline png persona-scene persona character scene 페르소나 캐릭터 상황 profile light faceless fineline a faceless male developer wearing glasses, a casual blazer, straight trousers, and derby shoes stands in #193747 fine ink lines while holding a #680c2c wireframe cube connected by dashed lines to floating nodes. 안경, 캐주얼 블레이저, 일자 바지, 더비 슈즈 차림의 무이목구비 남자 개발자가 #193747 세선으로 그려지고 손에 든 큐브와 점선 네트워크 노드만 #680c2c 강조선으로 표현된 일러스트입니다.">
     <a class="photo-wrapper" href="../assets/persona-build-nodes-v1.png" data-preview>
       <img class="photo-img" src="../assets/persona-build-nodes-v1.png" width="1024" height="1024" alt="안경, 캐주얼 블레이저, 일자 바지, 더비 슈즈 차림의 무이목구비 남자 개발자가 #193747 세선으로 그려지고 손에 든 큐브와 점선 네트워크 노드만 #680C2C 강조선으로 표현된 일러스트입니다." loading="lazy">
     </a>
@@ -783,10 +844,19 @@
       <p class="index-label">페르소나 캐릭터 상황</p>
       <h4>Persona Connecting Nodes (S03)</h4>
       <p class="metadata">Profile Light · Faceless Fineline · 1024 × 1024</p>
+      <div class="tag-list">
+      <button type="button" class="tag-chip" data-tag="persona">#persona</button>
+      <button type="button" class="tag-chip" data-tag="character">#character</button>
+      <button type="button" class="tag-chip" data-tag="build">#build</button>
+      <button type="button" class="tag-chip" data-tag="nodes">#nodes</button>
+      <button type="button" class="tag-chip" data-tag="architecture">#architecture</button>
+      <button type="button" class="tag-chip" data-tag="developer">#developer</button>
+      <button type="button" class="tag-chip" data-tag="faceless">#faceless</button>
+      <button type="button" class="tag-chip" data-tag="fineline">#fineline</button>
+    </div>
       <div class="actions">
-    <code id="persona-build-nodes-v1.png-file">persona-build-nodes-v1.png</code>
-    <button type="button" aria-describedby="persona-build-nodes-v1.png-file" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/persona-build-nodes-v1.png" data-copied="URL을 복사했습니다." data-manual="선택된 URL을 복사하세요.">URL 복사</button>
-    <input type="url" aria-label="GitHub Raw URL" readonly hidden>
+    <button type="button" class="copy-btn primary" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/gallery/assets/persona-build-nodes-v1.png" data-preview-src="../assets/persona-build-nodes-v1.png" data-copied="PNG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">PNG 복사</button>
+    <input type="url" aria-label="Raw URL" readonly hidden>
     <span class="copy-status" role="status"></span>
   </div>
     </div>
@@ -794,130 +864,163 @@
         </div>
       </div>
     </section>
-    <section class="external-icons" id="external-icons" aria-labelledby="external-icons-heading">
+    <section class="external-icons" id="external-icons" data-section aria-labelledby="external-icons-heading">
       <div class="section-heading">
         <p class="index-label">외부 링크 전용</p>
         <h2 id="external-icons-heading">Lobe Icons</h2>
         <p>외부 CDN 링크로만 참조하며, 서드파티 아이콘 원본 파일은 이 저장소에 보관하지 않습니다. <a href="https://icons.lobehub.com/" target="_blank" rel="noopener noreferrer">카탈로그 열기</a></p>
       </div>
-      <div class="category-group" id="icons-ai-models">
-      <h3 class="category-title">AI 모델·연구기관 <span class="count">7</span></h3>
+      <div class="category-group" data-group>
+      <h3 class="category-title">AI 모델·연구기관 <span class="count" data-group-count>7</span></h3>
       <div class="icon-grid">
-        <article class="icon-card" data-asset>
+        <article class="icon-card" data-asset data-filter-item data-category="external-icons" data-tags="llm,gpt,ai,model,api" data-search="openai openai llm gpt ai model api svg lobe lobe-icons icon 아이콘 ai-models ai models and labs ai 모델·연구기관 llm provider docs and model comparisons llm 제공자 문서 및 모델 비교 mono">
     <a class="icon-preview" href="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/openai.svg" target="_blank" rel="noopener noreferrer" data-preview>
       <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/openai.svg" width="48" height="48" alt="OpenAI" loading="lazy">
     </a>
     <div class="icon-body">
       <h4>OpenAI</h4>
       <p class="metadata">LLM 제공자 문서 및 모델 비교</p>
+      <div class="tag-list">
+      <button type="button" class="tag-chip" data-tag="llm">#llm</button>
+      <button type="button" class="tag-chip" data-tag="gpt">#gpt</button>
+      <button type="button" class="tag-chip" data-tag="ai">#ai</button>
+      <button type="button" class="tag-chip" data-tag="model">#model</button>
+      <button type="button" class="tag-chip" data-tag="api">#api</button>
+    </div>
       <div class="actions">
-        <code id="ext-openai-variant">openai.svg</code>
-        <button type="button" aria-describedby="ext-openai-variant" data-copy="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/openai.svg" data-copied="URL을 복사했습니다." data-manual="선택된 URL을 복사하세요.">URL 복사</button>
+        <button type="button" class="copy-btn primary" data-copy="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/openai.svg" data-preview-src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/openai.svg" data-copied="SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">SVG 복사</button>
         <input type="url" aria-label="External SVG URL" readonly hidden>
         <span class="copy-status" role="status"></span>
       </div>
     </div>
   </article>
-        <article class="icon-card" data-asset>
+        <article class="icon-card" data-asset data-filter-item data-category="external-icons" data-tags="llm,agent,coding,anthropic,ai" data-search="claude claude llm agent coding anthropic ai svg lobe lobe-icons icon 아이콘 ai-models ai models and labs ai 모델·연구기관 coding agent and reasoning workflow guides 코딩 에이전트 및 추론 워크플로 가이드 mono color">
     <a class="icon-preview" href="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/claude-color.svg" target="_blank" rel="noopener noreferrer" data-preview>
       <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/claude-color.svg" width="48" height="48" alt="Claude" loading="lazy">
     </a>
     <div class="icon-body">
       <h4>Claude</h4>
       <p class="metadata">코딩 에이전트 및 추론 워크플로 가이드</p>
+      <div class="tag-list">
+      <button type="button" class="tag-chip" data-tag="llm">#llm</button>
+      <button type="button" class="tag-chip" data-tag="agent">#agent</button>
+      <button type="button" class="tag-chip" data-tag="coding">#coding</button>
+      <button type="button" class="tag-chip" data-tag="anthropic">#anthropic</button>
+      <button type="button" class="tag-chip" data-tag="ai">#ai</button>
+    </div>
       <div class="actions">
-        <select id="ext-claude-variant" aria-label="아이콘 스타일 선택">
-        <option value="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/claude-color.svg" data-raw="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/claude-color.svg">color (claude)</option>
-        <option value="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/claude.svg" data-raw="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/claude.svg">mono (claude)</option>
-      </select>
-        <button type="button" aria-describedby="ext-claude-variant" data-copy="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/claude-color.svg" data-copied="URL을 복사했습니다." data-manual="선택된 URL을 복사하세요.">URL 복사</button>
+        <button type="button" class="copy-btn primary" data-copy="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/claude-color.svg" data-preview-src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/claude-color.svg" data-copied="Color SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">Color SVG 복사</button>
+        <button type="button" class="copy-btn secondary" data-copy="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/claude.svg" data-preview-src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/claude.svg" data-copied="Mono SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">Mono SVG 복사</button>
         <input type="url" aria-label="External SVG URL" readonly hidden>
         <span class="copy-status" role="status"></span>
       </div>
     </div>
   </article>
-        <article class="icon-card" data-asset>
+        <article class="icon-card" data-asset data-filter-item data-category="external-icons" data-tags="llm,safety,agent,ai,lab" data-search="anthropic anthropic llm safety agent ai lab svg lobe lobe-icons icon 아이콘 ai-models ai models and labs ai 모델·연구기관 agent safety, prompt design, and api notes 에이전트 안전성·프롬프트 설계 문서 mono">
     <a class="icon-preview" href="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/anthropic.svg" target="_blank" rel="noopener noreferrer" data-preview>
       <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/anthropic.svg" width="48" height="48" alt="Anthropic" loading="lazy">
     </a>
     <div class="icon-body">
       <h4>Anthropic</h4>
       <p class="metadata">에이전트 안전성·프롬프트 설계 문서</p>
+      <div class="tag-list">
+      <button type="button" class="tag-chip" data-tag="llm">#llm</button>
+      <button type="button" class="tag-chip" data-tag="safety">#safety</button>
+      <button type="button" class="tag-chip" data-tag="agent">#agent</button>
+      <button type="button" class="tag-chip" data-tag="ai">#ai</button>
+      <button type="button" class="tag-chip" data-tag="lab">#lab</button>
+    </div>
       <div class="actions">
-        <code id="ext-anthropic-variant">anthropic.svg</code>
-        <button type="button" aria-describedby="ext-anthropic-variant" data-copy="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/anthropic.svg" data-copied="URL을 복사했습니다." data-manual="선택된 URL을 복사하세요.">URL 복사</button>
+        <button type="button" class="copy-btn primary" data-copy="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/anthropic.svg" data-preview-src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/anthropic.svg" data-copied="SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">SVG 복사</button>
         <input type="url" aria-label="External SVG URL" readonly hidden>
         <span class="copy-status" role="status"></span>
       </div>
     </div>
   </article>
-        <article class="icon-card" data-asset>
+        <article class="icon-card" data-asset data-filter-item data-category="external-icons" data-tags="llm,multimodal,google,ai,model" data-search="gemini gemini llm multimodal google ai model svg lobe lobe-icons icon 아이콘 ai-models ai models and labs ai 모델·연구기관 multimodal ai and agent architecture guides 멀티모달 ai 및 에이전트 아키텍처 가이드 mono color">
     <a class="icon-preview" href="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/gemini-color.svg" target="_blank" rel="noopener noreferrer" data-preview>
       <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/gemini-color.svg" width="48" height="48" alt="Gemini" loading="lazy">
     </a>
     <div class="icon-body">
       <h4>Gemini</h4>
       <p class="metadata">멀티모달 AI 및 에이전트 아키텍처 가이드</p>
+      <div class="tag-list">
+      <button type="button" class="tag-chip" data-tag="llm">#llm</button>
+      <button type="button" class="tag-chip" data-tag="multimodal">#multimodal</button>
+      <button type="button" class="tag-chip" data-tag="google">#google</button>
+      <button type="button" class="tag-chip" data-tag="ai">#ai</button>
+      <button type="button" class="tag-chip" data-tag="model">#model</button>
+    </div>
       <div class="actions">
-        <select id="ext-gemini-variant" aria-label="아이콘 스타일 선택">
-        <option value="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/gemini-color.svg" data-raw="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/gemini-color.svg">color (gemini)</option>
-        <option value="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/gemini.svg" data-raw="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/gemini.svg">mono (gemini)</option>
-      </select>
-        <button type="button" aria-describedby="ext-gemini-variant" data-copy="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/gemini-color.svg" data-copied="URL을 복사했습니다." data-manual="선택된 URL을 복사하세요.">URL 복사</button>
+        <button type="button" class="copy-btn primary" data-copy="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/gemini-color.svg" data-preview-src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/gemini-color.svg" data-copied="Color SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">Color SVG 복사</button>
+        <button type="button" class="copy-btn secondary" data-copy="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/gemini.svg" data-preview-src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/gemini.svg" data-copied="Mono SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">Mono SVG 복사</button>
         <input type="url" aria-label="External SVG URL" readonly hidden>
         <span class="copy-status" role="status"></span>
       </div>
     </div>
   </article>
-        <article class="icon-card" data-asset>
+        <article class="icon-card" data-asset data-filter-item data-category="external-icons" data-tags="mlops,gcp,google,serving,cloud,ai" data-search="vertexai vertex ai mlops gcp google serving cloud ai svg lobe lobe-icons icon 아이콘 ai-models ai models and labs ai 모델·연구기관 managed ml platform and serving diagrams 관리형 ml 플랫폼 및 서빙 구성도 mono color">
     <a class="icon-preview" href="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/vertexai-color.svg" target="_blank" rel="noopener noreferrer" data-preview>
       <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/vertexai-color.svg" width="48" height="48" alt="Vertex AI" loading="lazy">
     </a>
     <div class="icon-body">
       <h4>Vertex AI</h4>
       <p class="metadata">관리형 ML 플랫폼 및 서빙 구성도</p>
+      <div class="tag-list">
+      <button type="button" class="tag-chip" data-tag="mlops">#mlops</button>
+      <button type="button" class="tag-chip" data-tag="gcp">#gcp</button>
+      <button type="button" class="tag-chip" data-tag="google">#google</button>
+      <button type="button" class="tag-chip" data-tag="serving">#serving</button>
+      <button type="button" class="tag-chip" data-tag="cloud">#cloud</button>
+      <button type="button" class="tag-chip" data-tag="ai">#ai</button>
+    </div>
       <div class="actions">
-        <select id="ext-vertexai-variant" aria-label="아이콘 스타일 선택">
-        <option value="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/vertexai-color.svg" data-raw="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/vertexai-color.svg">color (vertexai)</option>
-        <option value="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/vertexai.svg" data-raw="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/vertexai.svg">mono (vertexai)</option>
-      </select>
-        <button type="button" aria-describedby="ext-vertexai-variant" data-copy="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/vertexai-color.svg" data-copied="URL을 복사했습니다." data-manual="선택된 URL을 복사하세요.">URL 복사</button>
+        <button type="button" class="copy-btn primary" data-copy="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/vertexai-color.svg" data-preview-src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/vertexai-color.svg" data-copied="Color SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">Color SVG 복사</button>
+        <button type="button" class="copy-btn secondary" data-copy="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/vertexai.svg" data-preview-src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/vertexai.svg" data-copied="Mono SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">Mono SVG 복사</button>
         <input type="url" aria-label="External SVG URL" readonly hidden>
         <span class="copy-status" role="status"></span>
       </div>
     </div>
   </article>
-        <article class="icon-card" data-asset>
+        <article class="icon-card" data-asset data-filter-item data-category="external-icons" data-tags="llm,open-weight,reasoning,ai,model" data-search="deepseek deepseek llm open-weight reasoning ai model svg lobe lobe-icons icon 아이콘 ai-models ai models and labs ai 모델·연구기관 open-weight reasoning model evaluations 오픈웨이트 추론 모델 평가 및 서빙 mono color">
     <a class="icon-preview" href="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/deepseek-color.svg" target="_blank" rel="noopener noreferrer" data-preview>
       <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/deepseek-color.svg" width="48" height="48" alt="DeepSeek" loading="lazy">
     </a>
     <div class="icon-body">
       <h4>DeepSeek</h4>
       <p class="metadata">오픈웨이트 추론 모델 평가 및 서빙</p>
+      <div class="tag-list">
+      <button type="button" class="tag-chip" data-tag="llm">#llm</button>
+      <button type="button" class="tag-chip" data-tag="open-weight">#open-weight</button>
+      <button type="button" class="tag-chip" data-tag="reasoning">#reasoning</button>
+      <button type="button" class="tag-chip" data-tag="ai">#ai</button>
+      <button type="button" class="tag-chip" data-tag="model">#model</button>
+    </div>
       <div class="actions">
-        <select id="ext-deepseek-variant" aria-label="아이콘 스타일 선택">
-        <option value="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/deepseek-color.svg" data-raw="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/deepseek-color.svg">color (deepseek)</option>
-        <option value="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/deepseek.svg" data-raw="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/deepseek.svg">mono (deepseek)</option>
-      </select>
-        <button type="button" aria-describedby="ext-deepseek-variant" data-copy="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/deepseek-color.svg" data-copied="URL을 복사했습니다." data-manual="선택된 URL을 복사하세요.">URL 복사</button>
+        <button type="button" class="copy-btn primary" data-copy="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/deepseek-color.svg" data-preview-src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/deepseek-color.svg" data-copied="Color SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">Color SVG 복사</button>
+        <button type="button" class="copy-btn secondary" data-copy="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/deepseek.svg" data-preview-src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/deepseek.svg" data-copied="Mono SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">Mono SVG 복사</button>
         <input type="url" aria-label="External SVG URL" readonly hidden>
         <span class="copy-status" role="status"></span>
       </div>
     </div>
   </article>
-        <article class="icon-card" data-asset>
+        <article class="icon-card" data-asset data-filter-item data-category="external-icons" data-tags="llm,llama,open-weight,ai,model" data-search="meta meta llm llama open-weight ai model svg lobe lobe-icons icon 아이콘 ai-models ai models and labs ai 모델·연구기관 open-weight foundation model references 오픈웨이트 파운데이션 모델 참고 mono color">
     <a class="icon-preview" href="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/meta-color.svg" target="_blank" rel="noopener noreferrer" data-preview>
       <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/meta-color.svg" width="48" height="48" alt="Meta" loading="lazy">
     </a>
     <div class="icon-body">
       <h4>Meta</h4>
       <p class="metadata">오픈웨이트 파운데이션 모델 참고</p>
+      <div class="tag-list">
+      <button type="button" class="tag-chip" data-tag="llm">#llm</button>
+      <button type="button" class="tag-chip" data-tag="llama">#llama</button>
+      <button type="button" class="tag-chip" data-tag="open-weight">#open-weight</button>
+      <button type="button" class="tag-chip" data-tag="ai">#ai</button>
+      <button type="button" class="tag-chip" data-tag="model">#model</button>
+    </div>
       <div class="actions">
-        <select id="ext-meta-variant" aria-label="아이콘 스타일 선택">
-        <option value="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/meta-color.svg" data-raw="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/meta-color.svg">color (meta)</option>
-        <option value="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/meta.svg" data-raw="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/meta.svg">mono (meta)</option>
-      </select>
-        <button type="button" aria-describedby="ext-meta-variant" data-copy="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/meta-color.svg" data-copied="URL을 복사했습니다." data-manual="선택된 URL을 복사하세요.">URL 복사</button>
+        <button type="button" class="copy-btn primary" data-copy="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/meta-color.svg" data-preview-src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/meta-color.svg" data-copied="Color SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">Color SVG 복사</button>
+        <button type="button" class="copy-btn secondary" data-copy="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/meta.svg" data-preview-src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/meta.svg" data-copied="Mono SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">Mono SVG 복사</button>
         <input type="url" aria-label="External SVG URL" readonly hidden>
         <span class="copy-status" role="status"></span>
       </div>
@@ -925,160 +1028,200 @@
   </article>
       </div>
     </div>
-      <div class="category-group" id="icons-agent-mlops">
-      <h3 class="category-title">에이전트·추론·MLOps <span class="count">9</span></h3>
+      <div class="category-group" data-group>
+      <h3 class="category-title">에이전트·추론·MLOps <span class="count" data-group-count>9</span></h3>
       <div class="icon-grid">
-        <article class="icon-card" data-asset>
+        <article class="icon-card" data-asset data-filter-item data-category="external-icons" data-tags="agent,protocol,tools,server,llm" data-search="mcp mcp agent protocol tools server llm svg lobe lobe-icons icon 아이콘 agent-mlops agent frameworks and inference 에이전트·추론·mlops model context protocol tool server diagrams mcp 도구 서버 연결 및 아키텍처 도식 mono">
     <a class="icon-preview" href="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/mcp.svg" target="_blank" rel="noopener noreferrer" data-preview>
       <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/mcp.svg" width="48" height="48" alt="MCP" loading="lazy">
     </a>
     <div class="icon-body">
       <h4>MCP</h4>
       <p class="metadata">MCP 도구 서버 연결 및 아키텍처 도식</p>
+      <div class="tag-list">
+      <button type="button" class="tag-chip" data-tag="agent">#agent</button>
+      <button type="button" class="tag-chip" data-tag="protocol">#protocol</button>
+      <button type="button" class="tag-chip" data-tag="tools">#tools</button>
+      <button type="button" class="tag-chip" data-tag="server">#server</button>
+      <button type="button" class="tag-chip" data-tag="llm">#llm</button>
+    </div>
       <div class="actions">
-        <code id="ext-mcp-variant">mcp.svg</code>
-        <button type="button" aria-describedby="ext-mcp-variant" data-copy="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/mcp.svg" data-copied="URL을 복사했습니다." data-manual="선택된 URL을 복사하세요.">URL 복사</button>
+        <button type="button" class="copy-btn primary" data-copy="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/mcp.svg" data-preview-src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/mcp.svg" data-copied="SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">SVG 복사</button>
         <input type="url" aria-label="External SVG URL" readonly hidden>
         <span class="copy-status" role="status"></span>
       </div>
     </div>
   </article>
-        <article class="icon-card" data-asset>
+        <article class="icon-card" data-asset data-filter-item data-category="external-icons" data-tags="agent,rag,framework,python,llm" data-search="langchain langchain agent rag framework python llm svg lobe lobe-icons icon 아이콘 agent-mlops agent frameworks and inference 에이전트·추론·mlops chain, retriever, and rag pipeline guides 체인·리트리버·rag 파이프라인 문서 mono color">
     <a class="icon-preview" href="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/langchain-color.svg" target="_blank" rel="noopener noreferrer" data-preview>
       <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/langchain-color.svg" width="48" height="48" alt="LangChain" loading="lazy">
     </a>
     <div class="icon-body">
       <h4>LangChain</h4>
       <p class="metadata">체인·리트리버·RAG 파이프라인 문서</p>
+      <div class="tag-list">
+      <button type="button" class="tag-chip" data-tag="agent">#agent</button>
+      <button type="button" class="tag-chip" data-tag="rag">#rag</button>
+      <button type="button" class="tag-chip" data-tag="framework">#framework</button>
+      <button type="button" class="tag-chip" data-tag="python">#python</button>
+      <button type="button" class="tag-chip" data-tag="llm">#llm</button>
+    </div>
       <div class="actions">
-        <select id="ext-langchain-variant" aria-label="아이콘 스타일 선택">
-        <option value="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/langchain-color.svg" data-raw="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/langchain-color.svg">color (langchain)</option>
-        <option value="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/langchain.svg" data-raw="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/langchain.svg">mono (langchain)</option>
-      </select>
-        <button type="button" aria-describedby="ext-langchain-variant" data-copy="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/langchain-color.svg" data-copied="URL을 복사했습니다." data-manual="선택된 URL을 복사하세요.">URL 복사</button>
+        <button type="button" class="copy-btn primary" data-copy="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/langchain-color.svg" data-preview-src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/langchain-color.svg" data-copied="Color SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">Color SVG 복사</button>
+        <button type="button" class="copy-btn secondary" data-copy="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/langchain.svg" data-preview-src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/langchain.svg" data-copied="Mono SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">Mono SVG 복사</button>
         <input type="url" aria-label="External SVG URL" readonly hidden>
         <span class="copy-status" role="status"></span>
       </div>
     </div>
   </article>
-        <article class="icon-card" data-asset>
+        <article class="icon-card" data-asset data-filter-item data-category="external-icons" data-tags="agent,multi-agent,graph,orchestration,llm" data-search="langgraph langgraph agent multi-agent graph orchestration llm svg lobe lobe-icons icon 아이콘 agent-mlops agent frameworks and inference 에이전트·추론·mlops stateful multi-agent orchestration graphs 상태 기반 멀티 에이전트 오케스트레이션 mono color">
     <a class="icon-preview" href="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/langgraph-color.svg" target="_blank" rel="noopener noreferrer" data-preview>
       <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/langgraph-color.svg" width="48" height="48" alt="LangGraph" loading="lazy">
     </a>
     <div class="icon-body">
       <h4>LangGraph</h4>
       <p class="metadata">상태 기반 멀티 에이전트 오케스트레이션</p>
+      <div class="tag-list">
+      <button type="button" class="tag-chip" data-tag="agent">#agent</button>
+      <button type="button" class="tag-chip" data-tag="multi-agent">#multi-agent</button>
+      <button type="button" class="tag-chip" data-tag="graph">#graph</button>
+      <button type="button" class="tag-chip" data-tag="orchestration">#orchestration</button>
+      <button type="button" class="tag-chip" data-tag="llm">#llm</button>
+    </div>
       <div class="actions">
-        <select id="ext-langgraph-variant" aria-label="아이콘 스타일 선택">
-        <option value="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/langgraph-color.svg" data-raw="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/langgraph-color.svg">color (langgraph)</option>
-        <option value="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/langgraph.svg" data-raw="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/langgraph.svg">mono (langgraph)</option>
-      </select>
-        <button type="button" aria-describedby="ext-langgraph-variant" data-copy="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/langgraph-color.svg" data-copied="URL을 복사했습니다." data-manual="선택된 URL을 복사하세요.">URL 복사</button>
+        <button type="button" class="copy-btn primary" data-copy="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/langgraph-color.svg" data-preview-src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/langgraph-color.svg" data-copied="Color SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">Color SVG 복사</button>
+        <button type="button" class="copy-btn secondary" data-copy="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/langgraph.svg" data-preview-src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/langgraph.svg" data-copied="Mono SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">Mono SVG 복사</button>
         <input type="url" aria-label="External SVG URL" readonly hidden>
         <span class="copy-status" role="status"></span>
       </div>
     </div>
   </article>
-        <article class="icon-card" data-asset>
+        <article class="icon-card" data-asset data-filter-item data-category="external-icons" data-tags="mlops,models,datasets,open-source,ai" data-search="huggingface hugging face mlops models datasets open-source ai svg lobe lobe-icons icon 아이콘 agent-mlops agent frameworks and inference 에이전트·추론·mlops model hub, datasets, and fine-tuning posts 모델 허브·데이터셋·파인튜닝 문서 mono color">
     <a class="icon-preview" href="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/huggingface-color.svg" target="_blank" rel="noopener noreferrer" data-preview>
       <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/huggingface-color.svg" width="48" height="48" alt="Hugging Face" loading="lazy">
     </a>
     <div class="icon-body">
       <h4>Hugging Face</h4>
       <p class="metadata">모델 허브·데이터셋·파인튜닝 문서</p>
+      <div class="tag-list">
+      <button type="button" class="tag-chip" data-tag="mlops">#mlops</button>
+      <button type="button" class="tag-chip" data-tag="models">#models</button>
+      <button type="button" class="tag-chip" data-tag="datasets">#datasets</button>
+      <button type="button" class="tag-chip" data-tag="open-source">#open-source</button>
+      <button type="button" class="tag-chip" data-tag="ai">#ai</button>
+    </div>
       <div class="actions">
-        <select id="ext-huggingface-variant" aria-label="아이콘 스타일 선택">
-        <option value="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/huggingface-color.svg" data-raw="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/huggingface-color.svg">color (huggingface)</option>
-        <option value="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/huggingface.svg" data-raw="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/huggingface.svg">mono (huggingface)</option>
-      </select>
-        <button type="button" aria-describedby="ext-huggingface-variant" data-copy="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/huggingface-color.svg" data-copied="URL을 복사했습니다." data-manual="선택된 URL을 복사하세요.">URL 복사</button>
+        <button type="button" class="copy-btn primary" data-copy="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/huggingface-color.svg" data-preview-src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/huggingface-color.svg" data-copied="Color SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">Color SVG 복사</button>
+        <button type="button" class="copy-btn secondary" data-copy="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/huggingface.svg" data-preview-src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/huggingface.svg" data-copied="Mono SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">Mono SVG 복사</button>
         <input type="url" aria-label="External SVG URL" readonly hidden>
         <span class="copy-status" role="status"></span>
       </div>
     </div>
   </article>
-        <article class="icon-card" data-asset>
+        <article class="icon-card" data-asset data-filter-item data-category="external-icons" data-tags="local-llm,inference,homelab,runtime,ai" data-search="ollama ollama local-llm inference homelab runtime ai svg lobe lobe-icons icon 아이콘 agent-mlops agent frameworks and inference 에이전트·추론·mlops local llm runtime and home-lab inference 로컬 llm 런타임 및 홈랩 추론 가이드 mono">
     <a class="icon-preview" href="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/ollama.svg" target="_blank" rel="noopener noreferrer" data-preview>
       <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/ollama.svg" width="48" height="48" alt="Ollama" loading="lazy">
     </a>
     <div class="icon-body">
       <h4>Ollama</h4>
       <p class="metadata">로컬 LLM 런타임 및 홈랩 추론 가이드</p>
+      <div class="tag-list">
+      <button type="button" class="tag-chip" data-tag="local-llm">#local-llm</button>
+      <button type="button" class="tag-chip" data-tag="inference">#inference</button>
+      <button type="button" class="tag-chip" data-tag="homelab">#homelab</button>
+      <button type="button" class="tag-chip" data-tag="runtime">#runtime</button>
+      <button type="button" class="tag-chip" data-tag="ai">#ai</button>
+    </div>
       <div class="actions">
-        <code id="ext-ollama-variant">ollama.svg</code>
-        <button type="button" aria-describedby="ext-ollama-variant" data-copy="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/ollama.svg" data-copied="URL을 복사했습니다." data-manual="선택된 URL을 복사하세요.">URL 복사</button>
+        <button type="button" class="copy-btn primary" data-copy="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/ollama.svg" data-preview-src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/ollama.svg" data-copied="SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">SVG 복사</button>
         <input type="url" aria-label="External SVG URL" readonly hidden>
         <span class="copy-status" role="status"></span>
       </div>
     </div>
   </article>
-        <article class="icon-card" data-asset>
+        <article class="icon-card" data-asset data-filter-item data-category="external-icons" data-tags="inference,gpu,serving,mlops,llm" data-search="vllm vllm inference gpu serving mlops llm svg lobe lobe-icons icon 아이콘 agent-mlops agent frameworks and inference 에이전트·추론·mlops high-throughput gpu model serving architecture 고처리량 gpu 모델 서빙 아키텍처 mono color">
     <a class="icon-preview" href="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/vllm-color.svg" target="_blank" rel="noopener noreferrer" data-preview>
       <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/vllm-color.svg" width="48" height="48" alt="vLLM" loading="lazy">
     </a>
     <div class="icon-body">
       <h4>vLLM</h4>
       <p class="metadata">고처리량 GPU 모델 서빙 아키텍처</p>
+      <div class="tag-list">
+      <button type="button" class="tag-chip" data-tag="inference">#inference</button>
+      <button type="button" class="tag-chip" data-tag="gpu">#gpu</button>
+      <button type="button" class="tag-chip" data-tag="serving">#serving</button>
+      <button type="button" class="tag-chip" data-tag="mlops">#mlops</button>
+      <button type="button" class="tag-chip" data-tag="llm">#llm</button>
+    </div>
       <div class="actions">
-        <select id="ext-vllm-variant" aria-label="아이콘 스타일 선택">
-        <option value="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/vllm-color.svg" data-raw="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/vllm-color.svg">color (vllm)</option>
-        <option value="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/vllm.svg" data-raw="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/vllm.svg">mono (vllm)</option>
-      </select>
-        <button type="button" aria-describedby="ext-vllm-variant" data-copy="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/vllm-color.svg" data-copied="URL을 복사했습니다." data-manual="선택된 URL을 복사하세요.">URL 복사</button>
+        <button type="button" class="copy-btn primary" data-copy="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/vllm-color.svg" data-preview-src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/vllm-color.svg" data-copied="Color SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">Color SVG 복사</button>
+        <button type="button" class="copy-btn secondary" data-copy="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/vllm.svg" data-preview-src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/vllm.svg" data-copied="Mono SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">Mono SVG 복사</button>
         <input type="url" aria-label="External SVG URL" readonly hidden>
         <span class="copy-status" role="status"></span>
       </div>
     </div>
   </article>
-        <article class="icon-card" data-asset>
+        <article class="icon-card" data-asset data-filter-item data-category="external-icons" data-tags="gateway,routing,api,multi-model,llm" data-search="openrouter openrouter gateway routing api multi-model llm svg lobe lobe-icons icon 아이콘 agent-mlops agent frameworks and inference 에이전트·추론·mlops multi-model gateway and fallback routing 멀티 모델 게이트웨이 및 라우팅 설계 mono color">
     <a class="icon-preview" href="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/openrouter-color.svg" target="_blank" rel="noopener noreferrer" data-preview>
       <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/openrouter-color.svg" width="48" height="48" alt="OpenRouter" loading="lazy">
     </a>
     <div class="icon-body">
       <h4>OpenRouter</h4>
       <p class="metadata">멀티 모델 게이트웨이 및 라우팅 설계</p>
+      <div class="tag-list">
+      <button type="button" class="tag-chip" data-tag="gateway">#gateway</button>
+      <button type="button" class="tag-chip" data-tag="routing">#routing</button>
+      <button type="button" class="tag-chip" data-tag="api">#api</button>
+      <button type="button" class="tag-chip" data-tag="multi-model">#multi-model</button>
+      <button type="button" class="tag-chip" data-tag="llm">#llm</button>
+    </div>
       <div class="actions">
-        <select id="ext-openrouter-variant" aria-label="아이콘 스타일 선택">
-        <option value="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/openrouter-color.svg" data-raw="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/openrouter-color.svg">color (openrouter)</option>
-        <option value="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/openrouter.svg" data-raw="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/openrouter.svg">mono (openrouter)</option>
-      </select>
-        <button type="button" aria-describedby="ext-openrouter-variant" data-copy="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/openrouter-color.svg" data-copied="URL을 복사했습니다." data-manual="선택된 URL을 복사하세요.">URL 복사</button>
+        <button type="button" class="copy-btn primary" data-copy="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/openrouter-color.svg" data-preview-src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/openrouter-color.svg" data-copied="Color SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">Color SVG 복사</button>
+        <button type="button" class="copy-btn secondary" data-copy="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/openrouter.svg" data-preview-src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/openrouter.svg" data-copied="Mono SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">Mono SVG 복사</button>
         <input type="url" aria-label="External SVG URL" readonly hidden>
         <span class="copy-status" role="status"></span>
       </div>
     </div>
   </article>
-        <article class="icon-card" data-asset>
+        <article class="icon-card" data-asset data-filter-item data-category="external-icons" data-tags="workflow,app,no-code,prototype,llm" data-search="dify dify workflow app no-code prototype llm svg lobe lobe-icons icon 아이콘 agent-mlops agent frameworks and inference 에이전트·추론·mlops visual llm workflow and app prototyping 시각적 llm 워크플로·프로토타이핑 mono color">
     <a class="icon-preview" href="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/dify-color.svg" target="_blank" rel="noopener noreferrer" data-preview>
       <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/dify-color.svg" width="48" height="48" alt="Dify" loading="lazy">
     </a>
     <div class="icon-body">
       <h4>Dify</h4>
       <p class="metadata">시각적 LLM 워크플로·프로토타이핑</p>
+      <div class="tag-list">
+      <button type="button" class="tag-chip" data-tag="workflow">#workflow</button>
+      <button type="button" class="tag-chip" data-tag="app">#app</button>
+      <button type="button" class="tag-chip" data-tag="no-code">#no-code</button>
+      <button type="button" class="tag-chip" data-tag="prototype">#prototype</button>
+      <button type="button" class="tag-chip" data-tag="llm">#llm</button>
+    </div>
       <div class="actions">
-        <select id="ext-dify-variant" aria-label="아이콘 스타일 선택">
-        <option value="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/dify-color.svg" data-raw="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/dify-color.svg">color (dify)</option>
-        <option value="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/dify.svg" data-raw="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/dify.svg">mono (dify)</option>
-      </select>
-        <button type="button" aria-describedby="ext-dify-variant" data-copy="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/dify-color.svg" data-copied="URL을 복사했습니다." data-manual="선택된 URL을 복사하세요.">URL 복사</button>
+        <button type="button" class="copy-btn primary" data-copy="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/dify-color.svg" data-preview-src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/dify-color.svg" data-copied="Color SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">Color SVG 복사</button>
+        <button type="button" class="copy-btn secondary" data-copy="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/dify.svg" data-preview-src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/dify.svg" data-copied="Mono SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">Mono SVG 복사</button>
         <input type="url" aria-label="External SVG URL" readonly hidden>
         <span class="copy-status" role="status"></span>
       </div>
     </div>
   </article>
-        <article class="icon-card" data-asset>
+        <article class="icon-card" data-asset data-filter-item data-category="external-icons" data-tags="automation,workflow,webhook,agent,ops" data-search="n8n n8n automation workflow webhook agent ops svg lobe lobe-icons icon 아이콘 agent-mlops agent frameworks and inference 에이전트·추론·mlops event-driven automation and agent triggers 이벤트 기반 자동화 및 트리거 연동 mono color">
     <a class="icon-preview" href="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/n8n-color.svg" target="_blank" rel="noopener noreferrer" data-preview>
       <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/n8n-color.svg" width="48" height="48" alt="n8n" loading="lazy">
     </a>
     <div class="icon-body">
       <h4>n8n</h4>
       <p class="metadata">이벤트 기반 자동화 및 트리거 연동</p>
+      <div class="tag-list">
+      <button type="button" class="tag-chip" data-tag="automation">#automation</button>
+      <button type="button" class="tag-chip" data-tag="workflow">#workflow</button>
+      <button type="button" class="tag-chip" data-tag="webhook">#webhook</button>
+      <button type="button" class="tag-chip" data-tag="agent">#agent</button>
+      <button type="button" class="tag-chip" data-tag="ops">#ops</button>
+    </div>
       <div class="actions">
-        <select id="ext-n8n-variant" aria-label="아이콘 스타일 선택">
-        <option value="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/n8n-color.svg" data-raw="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/n8n-color.svg">color (n8n)</option>
-        <option value="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/n8n.svg" data-raw="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/n8n.svg">mono (n8n)</option>
-      </select>
-        <button type="button" aria-describedby="ext-n8n-variant" data-copy="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/n8n-color.svg" data-copied="URL을 복사했습니다." data-manual="선택된 URL을 복사하세요.">URL 복사</button>
+        <button type="button" class="copy-btn primary" data-copy="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/n8n-color.svg" data-preview-src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/n8n-color.svg" data-copied="Color SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">Color SVG 복사</button>
+        <button type="button" class="copy-btn secondary" data-copy="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/n8n.svg" data-preview-src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/n8n.svg" data-copied="Mono SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">Mono SVG 복사</button>
         <input type="url" aria-label="External SVG URL" readonly hidden>
         <span class="copy-status" role="status"></span>
       </div>
@@ -1086,154 +1229,197 @@
   </article>
       </div>
     </div>
-      <div class="category-group" id="icons-cloud-dev">
-      <h3 class="category-title">클라우드·GPU·개발 도구 <span class="count">9</span></h3>
+      <div class="category-group" data-group>
+      <h3 class="category-title">클라우드·GPU·개발 도구 <span class="count" data-group-count>9</span></h3>
       <div class="icon-grid">
-        <article class="icon-card" data-asset>
+        <article class="icon-card" data-asset data-filter-item data-category="external-icons" data-tags="gpu,cuda,hardware,cluster,inference" data-search="nvidia nvidia gpu cuda hardware cluster inference svg lobe lobe-icons icon 아이콘 cloud-dev cloud, gpu, and developer tools 클라우드·gpu·개발 도구 gpu clusters, cuda, and inference optimization gpu 클러스터·cuda·추론 최적화 mono color">
     <a class="icon-preview" href="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/nvidia-color.svg" target="_blank" rel="noopener noreferrer" data-preview>
       <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/nvidia-color.svg" width="48" height="48" alt="NVIDIA" loading="lazy">
     </a>
     <div class="icon-body">
       <h4>NVIDIA</h4>
       <p class="metadata">GPU 클러스터·CUDA·추론 최적화</p>
+      <div class="tag-list">
+      <button type="button" class="tag-chip" data-tag="gpu">#gpu</button>
+      <button type="button" class="tag-chip" data-tag="cuda">#cuda</button>
+      <button type="button" class="tag-chip" data-tag="hardware">#hardware</button>
+      <button type="button" class="tag-chip" data-tag="cluster">#cluster</button>
+      <button type="button" class="tag-chip" data-tag="inference">#inference</button>
+    </div>
       <div class="actions">
-        <select id="ext-nvidia-variant" aria-label="아이콘 스타일 선택">
-        <option value="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/nvidia-color.svg" data-raw="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/nvidia-color.svg">color (nvidia)</option>
-        <option value="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/nvidia.svg" data-raw="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/nvidia.svg">mono (nvidia)</option>
-      </select>
-        <button type="button" aria-describedby="ext-nvidia-variant" data-copy="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/nvidia-color.svg" data-copied="URL을 복사했습니다." data-manual="선택된 URL을 복사하세요.">URL 복사</button>
+        <button type="button" class="copy-btn primary" data-copy="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/nvidia-color.svg" data-preview-src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/nvidia-color.svg" data-copied="Color SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">Color SVG 복사</button>
+        <button type="button" class="copy-btn secondary" data-copy="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/nvidia.svg" data-preview-src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/nvidia.svg" data-copied="Mono SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">Mono SVG 복사</button>
         <input type="url" aria-label="External SVG URL" readonly hidden>
         <span class="copy-status" role="status"></span>
       </div>
     </div>
   </article>
-        <article class="icon-card" data-asset>
+        <article class="icon-card" data-asset data-filter-item data-category="external-icons" data-tags="cloud,eks,bedrock,hybrid,infra" data-search="aws aws cloud eks bedrock hybrid infra svg lobe lobe-icons icon 아이콘 cloud-dev cloud, gpu, and developer tools 클라우드·gpu·개발 도구 hybrid cloud, managed kubernetes, and bedrock 하이브리드 클라우드·관리형 클러스터 구성 mono color">
     <a class="icon-preview" href="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/aws-color.svg" target="_blank" rel="noopener noreferrer" data-preview>
       <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/aws-color.svg" width="48" height="48" alt="AWS" loading="lazy">
     </a>
     <div class="icon-body">
       <h4>AWS</h4>
       <p class="metadata">하이브리드 클라우드·관리형 클러스터 구성</p>
+      <div class="tag-list">
+      <button type="button" class="tag-chip" data-tag="cloud">#cloud</button>
+      <button type="button" class="tag-chip" data-tag="eks">#eks</button>
+      <button type="button" class="tag-chip" data-tag="bedrock">#bedrock</button>
+      <button type="button" class="tag-chip" data-tag="hybrid">#hybrid</button>
+      <button type="button" class="tag-chip" data-tag="infra">#infra</button>
+    </div>
       <div class="actions">
-        <select id="ext-aws-variant" aria-label="아이콘 스타일 선택">
-        <option value="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/aws-color.svg" data-raw="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/aws-color.svg">color (aws)</option>
-        <option value="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/aws.svg" data-raw="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/aws.svg">mono (aws)</option>
-      </select>
-        <button type="button" aria-describedby="ext-aws-variant" data-copy="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/aws-color.svg" data-copied="URL을 복사했습니다." data-manual="선택된 URL을 복사하세요.">URL 복사</button>
+        <button type="button" class="copy-btn primary" data-copy="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/aws-color.svg" data-preview-src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/aws-color.svg" data-copied="Color SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">Color SVG 복사</button>
+        <button type="button" class="copy-btn secondary" data-copy="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/aws.svg" data-preview-src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/aws.svg" data-copied="Mono SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">Mono SVG 복사</button>
         <input type="url" aria-label="External SVG URL" readonly hidden>
         <span class="copy-status" role="status"></span>
       </div>
     </div>
   </article>
-        <article class="icon-card" data-asset>
+        <article class="icon-card" data-asset data-filter-item data-category="external-icons" data-tags="cloud,enterprise,foundry,infra,ai" data-search="azure azure cloud enterprise foundry infra ai svg lobe lobe-icons icon 아이콘 cloud-dev cloud, gpu, and developer tools 클라우드·gpu·개발 도구 enterprise ai services and cloud infrastructure 엔터프라이즈 ai 서비스 및 클라우드 인프라 mono color">
     <a class="icon-preview" href="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/azure-color.svg" target="_blank" rel="noopener noreferrer" data-preview>
       <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/azure-color.svg" width="48" height="48" alt="Azure" loading="lazy">
     </a>
     <div class="icon-body">
       <h4>Azure</h4>
       <p class="metadata">엔터프라이즈 AI 서비스 및 클라우드 인프라</p>
+      <div class="tag-list">
+      <button type="button" class="tag-chip" data-tag="cloud">#cloud</button>
+      <button type="button" class="tag-chip" data-tag="enterprise">#enterprise</button>
+      <button type="button" class="tag-chip" data-tag="foundry">#foundry</button>
+      <button type="button" class="tag-chip" data-tag="infra">#infra</button>
+      <button type="button" class="tag-chip" data-tag="ai">#ai</button>
+    </div>
       <div class="actions">
-        <select id="ext-azure-variant" aria-label="아이콘 스타일 선택">
-        <option value="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/azure-color.svg" data-raw="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/azure-color.svg">color (azure)</option>
-        <option value="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/azure.svg" data-raw="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/azure.svg">mono (azure)</option>
-      </select>
-        <button type="button" aria-describedby="ext-azure-variant" data-copy="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/azure-color.svg" data-copied="URL을 복사했습니다." data-manual="선택된 URL을 복사하세요.">URL 복사</button>
+        <button type="button" class="copy-btn primary" data-copy="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/azure-color.svg" data-preview-src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/azure-color.svg" data-copied="Color SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">Color SVG 복사</button>
+        <button type="button" class="copy-btn secondary" data-copy="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/azure.svg" data-preview-src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/azure.svg" data-copied="Mono SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">Mono SVG 복사</button>
         <input type="url" aria-label="External SVG URL" readonly hidden>
         <span class="copy-status" role="status"></span>
       </div>
     </div>
   </article>
-        <article class="icon-card" data-asset>
+        <article class="icon-card" data-asset data-filter-item data-category="external-icons" data-tags="cloud,gcp,developer,platform" data-search="google google cloud gcp developer platform svg lobe lobe-icons icon 아이콘 cloud-dev cloud, gpu, and developer tools 클라우드·gpu·개발 도구 cloud platform and developer ecosystem notes 클라우드 플랫폼 및 개발자 생태계 문서 mono color">
     <a class="icon-preview" href="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/google-color.svg" target="_blank" rel="noopener noreferrer" data-preview>
       <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/google-color.svg" width="48" height="48" alt="Google" loading="lazy">
     </a>
     <div class="icon-body">
       <h4>Google</h4>
       <p class="metadata">클라우드 플랫폼 및 개발자 생태계 문서</p>
+      <div class="tag-list">
+      <button type="button" class="tag-chip" data-tag="cloud">#cloud</button>
+      <button type="button" class="tag-chip" data-tag="gcp">#gcp</button>
+      <button type="button" class="tag-chip" data-tag="developer">#developer</button>
+      <button type="button" class="tag-chip" data-tag="platform">#platform</button>
+    </div>
       <div class="actions">
-        <select id="ext-google-variant" aria-label="아이콘 스타일 선택">
-        <option value="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/google-color.svg" data-raw="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/google-color.svg">color (google)</option>
-        <option value="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/google.svg" data-raw="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/google.svg">mono (google)</option>
-      </select>
-        <button type="button" aria-describedby="ext-google-variant" data-copy="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/google-color.svg" data-copied="URL을 복사했습니다." data-manual="선택된 URL을 복사하세요.">URL 복사</button>
+        <button type="button" class="copy-btn primary" data-copy="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/google-color.svg" data-preview-src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/google-color.svg" data-copied="Color SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">Color SVG 복사</button>
+        <button type="button" class="copy-btn secondary" data-copy="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/google.svg" data-preview-src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/google.svg" data-copied="Mono SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">Mono SVG 복사</button>
         <input type="url" aria-label="External SVG URL" readonly hidden>
         <span class="copy-status" role="status"></span>
       </div>
     </div>
   </article>
-        <article class="icon-card" data-asset>
+        <article class="icon-card" data-asset data-filter-item data-category="external-icons" data-tags="edge,tunnel,dns,network,security" data-search="cloudflare cloudflare edge tunnel dns network security svg lobe lobe-icons icon 아이콘 cloud-dev cloud, gpu, and developer tools 클라우드·gpu·개발 도구 edge tunnels, dns, and zero-trust ingress 엣지 터널·dns·제로트러스트 인그레스 mono color">
     <a class="icon-preview" href="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/cloudflare-color.svg" target="_blank" rel="noopener noreferrer" data-preview>
       <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/cloudflare-color.svg" width="48" height="48" alt="Cloudflare" loading="lazy">
     </a>
     <div class="icon-body">
       <h4>Cloudflare</h4>
       <p class="metadata">엣지 터널·DNS·제로트러스트 인그레스</p>
+      <div class="tag-list">
+      <button type="button" class="tag-chip" data-tag="edge">#edge</button>
+      <button type="button" class="tag-chip" data-tag="tunnel">#tunnel</button>
+      <button type="button" class="tag-chip" data-tag="dns">#dns</button>
+      <button type="button" class="tag-chip" data-tag="network">#network</button>
+      <button type="button" class="tag-chip" data-tag="security">#security</button>
+    </div>
       <div class="actions">
-        <select id="ext-cloudflare-variant" aria-label="아이콘 스타일 선택">
-        <option value="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/cloudflare-color.svg" data-raw="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/cloudflare-color.svg">color (cloudflare)</option>
-        <option value="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/cloudflare.svg" data-raw="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/cloudflare.svg">mono (cloudflare)</option>
-      </select>
-        <button type="button" aria-describedby="ext-cloudflare-variant" data-copy="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/cloudflare-color.svg" data-copied="URL을 복사했습니다." data-manual="선택된 URL을 복사하세요.">URL 복사</button>
+        <button type="button" class="copy-btn primary" data-copy="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/cloudflare-color.svg" data-preview-src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/cloudflare-color.svg" data-copied="Color SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">Color SVG 복사</button>
+        <button type="button" class="copy-btn secondary" data-copy="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/cloudflare.svg" data-preview-src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/cloudflare.svg" data-copied="Mono SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">Mono SVG 복사</button>
         <input type="url" aria-label="External SVG URL" readonly hidden>
         <span class="copy-status" role="status"></span>
       </div>
     </div>
   </article>
-        <article class="icon-card" data-asset>
+        <article class="icon-card" data-asset data-filter-item data-category="external-icons" data-tags="git,ci,gitops,pages,repos" data-search="github github git ci gitops pages repos svg lobe lobe-icons icon 아이콘 cloud-dev cloud, gpu, and developer tools 클라우드·gpu·개발 도구 ci/cd workflows, gitops, and pages docs ci/cd 워크플로·gitops·pages 문서 mono">
     <a class="icon-preview" href="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/github.svg" target="_blank" rel="noopener noreferrer" data-preview>
       <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/github.svg" width="48" height="48" alt="GitHub" loading="lazy">
     </a>
     <div class="icon-body">
       <h4>GitHub</h4>
       <p class="metadata">CI/CD 워크플로·GitOps·Pages 문서</p>
+      <div class="tag-list">
+      <button type="button" class="tag-chip" data-tag="git">#git</button>
+      <button type="button" class="tag-chip" data-tag="ci">#ci</button>
+      <button type="button" class="tag-chip" data-tag="gitops">#gitops</button>
+      <button type="button" class="tag-chip" data-tag="pages">#pages</button>
+      <button type="button" class="tag-chip" data-tag="repos">#repos</button>
+    </div>
       <div class="actions">
-        <code id="ext-github-variant">github.svg</code>
-        <button type="button" aria-describedby="ext-github-variant" data-copy="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/github.svg" data-copied="URL을 복사했습니다." data-manual="선택된 URL을 복사하세요.">URL 복사</button>
+        <button type="button" class="copy-btn primary" data-copy="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/github.svg" data-preview-src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/github.svg" data-copied="SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">SVG 복사</button>
         <input type="url" aria-label="External SVG URL" readonly hidden>
         <span class="copy-status" role="status"></span>
       </div>
     </div>
   </article>
-        <article class="icon-card" data-asset>
+        <article class="icon-card" data-asset data-filter-item data-category="external-icons" data-tags="coding,assistant,ide,agent,github" data-search="githubcopilot github copilot coding assistant ide agent github svg lobe lobe-icons icon 아이콘 cloud-dev cloud, gpu, and developer tools 클라우드·gpu·개발 도구 ai-assisted engineering and review setups ai 보조 개발 및 코드 리뷰 환경 mono">
     <a class="icon-preview" href="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/githubcopilot.svg" target="_blank" rel="noopener noreferrer" data-preview>
       <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/githubcopilot.svg" width="48" height="48" alt="GitHub Copilot" loading="lazy">
     </a>
     <div class="icon-body">
       <h4>GitHub Copilot</h4>
       <p class="metadata">AI 보조 개발 및 코드 리뷰 환경</p>
+      <div class="tag-list">
+      <button type="button" class="tag-chip" data-tag="coding">#coding</button>
+      <button type="button" class="tag-chip" data-tag="assistant">#assistant</button>
+      <button type="button" class="tag-chip" data-tag="ide">#ide</button>
+      <button type="button" class="tag-chip" data-tag="agent">#agent</button>
+      <button type="button" class="tag-chip" data-tag="github">#github</button>
+    </div>
       <div class="actions">
-        <code id="ext-githubcopilot-variant">githubcopilot.svg</code>
-        <button type="button" aria-describedby="ext-githubcopilot-variant" data-copy="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/githubcopilot.svg" data-copied="URL을 복사했습니다." data-manual="선택된 URL을 복사하세요.">URL 복사</button>
+        <button type="button" class="copy-btn primary" data-copy="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/githubcopilot.svg" data-preview-src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/githubcopilot.svg" data-copied="SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">SVG 복사</button>
         <input type="url" aria-label="External SVG URL" readonly hidden>
         <span class="copy-status" role="status"></span>
       </div>
     </div>
   </article>
-        <article class="icon-card" data-asset>
+        <article class="icon-card" data-asset data-filter-item data-category="external-icons" data-tags="ide,coding,agent,editor,ai" data-search="cursor cursor ide coding agent editor ai svg lobe lobe-icons icon 아이콘 cloud-dev cloud, gpu, and developer tools 클라우드·gpu·개발 도구 agentic ide workflows and rules sharing 에이전트 ide 워크플로 및 규칙 공유 mono">
     <a class="icon-preview" href="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/cursor.svg" target="_blank" rel="noopener noreferrer" data-preview>
       <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/cursor.svg" width="48" height="48" alt="Cursor" loading="lazy">
     </a>
     <div class="icon-body">
       <h4>Cursor</h4>
       <p class="metadata">에이전트 IDE 워크플로 및 규칙 공유</p>
+      <div class="tag-list">
+      <button type="button" class="tag-chip" data-tag="ide">#ide</button>
+      <button type="button" class="tag-chip" data-tag="coding">#coding</button>
+      <button type="button" class="tag-chip" data-tag="agent">#agent</button>
+      <button type="button" class="tag-chip" data-tag="editor">#editor</button>
+      <button type="button" class="tag-chip" data-tag="ai">#ai</button>
+    </div>
       <div class="actions">
-        <code id="ext-cursor-variant">cursor.svg</code>
-        <button type="button" aria-describedby="ext-cursor-variant" data-copy="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/cursor.svg" data-copied="URL을 복사했습니다." data-manual="선택된 URL을 복사하세요.">URL 복사</button>
+        <button type="button" class="copy-btn primary" data-copy="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/cursor.svg" data-preview-src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/cursor.svg" data-copied="SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">SVG 복사</button>
         <input type="url" aria-label="External SVG URL" readonly hidden>
         <span class="copy-status" role="status"></span>
       </div>
     </div>
   </article>
-        <article class="icon-card" data-asset>
+        <article class="icon-card" data-asset data-filter-item data-category="external-icons" data-tags="frontend,deploy,web,hosting,preview" data-search="vercel vercel frontend deploy web hosting preview svg lobe lobe-icons icon 아이콘 cloud-dev cloud, gpu, and developer tools 클라우드·gpu·개발 도구 frontend previews and web app deployments 프론트엔드 프리뷰 및 웹 앱 배포 mono">
     <a class="icon-preview" href="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/vercel.svg" target="_blank" rel="noopener noreferrer" data-preview>
       <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/vercel.svg" width="48" height="48" alt="Vercel" loading="lazy">
     </a>
     <div class="icon-body">
       <h4>Vercel</h4>
       <p class="metadata">프론트엔드 프리뷰 및 웹 앱 배포</p>
+      <div class="tag-list">
+      <button type="button" class="tag-chip" data-tag="frontend">#frontend</button>
+      <button type="button" class="tag-chip" data-tag="deploy">#deploy</button>
+      <button type="button" class="tag-chip" data-tag="web">#web</button>
+      <button type="button" class="tag-chip" data-tag="hosting">#hosting</button>
+      <button type="button" class="tag-chip" data-tag="preview">#preview</button>
+    </div>
       <div class="actions">
-        <code id="ext-vercel-variant">vercel.svg</code>
-        <button type="button" aria-describedby="ext-vercel-variant" data-copy="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/vercel.svg" data-copied="URL을 복사했습니다." data-manual="선택된 URL을 복사하세요.">URL 복사</button>
+        <button type="button" class="copy-btn primary" data-copy="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/vercel.svg" data-preview-src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/vercel.svg" data-copied="SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">SVG 복사</button>
         <input type="url" aria-label="External SVG URL" readonly hidden>
         <span class="copy-status" role="status"></span>
       </div>
@@ -1242,12 +1428,13 @@
       </div>
     </div>
     </section>
-    <section class="brand" aria-labelledby="brand-heading" data-asset>
-      <div class="section-heading">
-        <p class="index-label">브랜드</p>
-        <h2 id="brand-heading">jyje 로고</h2>
-      </div>
-      <ul class="logo-steps" aria-label="PNG 크기별 미리보기">
+    <section class="brand" id="brand-section" data-section aria-labelledby="brand-heading">
+      <div class="brand-card" data-asset data-filter-item data-category="brand" data-tags="brand,logo,jyje,mark,favicon" data-search="jyje brand logo 브랜드 로고 svg png brand logo jyje mark favicon">
+        <div class="section-heading">
+          <p class="index-label">브랜드</p>
+          <h2 id="brand-heading">jyje 로고</h2>
+        </div>
+        <ul class="logo-steps" aria-label="PNG 크기별 미리보기">
         <li><a href="../assets/jyje-16x16.png" data-logo-size>
           <img src="../assets/jyje-16x16.png" width="16" height="16" alt="">
           <span>16 px</span>
@@ -1265,24 +1452,25 @@
           <span>112 px</span>
         </a></li>
       </ul>
-      <div class="brand-entry">
-        <div class="actions">
-    <select id="jyje.svg-file" aria-label="이미지 형식과 크기">
-      <optgroup label="SVG">
-        <option value="../assets/jyje.svg" data-raw="https://raw.githubusercontent.com/jyje/image-system/main/assets/brand/jyje.svg">jyje.svg</option>
-      </optgroup>
-      <optgroup label="PNG">
-        <option value="../assets/jyje-16x16.png" data-raw="https://raw.githubusercontent.com/jyje/image-system/main/assets/brand/jyje-16x16.png">jyje-16x16.png</option>
-        <option value="../assets/jyje-32x32.png" data-raw="https://raw.githubusercontent.com/jyje/image-system/main/assets/brand/jyje-32x32.png">jyje-32x32.png</option>
-        <option value="../assets/jyje-64x64.png" data-raw="https://raw.githubusercontent.com/jyje/image-system/main/assets/brand/jyje-64x64.png">jyje-64x64.png</option>
-        <option value="../assets/jyje-112x112.png" data-raw="https://raw.githubusercontent.com/jyje/image-system/main/assets/brand/jyje-112x112.png">jyje-112x112.png</option>
-      </optgroup>
-    </select>
-    <button type="button" aria-describedby="jyje.svg-file" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/assets/brand/jyje.svg" data-copied="URL을 복사했습니다." data-manual="선택된 URL을 복사하세요.">URL 복사</button>
-    <input type="url" aria-label="GitHub Raw URL" readonly hidden>
+        <div class="tag-list">
+      <button type="button" class="tag-chip" data-tag="brand">#brand</button>
+      <button type="button" class="tag-chip" data-tag="logo">#logo</button>
+      <button type="button" class="tag-chip" data-tag="jyje">#jyje</button>
+      <button type="button" class="tag-chip" data-tag="mark">#mark</button>
+      <button type="button" class="tag-chip" data-tag="favicon">#favicon</button>
+    </div>
+        <div class="brand-entry">
+          <div class="actions">
+    <button type="button" class="copy-btn primary" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/assets/brand/jyje.svg" data-preview-src="../assets/jyje.svg" data-copied="SVG URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">SVG 복사</button>
+    <button type="button" class="copy-btn secondary" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/assets/brand/jyje-16x16.png" data-preview-src="../assets/jyje-16x16.png" data-copied="PNG 16px URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">PNG 16px 복사</button>
+    <button type="button" class="copy-btn secondary" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/assets/brand/jyje-32x32.png" data-preview-src="../assets/jyje-32x32.png" data-copied="PNG 32px URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">PNG 32px 복사</button>
+    <button type="button" class="copy-btn secondary" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/assets/brand/jyje-64x64.png" data-preview-src="../assets/jyje-64x64.png" data-copied="PNG 64px URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">PNG 64px 복사</button>
+    <button type="button" class="copy-btn secondary" data-copy="https://raw.githubusercontent.com/jyje/image-system/main/assets/brand/jyje-112x112.png" data-preview-src="../assets/jyje-112x112.png" data-copied="PNG 112px URL을 복사했습니다." data-manual="아래 URL을 복사하세요.">PNG 112px 복사</button>
+    <input type="url" aria-label="Raw URL" readonly hidden>
     <span class="copy-status" role="status"></span>
   </div>
-        <a class="open-file" href="../assets/jyje.svg" data-preview>파일 열기</a>
+          <a class="open-file" href="../assets/jyje.svg" data-preview>파일 열기</a>
+        </div>
       </div>
     </section>
   </main>
