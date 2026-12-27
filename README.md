@@ -30,7 +30,7 @@ pnpm check
 
 Run `pnpm site` to build the English and Korean pages from the same catalog. Open `dist/gallery/index.html` for English or `dist/gallery/ko/index.html` for Korean. To preview language navigation locally, serve `dist/gallery/` over HTTP. When an image has multiple files, choose a format or size from its menu. **Copy URL** copies the selected file's `raw.githubusercontent.com` URL.
 
-Copied Raw URLs follow the file on `main`. Make sure each gallery file is available on `main` before publishing the contents of `dist/gallery/` to the root of `gh-pages`.
+Copied Raw URLs follow the file on `main`. Pushing to `main` runs [.github/workflows/pages.yml](.github/workflows/pages.yml) to check the catalog, build `dist/gallery/`, and publish its contents to the root of `gh-pages` when the output changes.
 
 The responsive grid is adapted from [Through The Lens](https://github.com/Vojislav77/gallery-website). Its MIT notice is in [LICENSE.template](site/LICENSE.template).
 

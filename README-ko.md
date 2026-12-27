@@ -30,7 +30,7 @@ pnpm check
 
 `pnpm site`를 실행해 같은 카탈로그에서 영문·국문 페이지를 생성합니다. 영문은 `dist/gallery/index.html`, 국문은 `dist/gallery/ko/index.html`을 엽니다. 로컬에서 언어 전환을 보려면 `dist/gallery/`를 HTTP로 제공합니다. 이미지에 파일이 여러 개면 메뉴에서 형식이나 크기를 고릅니다. **URL 복사** 버튼은 선택한 파일의 `raw.githubusercontent.com` 주소를 복사합니다.
 
-복사한 Raw URL은 `main`의 파일을 가리킵니다. 갤러리에 표시하는 파일이 모두 `main`에 올라간 것을 확인한 뒤, `dist/gallery/`의 내용을 `gh-pages` 브랜치 루트에 게시합니다.
+복사한 Raw URL은 `main`의 파일을 가리킵니다. `main`에 푸시하면 [.github/workflows/pages.yml](.github/workflows/pages.yml) 워크플로가 카탈로그를 검증하고 `dist/gallery/`를 빌드해 변경 사항이 있을 때 `gh-pages` 브랜치 루트에 자동 게시합니다.
 
 반응형 그리드는 [Through The Lens](https://github.com/Vojislav77/gallery-website)를 바탕으로 구성했습니다. MIT 라이선스 고지는 [LICENSE.template](site/LICENSE.template)에 있습니다.
 
