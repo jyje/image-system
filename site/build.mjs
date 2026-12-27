@@ -8,6 +8,7 @@ const dist = fileURLToPath(new URL("../dist/", import.meta.url));
 const template = new URL("gallery.html", import.meta.url);
 const brandDirectory = new URL("../assets/brand/", import.meta.url);
 const logoFilename = /^jyje-([1-9]\d*)x([1-9]\d*)\.png$/;
+const sizedSuffix = /-([1-9]\d*)x([1-9]\d*)\.[a-z0-9]+$/i;
 const rawBase = "https://raw.githubusercontent.com/jyje/image-system/main/";
 
 const copy = {
@@ -15,47 +16,57 @@ const copy = {
     title: "Image System",
     description: "Categorized illustrations, diagram assets, brand marks, and linked external icons.",
     languages: "Languages",
-    categoriesNav: "Categories",
+    categoriesNav: "Filter by category",
+    allFilter: "All",
+    searchLabel: "Search assets and tags",
+    searchPlaceholder: "Search title, tag, or format (e.g. agent, k8s, dark, png)",
+    clearSearch: "Clear",
+    resetFilters: "Reset filters",
+    noMatches: "No matching assets or icons found.",
+    showingTemplate: "Showing {shown} of {total} items",
     brandLabel: "Brand",
     brandTitle: "jyje logo",
     logoPreviews: "PNG size previews",
     openFile: "Open file",
-    filePicker: "Image format and size",
     approved: "Approved images",
     sample: "Comparison samples",
-    sampleNote: "Grouped by use case. Every vector asset ships with matching SVG and PNG files.",
+    sampleNote: "Filter by category or search by tag. Copy buttons appear only for available formats.",
     empty: "No images are available yet.",
-    copyButton: "Copy URL",
-    copied: "URL copied.",
-    manual: "Copy the selected URL.",
+    copyFormat: (label) => `Copy ${label}`,
+    copiedFormat: (label) => `${label} URL copied.`,
+    manual: "Copy the URL below.",
     templateCredit: "Gallery template",
     externalLabel: "External links only",
     externalTitle: "Lobe Icons",
     externalCatalog: "Open catalog",
-    iconVariantPicker: "Icon style variant",
   },
   ko: {
     title: "Image System",
     description: "카테고리별 일러스트·도식 에셋, 브랜드 로고, 외부 아이콘 링크 모음입니다.",
     languages: "언어",
-    categoriesNav: "카테고리",
+    categoriesNav: "카테고리 필터",
+    allFilter: "전체",
+    searchLabel: "에셋 및 태그 검색",
+    searchPlaceholder: "제목, 태그, 포맷 검색 (예: agent, 에이전트, k8s, dark, png)",
+    clearSearch: "지우기",
+    resetFilters: "필터 초기화",
+    noMatches: "일치하는 에셋이나 아이콘이 없습니다.",
+    showingTemplate: "전체 {total}개 중 {shown}개 표시 중",
     brandLabel: "브랜드",
     brandTitle: "jyje 로고",
     logoPreviews: "PNG 크기별 미리보기",
     openFile: "파일 열기",
-    filePicker: "이미지 형식과 크기",
     approved: "승인 이미지",
     sample: "비교용 샘플",
-    sampleNote: "유즈케이스 카테고리별로 정리했습니다. 모든 벡터 에셋은 동일한 SVG·PNG 쌍으로 제공합니다.",
+    sampleNote: "카테고리 필터나 태그 검색으로 바로 찾을 수 있습니다. 존재하는 파일 유형만 복사 버튼이 표시됩니다.",
     empty: "표시할 이미지가 아직 없습니다.",
-    copyButton: "URL 복사",
-    copied: "URL을 복사했습니다.",
-    manual: "선택된 URL을 복사하세요.",
+    copyFormat: (label) => `${label} 복사`,
+    copiedFormat: (label) => `${label} URL을 복사했습니다.`,
+    manual: "아래 URL을 복사하세요.",
     templateCredit: "갤러리 템플릿",
     externalLabel: "외부 링크 전용",
     externalTitle: "Lobe Icons",
     externalCatalog: "카탈로그 열기",
-    iconVariantPicker: "아이콘 스타일 선택",
   },
 };
 
@@ -84,63 +95,113 @@ function findLogoSizes() {
   return logos.sort((a, b) => a.width - b.width || a.height - b.height);
 }
 
-function renderActions(assetBase, directory, files, labels) {
+function formatButtonLabel(filename) {
+  const ext = extname(filename).slice(1).toUpperCase();
+  const match = sizedSuffix.exec(filename);
+  if (!match) return ext;
+  const [, w, h] = match;
+  return w === h ? `${ext} ${w}px` : `${ext} ${w}×${h}`;
+}
+
+function renderFormatButtons(assetBase, directory, files, labels) {
   const rawUrl = (file) => new URL(file, new URL(directory, rawBase)).href;
-  const id = `${files[0]}-file`;
-  const groups = Map.groupBy(files, (file) => extname(file).slice(1).toUpperCase());
-  const options = [...groups].map(([format, variants]) => `<optgroup label="${format}">
-        ${variants.map((file) => `<option value="${assetBase}${file}" data-raw="${rawUrl(file)}">${file}</option>`).join("\n        ")}
-      </optgroup>`).join("\n      ");
-  const picker = files.length === 1
-    ? `<code id="${id}">${files[0]}</code>`
-    : `<select id="${id}" aria-label="${labels.filePicker}">
-      ${options}
-    </select>`;
+  const buttons = files.map((file, index) => {
+    const formatLabel = formatButtonLabel(file);
+    const kindClass = index === 0 ? "copy-btn primary" : "copy-btn secondary";
+    return `<button type="button" class="${kindClass}" data-copy="${rawUrl(file)}" data-preview-src="${assetBase}${file}" data-copied="${escapeHtml(labels.copiedFormat(formatLabel))}" data-manual="${escapeHtml(labels.manual)}">${escapeHtml(labels.copyFormat(formatLabel))}</button>`;
+  });
   return `<div class="actions">
-    ${picker}
-    <button type="button" aria-describedby="${id}" data-copy="${rawUrl(files[0])}" data-copied="${labels.copied}" data-manual="${labels.manual}">${labels.copyButton}</button>
-    <input type="url" aria-label="GitHub Raw URL" readonly hidden>
+    ${buttons.join("\n    ")}
+    <input type="url" aria-label="Raw URL" readonly hidden>
     <span class="copy-status" role="status"></span>
   </div>`;
 }
 
-function renderCard(asset, catalog, language, labels, assetBase) {
+function renderTagChips(tags) {
+  return `<div class="tag-list">
+      ${tags.map((tag) => `<button type="button" class="tag-chip" data-tag="${escapeHtml(tag)}">#${escapeHtml(tag)}</button>`).join("\n      ")}
+    </div>`;
+}
+
+function buildSearchText(parts) {
+  return parts
+    .flat()
+    .filter(Boolean)
+    .join(" ")
+    .toLowerCase();
+}
+
+function renderCard(id, asset, catalog, language, labels, assetBase) {
   const recipe = catalog.recipes[asset.recipe];
   const [width, height] = recipe.size;
-  const metadata = [catalog.palettes[recipe.palette].name, catalog.styles[recipe.style].name, `${width} × ${height}`];
-  return `<article class="photo-card" data-asset>
+  const files = assetFiles(asset);
+  const formats = [...new Set(files.map((file) => extname(file).slice(1).toLowerCase()))];
+  const useCase = catalog.useCases[recipe.useCase];
+  const palette = catalog.palettes[recipe.palette];
+  const style = catalog.styles[recipe.style];
+  const metadata = [palette.name, style.name, `${width} × ${height}`];
+  const search = buildSearchText([
+    id,
+    asset.title,
+    asset.tags,
+    formats,
+    recipe.useCase,
+    useCase.en,
+    useCase.ko,
+    palette.name,
+    style.name,
+    asset.alt.en,
+    asset.alt.ko,
+  ]);
+  return `<article class="photo-card" data-asset data-filter-item data-category="${escapeHtml(recipe.useCase)}" data-tags="${escapeHtml(asset.tags.join(","))}" data-search="${escapeHtml(search)}">
     <a class="photo-wrapper" href="${assetBase}${asset.file}" data-preview>
       <img class="photo-img" src="${assetBase}${asset.file}" width="${width}" height="${height}" alt="${escapeHtml(asset.alt[language])}" loading="lazy">
     </a>
     <div class="photo-caption">
-      <p class="index-label">${escapeHtml(catalog.useCases[recipe.useCase][language])}</p>
+      <p class="index-label">${escapeHtml(useCase[language])}</p>
       <h4>${escapeHtml(asset.title)}</h4>
       <p class="metadata">${escapeHtml(metadata.join(" · "))}</p>
-      ${renderActions(assetBase, "gallery/assets/", assetFiles(asset), labels)}
+      ${renderTagChips(asset.tags)}
+      ${renderFormatButtons(assetBase, "gallery/assets/", files, labels)}
     </div>
   </article>`;
 }
 
-function renderExternalIconCard(icon, language, labels) {
-  const entries = Object.entries(icon.variants);
-  const preferred = icon.variants.color ? ["color", icon.variants.color] : entries[0];
-  const ordered = icon.variants.color ? [preferred, ["mono", icon.variants.mono]] : entries;
-  const id = `ext-${icon.slug}-variant`;
-  const picker = ordered.length === 1
-    ? `<code id="${id}">${escapeHtml(icon.slug)}.svg</code>`
-    : `<select id="${id}" aria-label="${labels.iconVariantPicker}">
-        ${ordered.map(([variant, url]) => `<option value="${escapeHtml(url)}" data-raw="${escapeHtml(url)}">${escapeHtml(variant)} (${escapeHtml(icon.slug)})</option>`).join("\n        ")}
-      </select>`;
-  return `<article class="icon-card" data-asset>
-    <a class="icon-preview" href="${escapeHtml(preferred[1])}" target="_blank" rel="noopener noreferrer" data-preview>
-      <img src="${escapeHtml(preferred[1])}" width="48" height="48" alt="${escapeHtml(icon.name)}" loading="lazy">
+function renderExternalIconCard(icon, categoryInfo, language, labels) {
+  const entries = icon.variants.color
+    ? [["Color SVG", icon.variants.color], ["Mono SVG", icon.variants.mono]]
+    : [["SVG", icon.variants.mono]];
+  const preferred = entries[0][1];
+  const buttons = entries.map(([formatLabel, url], index) => {
+    const kindClass = index === 0 ? "copy-btn primary" : "copy-btn secondary";
+    return `<button type="button" class="${kindClass}" data-copy="${escapeHtml(url)}" data-preview-src="${escapeHtml(url)}" data-copied="${escapeHtml(labels.copiedFormat(formatLabel))}" data-manual="${escapeHtml(labels.manual)}">${escapeHtml(labels.copyFormat(formatLabel))}</button>`;
+  });
+  const search = buildSearchText([
+    icon.slug,
+    icon.name,
+    icon.tags,
+    "svg",
+    "lobe",
+    "lobe-icons",
+    "icon",
+    "아이콘",
+    icon.category,
+    categoryInfo.en,
+    categoryInfo.ko,
+    icon.usage.en,
+    icon.usage.ko,
+    Object.keys(icon.variants),
+  ]);
+  return `<article class="icon-card" data-asset data-filter-item data-category="external-icons" data-tags="${escapeHtml(icon.tags.join(","))}" data-search="${escapeHtml(search)}">
+    <a class="icon-preview" href="${escapeHtml(preferred)}" target="_blank" rel="noopener noreferrer" data-preview>
+      <img src="${escapeHtml(preferred)}" width="48" height="48" alt="${escapeHtml(icon.name)}" loading="lazy">
     </a>
     <div class="icon-body">
       <h4>${escapeHtml(icon.name)}</h4>
       <p class="metadata">${escapeHtml(icon.usage[language])}</p>
+      ${renderTagChips(icon.tags)}
       <div class="actions">
-        ${picker}
-        <button type="button" aria-describedby="${id}" data-copy="${escapeHtml(preferred[1])}" data-copied="${labels.copied}" data-manual="${labels.manual}">${labels.copyButton}</button>
+        ${buttons.join("\n        ")}
         <input type="url" aria-label="External SVG URL" readonly hidden>
         <span class="copy-status" role="status"></span>
       </div>
@@ -154,14 +215,14 @@ function renderExternalIconsSection(externalIcons, language, labels) {
   for (const [id, name] of Object.entries(externalIcons.categories)) {
     const matching = externalIcons.icons.filter((icon) => icon.category === id);
     if (!matching.length) continue;
-    groups.push(`<div class="category-group" id="icons-${id}">
-      <h3 class="category-title">${escapeHtml(name[language])} <span class="count">${matching.length}</span></h3>
+    groups.push(`<div class="category-group" data-group>
+      <h3 class="category-title">${escapeHtml(name[language])} <span class="count" data-group-count>${matching.length}</span></h3>
       <div class="icon-grid">
-        ${matching.map((icon) => renderExternalIconCard(icon, language, labels)).join("\n        ")}
+        ${matching.map((icon) => renderExternalIconCard(icon, name, language, labels)).join("\n        ")}
       </div>
     </div>`);
   }
-  return `<section class="external-icons" id="external-icons" aria-labelledby="external-icons-heading">
+  return `<section class="external-icons" id="external-icons" data-section aria-labelledby="external-icons-heading">
       <div class="section-heading">
         <p class="index-label">${labels.externalLabel}</p>
         <h2 id="external-icons-heading">${labels.externalTitle}</h2>
@@ -171,29 +232,32 @@ function renderExternalIconsSection(externalIcons, language, labels) {
     </section>`;
 }
 
-function renderPage(markup, catalog, externalIcons, visible, logoSizes, language, labels) {
+function renderPage(markup, catalog, externalIcons, visibleEntries, logoSizes, language, labels) {
   const root = language === "en" ? "./" : "../";
   const assetBase = `${root}assets/`;
   const sections = [];
-  const navLinks = [];
+  const categoryTotals = new Map();
+
+  for (const [useCaseId] of Object.entries(catalog.useCases)) {
+    const count = visibleEntries.filter(([, asset]) => catalog.recipes[asset.recipe].useCase === useCaseId).length;
+    if (count > 0) categoryTotals.set(useCaseId, count);
+  }
 
   for (const status of ["approved", "sample"]) {
-    const assets = visible.filter((asset) => asset.status === status);
-    if (!assets.length) continue;
+    const matchingStatus = visibleEntries.filter(([, asset]) => asset.status === status);
+    if (!matchingStatus.length) continue;
     const categoryGroups = [];
     for (const [useCaseId, useCaseName] of Object.entries(catalog.useCases)) {
-      const matching = assets.filter((asset) => catalog.recipes[asset.recipe].useCase === useCaseId);
+      const matching = matchingStatus.filter(([, asset]) => catalog.recipes[asset.recipe].useCase === useCaseId);
       if (!matching.length) continue;
-      const anchorId = `${status}-${useCaseId}`;
-      navLinks.push(`<a href="#${anchorId}">${escapeHtml(useCaseName[language])} (${matching.length})</a>`);
-      categoryGroups.push(`<div class="category-group" id="${anchorId}">
-        <h3 class="category-title">${escapeHtml(useCaseName[language])} <span class="count">${matching.length}</span></h3>
+      categoryGroups.push(`<div class="category-group" data-group>
+        <h3 class="category-title">${escapeHtml(useCaseName[language])} <span class="count" data-group-count>${matching.length}</span></h3>
         <div class="gallery-grid">
-          ${matching.map((asset) => renderCard(asset, catalog, language, labels, assetBase)).join("\n          ")}
+          ${matching.map(([id, asset]) => renderCard(id, asset, catalog, language, labels, assetBase)).join("\n          ")}
         </div>
       </div>`);
     }
-    sections.push(`<section class="collection" aria-labelledby="${status}-heading">
+    sections.push(`<section class="collection" data-section aria-labelledby="${status}-heading">
       <div class="section-heading">
         <h2 id="${status}-heading">${labels[status]}</h2>
         ${status === "sample" ? `<p>${labels.sampleNote}</p>` : ""}
@@ -202,14 +266,40 @@ function renderPage(markup, catalog, externalIcons, visible, logoSizes, language
     </section>`);
   }
 
-  if (externalIcons) {
-    navLinks.push(`<a href="#external-icons">${labels.externalTitle} (${externalIcons.icons.length})</a>`);
+  const totalItems = visibleEntries.length + (externalIcons ? externalIcons.icons.length : 0) + 1;
+  const filterButtons = [
+    `<button type="button" class="filter-pill" data-filter="all" aria-pressed="true">${escapeHtml(labels.allFilter)} <span class="pill-count">${totalItems}</span></button>`,
+  ];
+  for (const [useCaseId, count] of categoryTotals.entries()) {
+    const name = catalog.useCases[useCaseId][language];
+    filterButtons.push(
+      `<button type="button" class="filter-pill" data-filter="${escapeHtml(useCaseId)}" aria-pressed="false">${escapeHtml(name)} <span class="pill-count">${count}</span></button>`,
+    );
   }
-  navLinks.push(`<a href="#brand-heading">${labels.brandTitle}</a>`);
+  if (externalIcons) {
+    filterButtons.push(
+      `<button type="button" class="filter-pill" data-filter="external-icons" aria-pressed="false">${escapeHtml(labels.externalTitle)} <span class="pill-count">${externalIcons.icons.length}</span></button>`,
+    );
+  }
+  filterButtons.push(
+    `<button type="button" class="filter-pill" data-filter="brand" aria-pressed="false">${escapeHtml(labels.brandTitle)} <span class="pill-count">1</span></button>`,
+  );
 
-  const categoryNav = `<nav class="category-nav" aria-label="${labels.categoriesNav}">
-      ${navLinks.join("\n      ")}
-    </nav>`;
+  const toolbar = `<div class="gallery-toolbar">
+      <div class="search-row">
+        <label class="sr-only" for="gallery-search">${escapeHtml(labels.searchLabel)}</label>
+        <input type="search" id="gallery-search" class="search-input" placeholder="${escapeHtml(labels.searchPlaceholder)}" autocomplete="off">
+        <button type="button" id="search-clear" class="clear-btn" hidden>${escapeHtml(labels.clearSearch)}</button>
+      </div>
+      <div class="category-filters" role="group" aria-label="${escapeHtml(labels.categoriesNav)}">
+        ${filterButtons.join("\n        ")}
+      </div>
+      <div class="filter-meta">
+        <p id="filter-status" class="filter-status" role="status" data-template="${escapeHtml(labels.showingTemplate)}" data-total="${totalItems}">${escapeHtml(labels.showingTemplate.replace("{shown}", String(totalItems)).replace("{total}", String(totalItems)))}</p>
+        <button type="button" id="filter-reset" class="reset-btn" hidden>${escapeHtml(labels.resetFilters)}</button>
+      </div>
+    </div>
+    <p id="empty-filter-state" class="empty-filter-state" hidden>${escapeHtml(labels.noMatches)}</p>`;
 
   const logoSteps = logoSizes.map(({ file, width, height }) => {
     const size = width === height ? `${width} px` : `${width} × ${height} px`;
@@ -218,25 +308,41 @@ function renderPage(markup, catalog, externalIcons, visible, logoSizes, language
           <span>${size}</span>
         </a></li>`;
   });
+  const brandFiles = ["jyje.svg", ...logoSizes.map(({ file }) => file)];
+  const brandTags = ["brand", "logo", "jyje", "mark", "favicon"];
+  const brandSearch = buildSearchText([
+    "jyje",
+    "brand",
+    "logo",
+    "브랜드",
+    "로고",
+    "svg",
+    "png",
+    brandTags,
+  ]);
+
   const values = {
     ...labels,
     language,
     root,
     englishCurrent: language === "en" ? ' aria-current="page"' : "",
     koreanCurrent: language === "ko" ? ' aria-current="page"' : "",
-    categoryNav,
+    toolbar,
     collection: sections.join("\n    ") || `<p>${labels.empty}</p>`,
     externalIcons: renderExternalIconsSection(externalIcons, language, labels),
+    brandTags: renderTagChips(brandTags),
+    brandTagsAttr: escapeHtml(brandTags.join(",")),
+    brandSearch: escapeHtml(brandSearch),
     logoSteps: logoSteps.length
       ? `<ul class="logo-steps" aria-label="${labels.logoPreviews}">\n        ${logoSteps.join("\n        ")}\n      </ul>`
       : "",
-    brandActions: renderActions(assetBase, "assets/brand/", ["jyje.svg", ...logoSizes.map(({ file }) => file)], labels),
+    brandActions: renderFormatButtons(assetBase, "assets/brand/", brandFiles, labels),
   };
   return markup.replace(/\{\{(\w+)\}\}/g, (_, key) => values[key]);
 }
 
 export function buildSite(catalog, assetsUrl, externalIcons = null) {
-  const visible = Object.values(catalog.assets).filter((asset) => asset.status !== "archived");
+  const visibleEntries = Object.entries(catalog.assets).filter(([, asset]) => asset.status !== "archived");
   const markup = readFileSync(template, "utf8");
   const logoSizes = findLogoSizes();
   mkdirSync(dist, { recursive: true });
@@ -249,7 +355,7 @@ export function buildSite(catalog, assetsUrl, externalIcons = null) {
     for (const file of ["jyje.svg", ...logoSizes.map((logo) => logo.file)]) {
       copyFileSync(new URL(file, brandDirectory), join(assets, file));
     }
-    for (const file of visible.flatMap(assetFiles)) {
+    for (const file of visibleEntries.flatMap(([, asset]) => assetFiles(asset))) {
       copyFileSync(new URL(file, assetsUrl), join(assets, file));
     }
     for (const file of ["gallery.css", "gallery.js", "LICENSE.template"]) {
@@ -257,7 +363,7 @@ export function buildSite(catalog, assetsUrl, externalIcons = null) {
     }
     mkdirSync(join(staging, "ko"));
     for (const [language, file] of [["en", "index.html"], ["ko", "ko/index.html"]]) {
-      writeFileSync(join(staging, file), renderPage(markup, catalog, externalIcons, visible, logoSizes, language, copy[language]));
+      writeFileSync(join(staging, file), renderPage(markup, catalog, externalIcons, visibleEntries, logoSizes, language, copy[language]));
     }
     copyFileSync(new URL("ko-redirect.html", import.meta.url), join(staging, "ko.html"));
     writeFileSync(join(staging, ".nojekyll"), "");

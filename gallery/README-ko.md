@@ -21,6 +21,7 @@
 <img src="assets/quiet-tray-v1.svg" width="360" alt="연분홍 원을 배경으로 옅은 회색 트레이 위에 팥죽색 원과 짧은 선이 떠 있습니다.">
 
 - 이미지 파일 · [quiet-tray-v1.svg](assets/quiet-tray-v1.svg) · [quiet-tray-v1.png](assets/quiet-tray-v1.png) · 400 × 400 px
+- 태그 · `#empty-state` · `#tray` · `#ui` · `#spot` · `#light`
 - 팔레트 Profile Light (`profile-light-v1`) · background `#FFFFFF` · surface `#F3F6F7` · ink `#193747` · accent `#680C2C` · accent-tint `#FBE1E9`
 - 스타일 Soft Outline (`soft-outline-v1`) · 둥근 모서리, 일정한 윤곽선, 평면 색면, 낮은 시각적 강조
 - 피할 표현 · 두꺼운 그림자, 촘촘한 장식, 이미지 안 문구
@@ -33,6 +34,7 @@
 <img src="assets/spot-search-empty-v1.svg" width="360" alt="연분홍 원 위에 간결한 카드와 점선 렌즈·팥죽색 중심점이 있는 돋보기가 놓여 있습니다.">
 
 - 이미지 파일 · [spot-search-empty-v1.svg](assets/spot-search-empty-v1.svg) · [spot-search-empty-v1.png](assets/spot-search-empty-v1.png) · 400 × 400 px
+- 태그 · `#empty-state` · `#search` · `#no-results` · `#ui` · `#spot` · `#light`
 - 팔레트 Profile Light (`profile-light-v1`) · background `#FFFFFF` · surface `#F3F6F7` · ink `#193747` · accent `#680C2C` · accent-tint `#FBE1E9`
 - 스타일 Soft Outline (`soft-outline-v1`) · 둥근 모서리, 일정한 윤곽선, 평면 색면, 낮은 시각적 강조
 - 피할 표현 · 두꺼운 그림자, 촘촘한 장식, 이미지 안 문구
@@ -45,6 +47,7 @@
 <img src="assets/spot-syncing-orbit-v1.svg" width="360" alt="연분홍 원 위의 점선 궤도 안에 순환 동기화 화살표와 2개의 팥죽색 노드가 배치되어 있습니다.">
 
 - 이미지 파일 · [spot-syncing-orbit-v1.svg](assets/spot-syncing-orbit-v1.svg) · [spot-syncing-orbit-v1.png](assets/spot-syncing-orbit-v1.png) · 400 × 400 px
+- 태그 · `#sync` · `#loading` · `#orbit` · `#gitops` · `#ui` · `#spot` · `#light`
 - 팔레트 Profile Light (`profile-light-v1`) · background `#FFFFFF` · surface `#F3F6F7` · ink `#193747` · accent `#680C2C` · accent-tint `#FBE1E9`
 - 스타일 Soft Outline (`soft-outline-v1`) · 둥근 모서리, 일정한 윤곽선, 평면 색면, 낮은 시각적 강조
 - 피할 표현 · 두꺼운 그림자, 촘촘한 장식, 이미지 안 문구
@@ -57,6 +60,7 @@
 <img src="assets/spot-link-broken-v1.svg" width="360" alt="연분홍 원 위 두 개의 노드 카드 사이에 끊어진 팥죽색 연결선과 짧은 신호선이 표시되어 있습니다.">
 
 - 이미지 파일 · [spot-link-broken-v1.svg](assets/spot-link-broken-v1.svg) · [spot-link-broken-v1.png](assets/spot-link-broken-v1.png) · 400 × 400 px
+- 태그 · `#error` · `#offline` · `#404` · `#disconnect` · `#ui` · `#spot` · `#light`
 - 팔레트 Profile Light (`profile-light-v1`) · background `#FFFFFF` · surface `#F3F6F7` · ink `#193747` · accent `#680C2C` · accent-tint `#FBE1E9`
 - 스타일 Soft Outline (`soft-outline-v1`) · 둥근 모서리, 일정한 윤곽선, 평면 색면, 낮은 시각적 강조
 - 피할 표현 · 두꺼운 그림자, 촘촘한 장식, 이미지 안 문구
@@ -69,6 +73,7 @@
 <img src="assets/spot-access-gate-v1.svg" width="360" alt="연분홍 원 위에 옅은 회색 내부 면과 팥죽색 열쇠구멍 실루엣이 담긴 방패가 있습니다.">
 
 - 이미지 파일 · [spot-access-gate-v1.svg](assets/spot-access-gate-v1.svg) · [spot-access-gate-v1.png](assets/spot-access-gate-v1.png) · 400 × 400 px
+- 태그 · `#auth` · `#security` · `#rbac` · `#shield` · `#ui` · `#spot` · `#light`
 - 팔레트 Profile Light (`profile-light-v1`) · background `#FFFFFF` · surface `#F3F6F7` · ink `#193747` · accent `#680C2C` · accent-tint `#FBE1E9`
 - 스타일 Soft Outline (`soft-outline-v1`) · 둥근 모서리, 일정한 윤곽선, 평면 색면, 낮은 시각적 강조
 - 피할 표현 · 두꺼운 그림자, 촘촘한 장식, 이미지 안 문구
@@ -81,6 +86,7 @@
 <img src="assets/spot-deploy-ready-v1.svg" width="360" alt="연분홍 원 위 간결한 창 프레임 안에 팥죽색 체크 표시가 있고 위쪽에 짧은 스파크 선이 떠 있습니다.">
 
 - 이미지 파일 · [spot-deploy-ready-v1.svg](assets/spot-deploy-ready-v1.svg) · [spot-deploy-ready-v1.png](assets/spot-deploy-ready-v1.png) · 400 × 400 px
+- 태그 · `#success` · `#deploy` · `#release` · `#check` · `#ui` · `#spot` · `#light`
 - 팔레트 Profile Light (`profile-light-v1`) · background `#FFFFFF` · surface `#F3F6F7` · ink `#193747` · accent `#680C2C` · accent-tint `#FBE1E9`
 - 스타일 Soft Outline (`soft-outline-v1`) · 둥근 모서리, 일정한 윤곽선, 평면 색면, 낮은 시각적 강조
 - 피할 표현 · 두꺼운 그림자, 촘촘한 장식, 이미지 안 문구
@@ -95,6 +101,7 @@
 <img src="assets/tideline-v1.svg" width="360" alt="짙은 청회색 바탕 오른쪽에 분홍색 해와 겹겹이 쌓인 파도가 있습니다.">
 
 - 이미지 파일 · [tideline-v1.svg](assets/tideline-v1.svg) · [tideline-v1.png](assets/tideline-v1.png) · 800 × 450 px
+- 태그 · `#banner` · `#cover` · `#wave` · `#editorial` · `#dark`
 - 팔레트 Profile Dark (`profile-dark-v1`) · background `#13242E` · surface `#1D343F` · ink `#E8F0F3` · accent `#F0A6BF` · muted `#365360`
 - 스타일 Layered Cutout (`layered-cutout-v1`) · 큰 기하학적 색면, 겹친 종이 같은 깊이, 오른쪽에 모인 형태
 - 피할 표현 · 사진 질감, 강한 그라디언트, 왼쪽 여백을 가리는 요소
@@ -107,6 +114,7 @@
 <img src="assets/cover-agent-mesh-v1.svg" width="360" alt="왼쪽 제목 여백을 비운 짙은 청회색 배너 오른쪽에 분홍과 미색 노드의 순환 네트워크가 배치되어 있습니다.">
 
 - 이미지 파일 · [cover-agent-mesh-v1.svg](assets/cover-agent-mesh-v1.svg) · [cover-agent-mesh-v1.png](assets/cover-agent-mesh-v1.png) · 1200 × 630 px
+- 태그 · `#og` · `#cover` · `#agent` · `#llm` · `#mesh` · `#network` · `#dark`
 - 팔레트 Profile Dark (`profile-dark-v1`) · background `#13242E` · surface `#1D343F` · ink `#E8F0F3` · accent `#F0A6BF` · muted `#365360`
 - 스타일 Layered Cutout (`layered-cutout-v1`) · 큰 기하학적 색면, 겹친 종이 같은 깊이, 오른쪽에 모인 형태
 - 피할 표현 · 사진 질감, 강한 그라디언트, 왼쪽 여백을 가리는 요소
@@ -119,6 +127,7 @@
 <img src="assets/cover-cluster-strata-v1.svg" width="360" alt="짙은 바탕 오른쪽에 분홍 점선으로 연결된 3개의 육각 클러스터 노드가 놓인 커버 배너입니다.">
 
 - 이미지 파일 · [cover-cluster-strata-v1.svg](assets/cover-cluster-strata-v1.svg) · [cover-cluster-strata-v1.png](assets/cover-cluster-strata-v1.png) · 1200 × 630 px
+- 태그 · `#og` · `#cover` · `#kubernetes` · `#k8s` · `#cluster` · `#infra` · `#dark`
 - 팔레트 Profile Dark (`profile-dark-v1`) · background `#13242E` · surface `#1D343F` · ink `#E8F0F3` · accent `#F0A6BF` · muted `#365360`
 - 스타일 Layered Cutout (`layered-cutout-v1`) · 큰 기하학적 색면, 겹친 종이 같은 깊이, 오른쪽에 모인 형태
 - 피할 표현 · 사진 질감, 강한 그라디언트, 왼쪽 여백을 가리는 요소
@@ -131,6 +140,7 @@
 <img src="assets/cover-pipeline-ribbon-v1.svg" width="360" alt="짙은 바탕 오른쪽에 분홍 활성 구간을 포함한 3단계 계단형 파이프라인 리본이 상승하는 커버 배너입니다.">
 
 - 이미지 파일 · [cover-pipeline-ribbon-v1.svg](assets/cover-pipeline-ribbon-v1.svg) · [cover-pipeline-ribbon-v1.png](assets/cover-pipeline-ribbon-v1.png) · 1200 × 630 px
+- 태그 · `#og` · `#cover` · `#mlops` · `#pipeline` · `#cicd` · `#gitops` · `#dark`
 - 팔레트 Profile Dark (`profile-dark-v1`) · background `#13242E` · surface `#1D343F` · ink `#E8F0F3` · accent `#F0A6BF` · muted `#365360`
 - 스타일 Layered Cutout (`layered-cutout-v1`) · 큰 기하학적 색면, 겹친 종이 같은 깊이, 오른쪽에 모인 형태
 - 피할 표현 · 사진 질감, 강한 그라디언트, 왼쪽 여백을 가리는 요소
@@ -143,6 +153,7 @@
 <img src="assets/cover-spatial-contour-v1.svg" width="360" alt="짙은 바탕 오른쪽에 적층된 아이소메트릭 와이어프레임 평면과 분홍색 상단 마름모가 배치된 배너입니다.">
 
 - 이미지 파일 · [cover-spatial-contour-v1.svg](assets/cover-spatial-contour-v1.svg) · [cover-spatial-contour-v1.png](assets/cover-spatial-contour-v1.png) · 1200 × 630 px
+- 태그 · `#og` · `#cover` · `#spatial` · `#3d` · `#cv` · `#digital-twin` · `#dark`
 - 팔레트 Profile Dark (`profile-dark-v1`) · background `#13242E` · surface `#1D343F` · ink `#E8F0F3` · accent `#F0A6BF` · muted `#365360`
 - 스타일 Layered Cutout (`layered-cutout-v1`) · 큰 기하학적 색면, 겹친 종이 같은 깊이, 오른쪽에 모인 형태
 - 피할 표현 · 사진 질감, 강한 그라디언트, 왼쪽 여백을 가리는 요소
@@ -155,6 +166,7 @@
 <img src="assets/cover-garden-sheets-v1.svg" width="360" alt="왼쪽 흰 여백을 비우고 오른쪽 연분홍 원 위에 팥죽색 점선으로 이어진 두 장의 노트가 겹쳐 있는 배너입니다.">
 
 - 이미지 파일 · [cover-garden-sheets-v1.svg](assets/cover-garden-sheets-v1.svg) · [cover-garden-sheets-v1.png](assets/cover-garden-sheets-v1.png) · 1200 × 630 px
+- 태그 · `#og` · `#cover` · `#blog` · `#wiki` · `#notes` · `#digital-garden` · `#light`
 - 팔레트 Profile Light (`profile-light-v1`) · background `#FFFFFF` · surface `#F3F6F7` · ink `#193747` · accent `#680C2C` · accent-tint `#FBE1E9`
 - 스타일 Layered Cutout (`layered-cutout-v1`) · 큰 기하학적 색면, 겹친 종이 같은 깊이, 오른쪽에 모인 형태
 - 피할 표현 · 사진 질감, 강한 그라디언트, 왼쪽 여백을 가리는 요소
@@ -169,6 +181,7 @@
 <img src="assets/concept-agent-loop-v1.svg" width="360" alt="원형 궤도 둘레에 4개의 단계 블록이 배치되고 하나의 팥죽색 활성 호와 중심 코어가 강조된 개념 도식입니다.">
 
 - 이미지 파일 · [concept-agent-loop-v1.svg](assets/concept-agent-loop-v1.svg) · [concept-agent-loop-v1.png](assets/concept-agent-loop-v1.png) · 600 × 360 px
+- 태그 · `#architecture` · `#diagram` · `#agent` · `#loop` · `#llm` · `#workflow`
 - 팔레트 Profile Light (`profile-light-v1`) · background `#FFFFFF` · surface `#F3F6F7` · ink `#193747` · accent `#680C2C` · accent-tint `#FBE1E9`
 - 스타일 Technical Diagram (`technical-diagram-v1`) · 언어 중립 기하학 블록, 선명한 #193747 연결선, #F3F6F7 영역 면, 단일 #680C2C 활성 경로 강조
 - 피할 표현 · 이미지 안 문자 라벨, 서드파티 로고 원본 삽입, 과밀한 선, 다색 원색 경고
@@ -181,6 +194,7 @@
 <img src="assets/concept-hybrid-bridge-v1.svg" width="360" alt="왼쪽의 클라우드 윤곽과 오른쪽 3단 서버 랙이 팥죽색 점선 브리지로 연결된 개념 도식입니다.">
 
 - 이미지 파일 · [concept-hybrid-bridge-v1.svg](assets/concept-hybrid-bridge-v1.svg) · [concept-hybrid-bridge-v1.png](assets/concept-hybrid-bridge-v1.png) · 600 × 360 px
+- 태그 · `#architecture` · `#diagram` · `#hybrid` · `#cloud` · `#on-prem` · `#infra`
 - 팔레트 Profile Light (`profile-light-v1`) · background `#FFFFFF` · surface `#F3F6F7` · ink `#193747` · accent `#680C2C` · accent-tint `#FBE1E9`
 - 스타일 Technical Diagram (`technical-diagram-v1`) · 언어 중립 기하학 블록, 선명한 #193747 연결선, #F3F6F7 영역 면, 단일 #680C2C 활성 경로 강조
 - 피할 표현 · 이미지 안 문자 라벨, 서드파티 로고 원본 삽입, 과밀한 선, 다색 원색 경고
@@ -193,6 +207,7 @@
 <img src="assets/concept-ml-dag-v1.svg" width="360" alt="점선 피드백 경로와 함께 4개의 순차 파이프라인 노드가 이어지고 세 번째 단계가 팥죽색으로 강조된 도식입니다.">
 
 - 이미지 파일 · [concept-ml-dag-v1.svg](assets/concept-ml-dag-v1.svg) · [concept-ml-dag-v1.png](assets/concept-ml-dag-v1.png) · 600 × 360 px
+- 태그 · `#architecture` · `#diagram` · `#mlops` · `#dag` · `#pipeline` · `#training`
 - 팔레트 Profile Light (`profile-light-v1`) · background `#FFFFFF` · surface `#F3F6F7` · ink `#193747` · accent `#680C2C` · accent-tint `#FBE1E9`
 - 스타일 Technical Diagram (`technical-diagram-v1`) · 언어 중립 기하학 블록, 선명한 #193747 연결선, #F3F6F7 영역 면, 단일 #680C2C 활성 경로 강조
 - 피할 표현 · 이미지 안 문자 라벨, 서드파티 로고 원본 삽입, 과밀한 선, 다색 원색 경고
@@ -205,6 +220,7 @@
 <img src="assets/concept-guardrail-box-v1.svg" width="360" alt="점선 외곽 경계, 팥죽색 가드레일 프레임, 연분홍 핵심 영역이 중첩된 샌드박스 개념 도식입니다.">
 
 - 이미지 파일 · [concept-guardrail-box-v1.svg](assets/concept-guardrail-box-v1.svg) · [concept-guardrail-box-v1.png](assets/concept-guardrail-box-v1.png) · 600 × 360 px
+- 태그 · `#architecture` · `#diagram` · `#security` · `#sandbox` · `#guardrail` · `#devsecops`
 - 팔레트 Profile Light (`profile-light-v1`) · background `#FFFFFF` · surface `#F3F6F7` · ink `#193747` · accent `#680C2C` · accent-tint `#FBE1E9`
 - 스타일 Technical Diagram (`technical-diagram-v1`) · 언어 중립 기하학 블록, 선명한 #193747 연결선, #F3F6F7 영역 면, 단일 #680C2C 활성 경로 강조
 - 피할 표현 · 이미지 안 문자 라벨, 서드파티 로고 원본 삽입, 과밀한 선, 다색 원색 경고
@@ -219,6 +235,7 @@
 <img src="assets/banner-readme-light-v1.svg" width="360" alt="왼쪽 하단에 팥죽색 기준선, 오른쪽에 동심원 기하학 마크가 놓인 라이트 README 헤더 스트립입니다.">
 
 - 이미지 파일 · [banner-readme-light-v1.svg](assets/banner-readme-light-v1.svg) · [banner-readme-light-v1.png](assets/banner-readme-light-v1.png) · 1280 × 240 px
+- 태그 · `#readme` · `#header` · `#banner` · `#github` · `#light`
 - 팔레트 Profile Light (`profile-light-v1`) · background `#FFFFFF` · surface `#F3F6F7` · ink `#193747` · accent `#680C2C` · accent-tint `#FBE1E9`
 - 스타일 Layered Cutout (`layered-cutout-v1`) · 큰 기하학적 색면, 겹친 종이 같은 깊이, 오른쪽에 모인 형태
 - 피할 표현 · 사진 질감, 강한 그라디언트, 왼쪽 여백을 가리는 요소
@@ -231,6 +248,7 @@
 <img src="assets/banner-readme-dark-v1.svg" width="360" alt="라이트 배너와 짝을 이루는 짙은 청회색 README 헤더 스트립으로, 분홍 기준선과 우측 동심원 마크가 있습니다.">
 
 - 이미지 파일 · [banner-readme-dark-v1.svg](assets/banner-readme-dark-v1.svg) · [banner-readme-dark-v1.png](assets/banner-readme-dark-v1.png) · 1280 × 240 px
+- 태그 · `#readme` · `#header` · `#banner` · `#github` · `#dark`
 - 팔레트 Profile Dark (`profile-dark-v1`) · background `#13242E` · surface `#1D343F` · ink `#E8F0F3` · accent `#F0A6BF` · muted `#365360`
 - 스타일 Layered Cutout (`layered-cutout-v1`) · 큰 기하학적 색면, 겹친 종이 같은 깊이, 오른쪽에 모인 형태
 - 피할 표현 · 사진 질감, 강한 그라디언트, 왼쪽 여백을 가리는 요소
@@ -243,6 +261,7 @@
 <img src="assets/divider-redbean-rule-v1.svg" width="360" alt="양옆의 작은 청회색 점과 중앙 팥죽색 점을 중심으로 이어진 얇은 수평 구분선입니다.">
 
 - 이미지 파일 · [divider-redbean-rule-v1.svg](assets/divider-redbean-rule-v1.svg) · [divider-redbean-rule-v1.png](assets/divider-redbean-rule-v1.png) · 800 × 24 px
+- 태그 · `#readme` · `#divider` · `#separator` · `#rule` · `#markdown`
 - 팔레트 Profile Light (`profile-light-v1`) · background `#FFFFFF` · surface `#F3F6F7` · ink `#193747` · accent `#680C2C` · accent-tint `#FBE1E9`
 - 스타일 Soft Outline (`soft-outline-v1`) · 둥근 모서리, 일정한 윤곽선, 평면 색면, 낮은 시각적 강조
 - 피할 표현 · 두꺼운 그림자, 촘촘한 장식, 이미지 안 문구
@@ -255,6 +274,7 @@
 <img src="assets/stamp-pilot-v1.svg" width="360" alt="점선 외곽 원과 실선 내부 원 중앙에 4방향 팥죽색 스파크가 담긴 파일럿 스탬프입니다.">
 
 - 이미지 파일 · [stamp-pilot-v1.svg](assets/stamp-pilot-v1.svg) · [stamp-pilot-v1.png](assets/stamp-pilot-v1.png) · 160 × 160 px
+- 태그 · `#stamp` · `#badge` · `#pilot` · `#experiment` · `#repo`
 - 팔레트 Profile Light (`profile-light-v1`) · background `#FFFFFF` · surface `#F3F6F7` · ink `#193747` · accent `#680C2C` · accent-tint `#FBE1E9`
 - 스타일 Soft Outline (`soft-outline-v1`) · 둥근 모서리, 일정한 윤곽선, 평면 색면, 낮은 시각적 강조
 - 피할 표현 · 두꺼운 그림자, 촘촘한 장식, 이미지 안 문구
@@ -267,6 +287,7 @@
 <img src="assets/stamp-active-v1.svg" width="360" alt="연분홍 외곽 링과 진한 잉크 내부 원 중앙에 팥죽색 체크 표시가 담긴 활성 상태 스탬프입니다.">
 
 - 이미지 파일 · [stamp-active-v1.svg](assets/stamp-active-v1.svg) · [stamp-active-v1.png](assets/stamp-active-v1.png) · 160 × 160 px
+- 태그 · `#stamp` · `#badge` · `#active` · `#production` · `#verified` · `#repo`
 - 팔레트 Profile Light (`profile-light-v1`) · background `#FFFFFF` · surface `#F3F6F7` · ink `#193747` · accent `#680C2C` · accent-tint `#FBE1E9`
 - 스타일 Soft Outline (`soft-outline-v1`) · 둥근 모서리, 일정한 윤곽선, 평면 색면, 낮은 시각적 강조
 - 피할 표현 · 두꺼운 그림자, 촘촘한 장식, 이미지 안 문구
@@ -281,6 +302,7 @@
 <img src="assets/slide-cover-dark-v1.svg" width="360" alt="왼쪽 하단 분홍 기준선과 오른쪽 겹친 곡선·분홍 원으로 구성된 16:9 다크 발표 표지 캔버스입니다.">
 
 - 이미지 파일 · [slide-cover-dark-v1.svg](assets/slide-cover-dark-v1.svg) · [slide-cover-dark-v1.png](assets/slide-cover-dark-v1.png) · 1600 × 900 px
+- 태그 · `#slide` · `#presentation` · `#slidev` · `#cover` · `#16x9` · `#dark`
 - 팔레트 Profile Dark (`profile-dark-v1`) · background `#13242E` · surface `#1D343F` · ink `#E8F0F3` · accent `#F0A6BF` · muted `#365360`
 - 스타일 Layered Cutout (`layered-cutout-v1`) · 큰 기하학적 색면, 겹친 종이 같은 깊이, 오른쪽에 모인 형태
 - 피할 표현 · 사진 질감, 강한 그라디언트, 왼쪽 여백을 가리는 요소
@@ -293,6 +315,7 @@
 <img src="assets/slide-section-divider-v1.svg" width="360" alt="왼쪽 기하학 엠블럼 영역과 넓은 오른쪽 본문 영역을 분홍 수직선으로 나눈 16:9 다크 챕터 전환 배경입니다.">
 
 - 이미지 파일 · [slide-section-divider-v1.svg](assets/slide-section-divider-v1.svg) · [slide-section-divider-v1.png](assets/slide-section-divider-v1.png) · 1600 × 900 px
+- 태그 · `#slide` · `#presentation` · `#slidev` · `#divider` · `#chapter` · `#16x9` · `#dark`
 - 팔레트 Profile Dark (`profile-dark-v1`) · background `#13242E` · surface `#1D343F` · ink `#E8F0F3` · accent `#F0A6BF` · muted `#365360`
 - 스타일 Layered Cutout (`layered-cutout-v1`) · 큰 기하학적 색면, 겹친 종이 같은 깊이, 오른쪽에 모인 형태
 - 피할 표현 · 사진 질감, 강한 그라디언트, 왼쪽 여백을 가리는 요소
@@ -305,6 +328,7 @@
 <img src="assets/slide-cover-light-v1.svg" width="360" alt="왼쪽 순백 제목 영역과 오른쪽 연분홍·흰색·잉크 동심원 마크로 구성된 16:9 라이트 발표 표지 배경입니다.">
 
 - 이미지 파일 · [slide-cover-light-v1.svg](assets/slide-cover-light-v1.svg) · [slide-cover-light-v1.png](assets/slide-cover-light-v1.png) · 1600 × 900 px
+- 태그 · `#slide` · `#presentation` · `#slidev` · `#cover` · `#16x9` · `#light`
 - 팔레트 Profile Light (`profile-light-v1`) · background `#FFFFFF` · surface `#F3F6F7` · ink `#193747` · accent `#680C2C` · accent-tint `#FBE1E9`
 - 스타일 Layered Cutout (`layered-cutout-v1`) · 큰 기하학적 색면, 겹친 종이 같은 깊이, 오른쪽에 모인 형태
 - 피할 표현 · 사진 질감, 강한 그라디언트, 왼쪽 여백을 가리는 요소
@@ -317,6 +341,7 @@
 <img src="assets/pattern-dot-light-v1.svg" width="360" alt="옅은 청회색 좌표 점과 드문 팥죽색 교차점이 반복되는 심리스 화이트 패턴 타일입니다.">
 
 - 이미지 파일 · [pattern-dot-light-v1.svg](assets/pattern-dot-light-v1.svg) · [pattern-dot-light-v1.png](assets/pattern-dot-light-v1.png) · 400 × 400 px
+- 태그 · `#pattern` · `#texture` · `#dot-grid` · `#background` · `#tile` · `#light`
 - 팔레트 Profile Light (`profile-light-v1`) · background `#FFFFFF` · surface `#F3F6F7` · ink `#193747` · accent `#680C2C` · accent-tint `#FBE1E9`
 - 스타일 Geometric Pattern (`geometric-pattern-v1`) · 자연스럽게 반복되는 저대비 도트·제도 격자와 절제된 강조 교차점
 - 피할 표현 · 고대비 노이즈, 복잡한 사선, 위쪽 텍스트 가독성을 해치는 질감
@@ -329,6 +354,7 @@
 <img src="assets/pattern-blueprint-dark-v1.svg" width="360" alt="주·보조 격자선과 은은한 분홍 교차점이 반복되는 짙은 청회색 블루프린트 패턴 타일입니다.">
 
 - 이미지 파일 · [pattern-blueprint-dark-v1.svg](assets/pattern-blueprint-dark-v1.svg) · [pattern-blueprint-dark-v1.png](assets/pattern-blueprint-dark-v1.png) · 400 × 400 px
+- 태그 · `#pattern` · `#texture` · `#blueprint` · `#grid` · `#background` · `#tile` · `#dark`
 - 팔레트 Profile Dark (`profile-dark-v1`) · background `#13242E` · surface `#1D343F` · ink `#E8F0F3` · accent `#F0A6BF` · muted `#365360`
 - 스타일 Geometric Pattern (`geometric-pattern-v1`) · 자연스럽게 반복되는 저대비 도트·제도 격자와 절제된 강조 교차점
 - 피할 표현 · 고대비 노이즈, 복잡한 사선, 위쪽 텍스트 가독성을 해치는 질감
@@ -343,6 +369,7 @@
 <img src="assets/marker-seedling-v1.svg" width="360" alt="옅은 회색 원 안에 잉크 줄기와 팥죽색 윤곽의 잎 하나로 표현된 초안 성숙도 마커입니다.">
 
 - 이미지 파일 · [marker-seedling-v1.svg](assets/marker-seedling-v1.svg) · [marker-seedling-v1.png](assets/marker-seedling-v1.png) · 96 × 96 px
+- 태그 · `#marker` · `#docs` · `#digital-garden` · `#draft` · `#seedling`
 - 팔레트 Profile Light (`profile-light-v1`) · background `#FFFFFF` · surface `#F3F6F7` · ink `#193747` · accent `#680C2C` · accent-tint `#FBE1E9`
 - 스타일 Soft Outline (`soft-outline-v1`) · 둥근 모서리, 일정한 윤곽선, 평면 색면, 낮은 시각적 강조
 - 피할 표현 · 두꺼운 그림자, 촘촘한 장식, 이미지 안 문구
@@ -355,6 +382,7 @@
 <img src="assets/marker-budding-v1.svg" width="360" alt="옅은 회색 원 안에 흰 잎과 팥죽색 잎 두 장이 뻗은 발전 단계 성숙도 마커입니다.">
 
 - 이미지 파일 · [marker-budding-v1.svg](assets/marker-budding-v1.svg) · [marker-budding-v1.png](assets/marker-budding-v1.png) · 96 × 96 px
+- 태그 · `#marker` · `#docs` · `#digital-garden` · `#wip` · `#budding`
 - 팔레트 Profile Light (`profile-light-v1`) · background `#FFFFFF` · surface `#F3F6F7` · ink `#193747` · accent `#680C2C` · accent-tint `#FBE1E9`
 - 스타일 Soft Outline (`soft-outline-v1`) · 둥근 모서리, 일정한 윤곽선, 평면 색면, 낮은 시각적 강조
 - 피할 표현 · 두꺼운 그림자, 촘촘한 장식, 이미지 안 문구
@@ -367,6 +395,7 @@
 <img src="assets/marker-evergreen-v1.svg" width="360" alt="연분홍 원 안에 팥죽색 중심점이 있는 기하학 상록수 윤곽으로 표현된 완성 단계 마커입니다.">
 
 - 이미지 파일 · [marker-evergreen-v1.svg](assets/marker-evergreen-v1.svg) · [marker-evergreen-v1.png](assets/marker-evergreen-v1.png) · 96 × 96 px
+- 태그 · `#marker` · `#docs` · `#digital-garden` · `#mature` · `#evergreen`
 - 팔레트 Profile Light (`profile-light-v1`) · background `#FFFFFF` · surface `#F3F6F7` · ink `#193747` · accent `#680C2C` · accent-tint `#FBE1E9`
 - 스타일 Soft Outline (`soft-outline-v1`) · 둥근 모서리, 일정한 윤곽선, 평면 색면, 낮은 시각적 강조
 - 피할 표현 · 두꺼운 그림자, 촘촘한 장식, 이미지 안 문구
@@ -381,6 +410,7 @@
 <img src="assets/persona-coding-stool-v1.png" width="360" alt="둥근 안경, 목넥 니트, 테이퍼드 바지, 단정한 스니커즈 차림의 무이목구비 남자 개발자가 오픈 스툴에 앉아 노트북으로 코딩하는 #193747 세선 일러스트입니다.">
 
 - 이미지 파일 · [persona-coding-stool-v1.png](assets/persona-coding-stool-v1.png) · 1024 × 1024 px
+- 태그 · `#persona` · `#character` · `#coding` · `#laptop` · `#developer` · `#faceless` · `#fineline`
 - 팔레트 Profile Light (`profile-light-v1`) · background `#FFFFFF` · surface `#F3F6F7` · ink `#193747` · accent `#680C2C` · accent-tint `#FBE1E9`
 - 스타일 Faceless Fineline (`faceless-fineline-v1`) · 5.5-6등신 무이목구비 세선 캐릭커쳐, 균일한 #193747 잉크 외곽선, 안경과 여백 유지, 작업물에만 선택적 #680C2C 강조선
 - 피할 표현 · 이목구비(눈·눈썹·코·입), 인물 면 채색, 음영, 해칭, 굵은 만화 윤곽선, 이미지 안 문구
@@ -393,6 +423,7 @@
 <img src="assets/persona-design-tablet-v1.png" width="360" alt="얇은 사각 안경, 오픈 노칼라 재킷, 일자 바지, 더비 슈즈 차림의 무이목구비 남자 개발자가 태블릿과 스타일러스를 들고 서 있는 #193747 세선 일러스트입니다.">
 
 - 이미지 파일 · [persona-design-tablet-v1.png](assets/persona-design-tablet-v1.png) · 1024 × 1024 px
+- 태그 · `#persona` · `#character` · `#design` · `#explain` · `#tablet` · `#developer` · `#faceless` · `#fineline`
 - 팔레트 Profile Light (`profile-light-v1`) · background `#FFFFFF` · surface `#F3F6F7` · ink `#193747` · accent `#680C2C` · accent-tint `#FBE1E9`
 - 스타일 Faceless Fineline (`faceless-fineline-v1`) · 5.5-6등신 무이목구비 세선 캐릭커쳐, 균일한 #193747 잉크 외곽선, 안경과 여백 유지, 작업물에만 선택적 #680C2C 강조선
 - 피할 표현 · 이목구비(눈·눈썹·코·입), 인물 면 채색, 음영, 해칭, 굵은 만화 윤곽선, 이미지 안 문구
@@ -405,6 +436,7 @@
 <img src="assets/persona-build-nodes-v1.png" width="360" alt="안경, 캐주얼 블레이저, 일자 바지, 더비 슈즈 차림의 무이목구비 남자 개발자가 #193747 세선으로 그려지고 손에 든 큐브와 점선 네트워크 노드만 #680C2C 강조선으로 표현된 일러스트입니다.">
 
 - 이미지 파일 · [persona-build-nodes-v1.png](assets/persona-build-nodes-v1.png) · 1024 × 1024 px
+- 태그 · `#persona` · `#character` · `#build` · `#nodes` · `#architecture` · `#developer` · `#faceless` · `#fineline`
 - 팔레트 Profile Light (`profile-light-v1`) · background `#FFFFFF` · surface `#F3F6F7` · ink `#193747` · accent `#680C2C` · accent-tint `#FBE1E9`
 - 스타일 Faceless Fineline (`faceless-fineline-v1`) · 5.5-6등신 무이목구비 세선 캐릭커쳐, 균일한 #193747 잉크 외곽선, 안경과 여백 유지, 작업물에만 선택적 #680C2C 강조선
 - 피할 표현 · 이목구비(눈·눈썹·코·입), 인물 면 채색, 음영, 해칭, 굵은 만화 윤곽선, 이미지 안 문구
@@ -418,40 +450,40 @@
 
 ### AI 모델·연구기관
 
-| 미리보기 | 이름 | 활용 맥락 | 외부 SVG 링크 |
-| :---: | --- | --- | --- |
-| <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/openai.svg" width="24" height="24" alt="OpenAI"> | OpenAI (`openai`) | LLM 제공자 문서 및 모델 비교 | [mono](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/openai.svg) |
-| <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/claude-color.svg" width="24" height="24" alt="Claude"> | Claude (`claude`) | 코딩 에이전트 및 추론 워크플로 가이드 | [mono](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/claude.svg) · [color](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/claude-color.svg) |
-| <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/anthropic.svg" width="24" height="24" alt="Anthropic"> | Anthropic (`anthropic`) | 에이전트 안전성·프롬프트 설계 문서 | [mono](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/anthropic.svg) |
-| <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/gemini-color.svg" width="24" height="24" alt="Gemini"> | Gemini (`gemini`) | 멀티모달 AI 및 에이전트 아키텍처 가이드 | [mono](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/gemini.svg) · [color](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/gemini-color.svg) |
-| <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/vertexai-color.svg" width="24" height="24" alt="Vertex AI"> | Vertex AI (`vertexai`) | 관리형 ML 플랫폼 및 서빙 구성도 | [mono](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/vertexai.svg) · [color](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/vertexai-color.svg) |
-| <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/deepseek-color.svg" width="24" height="24" alt="DeepSeek"> | DeepSeek (`deepseek`) | 오픈웨이트 추론 모델 평가 및 서빙 | [mono](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/deepseek.svg) · [color](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/deepseek-color.svg) |
-| <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/meta-color.svg" width="24" height="24" alt="Meta"> | Meta (`meta`) | 오픈웨이트 파운데이션 모델 참고 | [mono](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/meta.svg) · [color](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/meta-color.svg) |
+| 미리보기 | 이름 | 활용 맥락 | 태그 | 외부 SVG 링크 |
+| :---: | --- | --- | --- | --- |
+| <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/openai.svg" width="24" height="24" alt="OpenAI"> | OpenAI (`openai`) | LLM 제공자 문서 및 모델 비교 | `#llm` `#gpt` `#ai` `#model` `#api` | [mono](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/openai.svg) |
+| <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/claude-color.svg" width="24" height="24" alt="Claude"> | Claude (`claude`) | 코딩 에이전트 및 추론 워크플로 가이드 | `#llm` `#agent` `#coding` `#anthropic` `#ai` | [mono](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/claude.svg) · [color](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/claude-color.svg) |
+| <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/anthropic.svg" width="24" height="24" alt="Anthropic"> | Anthropic (`anthropic`) | 에이전트 안전성·프롬프트 설계 문서 | `#llm` `#safety` `#agent` `#ai` `#lab` | [mono](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/anthropic.svg) |
+| <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/gemini-color.svg" width="24" height="24" alt="Gemini"> | Gemini (`gemini`) | 멀티모달 AI 및 에이전트 아키텍처 가이드 | `#llm` `#multimodal` `#google` `#ai` `#model` | [mono](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/gemini.svg) · [color](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/gemini-color.svg) |
+| <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/vertexai-color.svg" width="24" height="24" alt="Vertex AI"> | Vertex AI (`vertexai`) | 관리형 ML 플랫폼 및 서빙 구성도 | `#mlops` `#gcp` `#google` `#serving` `#cloud` `#ai` | [mono](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/vertexai.svg) · [color](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/vertexai-color.svg) |
+| <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/deepseek-color.svg" width="24" height="24" alt="DeepSeek"> | DeepSeek (`deepseek`) | 오픈웨이트 추론 모델 평가 및 서빙 | `#llm` `#open-weight` `#reasoning` `#ai` `#model` | [mono](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/deepseek.svg) · [color](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/deepseek-color.svg) |
+| <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/meta-color.svg" width="24" height="24" alt="Meta"> | Meta (`meta`) | 오픈웨이트 파운데이션 모델 참고 | `#llm` `#llama` `#open-weight` `#ai` `#model` | [mono](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/meta.svg) · [color](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/meta-color.svg) |
 
 ### 에이전트·추론·MLOps
 
-| 미리보기 | 이름 | 활용 맥락 | 외부 SVG 링크 |
-| :---: | --- | --- | --- |
-| <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/mcp.svg" width="24" height="24" alt="MCP"> | MCP (`mcp`) | MCP 도구 서버 연결 및 아키텍처 도식 | [mono](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/mcp.svg) |
-| <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/langchain-color.svg" width="24" height="24" alt="LangChain"> | LangChain (`langchain`) | 체인·리트리버·RAG 파이프라인 문서 | [mono](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/langchain.svg) · [color](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/langchain-color.svg) |
-| <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/langgraph-color.svg" width="24" height="24" alt="LangGraph"> | LangGraph (`langgraph`) | 상태 기반 멀티 에이전트 오케스트레이션 | [mono](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/langgraph.svg) · [color](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/langgraph-color.svg) |
-| <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/huggingface-color.svg" width="24" height="24" alt="Hugging Face"> | Hugging Face (`huggingface`) | 모델 허브·데이터셋·파인튜닝 문서 | [mono](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/huggingface.svg) · [color](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/huggingface-color.svg) |
-| <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/ollama.svg" width="24" height="24" alt="Ollama"> | Ollama (`ollama`) | 로컬 LLM 런타임 및 홈랩 추론 가이드 | [mono](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/ollama.svg) |
-| <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/vllm-color.svg" width="24" height="24" alt="vLLM"> | vLLM (`vllm`) | 고처리량 GPU 모델 서빙 아키텍처 | [mono](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/vllm.svg) · [color](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/vllm-color.svg) |
-| <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/openrouter-color.svg" width="24" height="24" alt="OpenRouter"> | OpenRouter (`openrouter`) | 멀티 모델 게이트웨이 및 라우팅 설계 | [mono](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/openrouter.svg) · [color](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/openrouter-color.svg) |
-| <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/dify-color.svg" width="24" height="24" alt="Dify"> | Dify (`dify`) | 시각적 LLM 워크플로·프로토타이핑 | [mono](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/dify.svg) · [color](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/dify-color.svg) |
-| <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/n8n-color.svg" width="24" height="24" alt="n8n"> | n8n (`n8n`) | 이벤트 기반 자동화 및 트리거 연동 | [mono](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/n8n.svg) · [color](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/n8n-color.svg) |
+| 미리보기 | 이름 | 활용 맥락 | 태그 | 외부 SVG 링크 |
+| :---: | --- | --- | --- | --- |
+| <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/mcp.svg" width="24" height="24" alt="MCP"> | MCP (`mcp`) | MCP 도구 서버 연결 및 아키텍처 도식 | `#agent` `#protocol` `#tools` `#server` `#llm` | [mono](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/mcp.svg) |
+| <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/langchain-color.svg" width="24" height="24" alt="LangChain"> | LangChain (`langchain`) | 체인·리트리버·RAG 파이프라인 문서 | `#agent` `#rag` `#framework` `#python` `#llm` | [mono](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/langchain.svg) · [color](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/langchain-color.svg) |
+| <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/langgraph-color.svg" width="24" height="24" alt="LangGraph"> | LangGraph (`langgraph`) | 상태 기반 멀티 에이전트 오케스트레이션 | `#agent` `#multi-agent` `#graph` `#orchestration` `#llm` | [mono](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/langgraph.svg) · [color](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/langgraph-color.svg) |
+| <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/huggingface-color.svg" width="24" height="24" alt="Hugging Face"> | Hugging Face (`huggingface`) | 모델 허브·데이터셋·파인튜닝 문서 | `#mlops` `#models` `#datasets` `#open-source` `#ai` | [mono](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/huggingface.svg) · [color](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/huggingface-color.svg) |
+| <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/ollama.svg" width="24" height="24" alt="Ollama"> | Ollama (`ollama`) | 로컬 LLM 런타임 및 홈랩 추론 가이드 | `#local-llm` `#inference` `#homelab` `#runtime` `#ai` | [mono](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/ollama.svg) |
+| <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/vllm-color.svg" width="24" height="24" alt="vLLM"> | vLLM (`vllm`) | 고처리량 GPU 모델 서빙 아키텍처 | `#inference` `#gpu` `#serving` `#mlops` `#llm` | [mono](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/vllm.svg) · [color](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/vllm-color.svg) |
+| <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/openrouter-color.svg" width="24" height="24" alt="OpenRouter"> | OpenRouter (`openrouter`) | 멀티 모델 게이트웨이 및 라우팅 설계 | `#gateway` `#routing` `#api` `#multi-model` `#llm` | [mono](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/openrouter.svg) · [color](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/openrouter-color.svg) |
+| <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/dify-color.svg" width="24" height="24" alt="Dify"> | Dify (`dify`) | 시각적 LLM 워크플로·프로토타이핑 | `#workflow` `#app` `#no-code` `#prototype` `#llm` | [mono](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/dify.svg) · [color](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/dify-color.svg) |
+| <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/n8n-color.svg" width="24" height="24" alt="n8n"> | n8n (`n8n`) | 이벤트 기반 자동화 및 트리거 연동 | `#automation` `#workflow` `#webhook` `#agent` `#ops` | [mono](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/n8n.svg) · [color](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/n8n-color.svg) |
 
 ### 클라우드·GPU·개발 도구
 
-| 미리보기 | 이름 | 활용 맥락 | 외부 SVG 링크 |
-| :---: | --- | --- | --- |
-| <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/nvidia-color.svg" width="24" height="24" alt="NVIDIA"> | NVIDIA (`nvidia`) | GPU 클러스터·CUDA·추론 최적화 | [mono](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/nvidia.svg) · [color](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/nvidia-color.svg) |
-| <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/aws-color.svg" width="24" height="24" alt="AWS"> | AWS (`aws`) | 하이브리드 클라우드·관리형 클러스터 구성 | [mono](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/aws.svg) · [color](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/aws-color.svg) |
-| <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/azure-color.svg" width="24" height="24" alt="Azure"> | Azure (`azure`) | 엔터프라이즈 AI 서비스 및 클라우드 인프라 | [mono](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/azure.svg) · [color](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/azure-color.svg) |
-| <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/google-color.svg" width="24" height="24" alt="Google"> | Google (`google`) | 클라우드 플랫폼 및 개발자 생태계 문서 | [mono](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/google.svg) · [color](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/google-color.svg) |
-| <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/cloudflare-color.svg" width="24" height="24" alt="Cloudflare"> | Cloudflare (`cloudflare`) | 엣지 터널·DNS·제로트러스트 인그레스 | [mono](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/cloudflare.svg) · [color](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/cloudflare-color.svg) |
-| <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/github.svg" width="24" height="24" alt="GitHub"> | GitHub (`github`) | CI/CD 워크플로·GitOps·Pages 문서 | [mono](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/github.svg) |
-| <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/githubcopilot.svg" width="24" height="24" alt="GitHub Copilot"> | GitHub Copilot (`githubcopilot`) | AI 보조 개발 및 코드 리뷰 환경 | [mono](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/githubcopilot.svg) |
-| <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/cursor.svg" width="24" height="24" alt="Cursor"> | Cursor (`cursor`) | 에이전트 IDE 워크플로 및 규칙 공유 | [mono](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/cursor.svg) |
-| <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/vercel.svg" width="24" height="24" alt="Vercel"> | Vercel (`vercel`) | 프론트엔드 프리뷰 및 웹 앱 배포 | [mono](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/vercel.svg) |
+| 미리보기 | 이름 | 활용 맥락 | 태그 | 외부 SVG 링크 |
+| :---: | --- | --- | --- | --- |
+| <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/nvidia-color.svg" width="24" height="24" alt="NVIDIA"> | NVIDIA (`nvidia`) | GPU 클러스터·CUDA·추론 최적화 | `#gpu` `#cuda` `#hardware` `#cluster` `#inference` | [mono](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/nvidia.svg) · [color](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/nvidia-color.svg) |
+| <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/aws-color.svg" width="24" height="24" alt="AWS"> | AWS (`aws`) | 하이브리드 클라우드·관리형 클러스터 구성 | `#cloud` `#eks` `#bedrock` `#hybrid` `#infra` | [mono](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/aws.svg) · [color](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/aws-color.svg) |
+| <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/azure-color.svg" width="24" height="24" alt="Azure"> | Azure (`azure`) | 엔터프라이즈 AI 서비스 및 클라우드 인프라 | `#cloud` `#enterprise` `#foundry` `#infra` `#ai` | [mono](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/azure.svg) · [color](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/azure-color.svg) |
+| <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/google-color.svg" width="24" height="24" alt="Google"> | Google (`google`) | 클라우드 플랫폼 및 개발자 생태계 문서 | `#cloud` `#gcp` `#developer` `#platform` | [mono](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/google.svg) · [color](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/google-color.svg) |
+| <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/cloudflare-color.svg" width="24" height="24" alt="Cloudflare"> | Cloudflare (`cloudflare`) | 엣지 터널·DNS·제로트러스트 인그레스 | `#edge` `#tunnel` `#dns` `#network` `#security` | [mono](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/cloudflare.svg) · [color](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/cloudflare-color.svg) |
+| <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/github.svg" width="24" height="24" alt="GitHub"> | GitHub (`github`) | CI/CD 워크플로·GitOps·Pages 문서 | `#git` `#ci` `#gitops` `#pages` `#repos` | [mono](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/github.svg) |
+| <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/githubcopilot.svg" width="24" height="24" alt="GitHub Copilot"> | GitHub Copilot (`githubcopilot`) | AI 보조 개발 및 코드 리뷰 환경 | `#coding` `#assistant` `#ide` `#agent` `#github` | [mono](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/githubcopilot.svg) |
+| <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/cursor.svg" width="24" height="24" alt="Cursor"> | Cursor (`cursor`) | 에이전트 IDE 워크플로 및 규칙 공유 | `#ide` `#coding` `#agent` `#editor` `#ai` | [mono](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/cursor.svg) |
+| <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/vercel.svg" width="24" height="24" alt="Vercel"> | Vercel (`vercel`) | 프론트엔드 프리뷰 및 웹 앱 배포 | `#frontend` `#deploy` `#web` `#hosting` `#preview` | [mono](https://unpkg.com/@lobehub/icons-static-svg@latest/icons/vercel.svg) |

@@ -27,12 +27,14 @@ const locales = {
     style: "Style",
     avoid: "Avoid",
     recipe: "Recipe",
+    tags: "Tags",
     source: "Source",
     rights: "Reuse terms",
     externalIcons: "External icon links",
     iconCol: "Icon",
     nameCol: "Name",
     usageCol: "Use case",
+    tagsCol: "Tags",
     linksCol: "External SVG links",
   },
   ko: {
@@ -50,12 +52,14 @@ const locales = {
     style: "스타일",
     avoid: "피할 표현",
     recipe: "레시피",
+    tags: "태그",
     source: "제작 출처",
     rights: "재사용 범위",
     externalIcons: "외부 아이콘 링크",
     iconCol: "미리보기",
     nameCol: "이름",
     usageCol: "활용 맥락",
+    tagsCol: "태그",
     linksCol: "외부 SVG 링크",
   },
 };
@@ -82,6 +86,17 @@ function requireTranslation(value, label) {
 function requireHttpsUrl(value, label) {
   requireText(value, label);
   assert(value.startsWith("https://"), `${label} must be an https:// URL`);
+}
+
+function requireTags(tags, label) {
+  assert(Array.isArray(tags) && tags.length > 0, `${label} must be a non-empty array of tags`);
+  const seen = new Set();
+  for (const tag of tags) {
+    requireText(tag, `${label} item`);
+    assert(slugId.test(tag), `${label}: invalid tag ${tag}`);
+    assert(!seen.has(tag), `${label}: duplicate tag ${tag}`);
+    seen.add(tag);
+  }
 }
 
 function versionedEntries(record, label) {
@@ -134,6 +149,7 @@ function validate({ defaultPalette, useCases, palettes, styles, recipes, assets 
     for (const field of ["alt", "source", "rights"]) {
       requireTranslation(asset[field], `${id}.${field}`);
     }
+    requireTags(asset.tags, `${id}.tags`);
     assert(["sample", "approved", "archived"].includes(asset.status), `${id}: invalid status`);
     assert(typeof asset.recipe === "string" && Object.hasOwn(recipes, asset.recipe), `${id}: unknown recipe ${asset.recipe}`);
     assert(asset.variants === undefined || Array.isArray(asset.variants), `${id}: variants must be an array`);
@@ -178,6 +194,7 @@ function validateExternalIcons(data) {
     requireText(icon.name, `${icon.slug}.name`);
     assert(Object.hasOwn(data.categories, icon.category), `${icon.slug}: unknown category ${icon.category}`);
     requireTranslation(icon.usage, `${icon.slug}.usage`);
+    requireTags(icon.tags, `${icon.slug}.tags`);
     const variants = entries(icon.variants, `${icon.slug}.variants`);
     assert(Object.hasOwn(icon.variants, "mono"), `${icon.slug}: mono variant is required`);
     for (const [variant, url] of variants) {
@@ -201,12 +218,14 @@ function renderCard(asset, { recipes, palettes, styles }, language, labels) {
   const colors = Object.entries(palette.colors).map(([role, hex]) => `${role} \`${hex}\``);
   const file = `assets/${asset.file}`;
   const links = assetFiles(asset).map((filename) => `[${filename}](assets/${filename})`);
+  const tagList = asset.tags.map((tag) => `\`#${tag}\``).join(" · ");
 
   return [
     `#### ${escapeText(asset.title)}`,
     `<img src="${file}" width="360" alt="${escapeText(asset.alt[language])}">`,
     [
       `- ${labels.images} · ${links.join(" · ")} · ${recipe.size.join(" × ")} px`,
+      `- ${labels.tags} · ${tagList}`,
       `- ${labels.palette} ${escapeText(palette.name)} (\`${recipe.palette}\`) · ${colors.join(" · ")}`,
       `- ${labels.style} ${escapeText(style.name)} (\`${recipe.style}\`) · ${escapeText(style.direction[language])}`,
       `- ${labels.avoid} · ${escapeText(style.avoid[language])}`,
@@ -228,14 +247,15 @@ function renderExternalIconsMarkdown(externalIcons, language, labels) {
     if (matching.length === 0) continue;
     const rows = matching.map((icon) => {
       const previewUrl = icon.variants.color ?? icon.variants.mono;
+      const tags = icon.tags.map((tag) => `\`#${tag}\``).join(" ");
       const links = Object.entries(icon.variants).map(([variant, url]) => `[${variant}](${url})`).join(" · ");
-      return `| <img src="${previewUrl}" width="24" height="24" alt="${escapeText(icon.name)}"> | ${escapeText(icon.name)} (\`${icon.slug}\`) | ${escapeText(icon.usage[language])} | ${links} |`;
+      return `| <img src="${previewUrl}" width="24" height="24" alt="${escapeText(icon.name)}"> | ${escapeText(icon.name)} (\`${icon.slug}\`) | ${escapeText(icon.usage[language])} | ${tags} | ${links} |`;
     });
     blocks.push(
       `### ${escapeText(name[language])}`,
       [
-        `| ${labels.iconCol} | ${labels.nameCol} | ${labels.usageCol} | ${labels.linksCol} |`,
-        "| :---: | --- | --- | --- |",
+        `| ${labels.iconCol} | ${labels.nameCol} | ${labels.usageCol} | ${labels.tagsCol} | ${labels.linksCol} |`,
+        "| :---: | --- | --- | --- | --- |",
         ...rows,
       ].join("\n"),
     );

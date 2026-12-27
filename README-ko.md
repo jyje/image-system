@@ -28,7 +28,7 @@ pnpm check
 
 ## 정적 갤러리 미리보기
 
-`pnpm site`를 실행해 같은 카탈로그에서 영문·국문 페이지를 생성합니다. 영문은 `dist/gallery/index.html`, 국문은 `dist/gallery/ko/index.html`을 엽니다. 로컬에서 언어 전환을 보려면 `dist/gallery/`를 HTTP로 제공합니다. 이미지에 파일이 여러 개면 메뉴에서 형식이나 크기를 고릅니다. **URL 복사** 버튼은 선택한 파일의 `raw.githubusercontent.com` 주소를 복사합니다.
+`pnpm site`를 실행해 같은 카탈로그에서 영문·국문 페이지를 생성합니다. 영문은 `dist/gallery/index.html`, 국문은 `dist/gallery/ko/index.html`을 엽니다. 로컬에서 언어 전환을 보려면 `dist/gallery/`를 HTTP로 제공합니다. 카테고리 필터와 태그·키워드 검색으로 자산을 찾고, 존재하는 파일 유형별 복사 버튼(`SVG 복사`, `PNG 복사` 등)으로 `raw.githubusercontent.com` 또는 외부 CDN 주소를 바로 복사할 수 있습니다.
 
 복사한 Raw URL은 `main`의 파일을 가리킵니다. `main`에 푸시하면 [.github/workflows/pages.yml](.github/workflows/pages.yml) 워크플로가 카탈로그를 검증하고 `dist/gallery/`를 빌드해 변경 사항이 있을 때 `gh-pages` 브랜치 루트에 자동 게시합니다.
 

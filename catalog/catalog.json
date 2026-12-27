@@ -114,7 +114,10 @@
       "useCase": "empty-state",
       "palette": "profile-light-v1",
       "style": "soft-outline-v1",
-      "size": [400, 400],
+      "size": [
+        400,
+        400
+      ],
       "composition": {
         "en": "Center a single subject with ample space around it. Reserve the accent color for small elements.",
         "ko": "하나의 대상을 중앙에 두고 가장자리에 충분한 여백을 남깁니다. 강조색은 작은 요소에 씁니다."
@@ -124,7 +127,10 @@
       "useCase": "editorial-banner",
       "palette": "profile-dark-v1",
       "style": "layered-cutout-v1",
-      "size": [800, 450],
+      "size": [
+        800,
+        450
+      ],
       "composition": {
         "en": "Leave the left half open for a title and layer large shapes on the right. Keep text out of the image.",
         "ko": "왼쪽 절반을 제목용으로 비워 두고 오른쪽에 큰 형태를 겹칩니다. 출력 이미지에는 글자를 넣지 않습니다."
@@ -134,7 +140,10 @@
       "useCase": "editorial-banner",
       "palette": "profile-dark-v1",
       "style": "layered-cutout-v1",
-      "size": [1200, 630],
+      "size": [
+        1200,
+        630
+      ],
       "composition": {
         "en": "Reserve the left half for overlaid titles on social cards and anchor abstract system geometry on the right half.",
         "ko": "소셜 공유 카드 왼쪽 절반을 제목 영역으로 비우고 오른쪽에 추상 시스템 기하학을 배치합니다."
@@ -144,7 +153,10 @@
       "useCase": "editorial-banner",
       "palette": "profile-light-v1",
       "style": "layered-cutout-v1",
-      "size": [1200, 630],
+      "size": [
+        1200,
+        630
+      ],
       "composition": {
         "en": "Keep the left half pure white for calm editorial titles and group layered cards and accent links on the right.",
         "ko": "왼쪽 절반을 순백 제목 여백으로 비우고 오른쪽에 겹친 카드와 강조 연결선을 모읍니다."
@@ -154,7 +166,10 @@
       "useCase": "architecture-concept",
       "palette": "profile-light-v1",
       "style": "technical-diagram-v1",
-      "size": [600, 360],
+      "size": [
+        600,
+        360
+      ],
       "composition": {
         "en": "Center a balanced horizontal or orbital system structure with generous margins and one #680C2C focal flow.",
         "ko": "충분한 여백 중앙에 균형 잡힌 수평·순환 구조를 배치하고 하나의 #680C2C 핵심 흐름만 강조합니다."
@@ -164,7 +179,10 @@
       "useCase": "repo-chrome",
       "palette": "profile-light-v1",
       "style": "layered-cutout-v1",
-      "size": [1280, 240],
+      "size": [
+        1280,
+        240
+      ],
       "composition": {
         "en": "Leave the left two-thirds clean for repository titles and place a compact geometric mark on the right.",
         "ko": "왼쪽 2/3를 저장소 제목 공간으로 비우고 오른쪽에 간결한 기하학 모티프를 배치합니다."
@@ -174,7 +192,10 @@
       "useCase": "repo-chrome",
       "palette": "profile-dark-v1",
       "style": "layered-cutout-v1",
-      "size": [1280, 240],
+      "size": [
+        1280,
+        240
+      ],
       "composition": {
         "en": "Mirror the light README header on dark surfaces so light and dark themes switch seamlessly via picture elements.",
         "ko": "라이트 README 배너와 동일한 구도를 다크 팔레트로 맞춰 picture 태그 전환 시 어긋남이 없게 합니다."
@@ -184,7 +205,10 @@
       "useCase": "repo-chrome",
       "palette": "profile-light-v1",
       "style": "soft-outline-v1",
-      "size": [800, 24],
+      "size": [
+        800,
+        24
+      ],
       "composition": {
         "en": "Span a thin horizontal rule centered on a single #680C2C node to separate documentation sections cleanly.",
         "ko": "중앙 #680C2C 점을 기준으로 가느다란 수평선을 뻗어 문서 섹션을 깔끔하게 구분합니다."
@@ -194,7 +218,10 @@
       "useCase": "repo-chrome",
       "palette": "profile-light-v1",
       "style": "soft-outline-v1",
-      "size": [160, 160],
+      "size": [
+        160,
+        160
+      ],
       "composition": {
         "en": "Center a compact circular geometric seal with zero text so it scales cleanly beside repository badges.",
         "ko": "글자 없는 원형 기하학 스탬프를 중앙에 배치해 저장소 배지 옆에서도 선명하게 축소되게 합니다."
@@ -204,7 +231,10 @@
       "useCase": "presentation-backdrop",
       "palette": "profile-dark-v1",
       "style": "layered-cutout-v1",
-      "size": [1600, 900],
+      "size": [
+        1600,
+        900
+      ],
       "composition": {
         "en": "Provide a clean 16:9 dark presentation canvas with ample uncluttered space for large headings and code blocks.",
         "ko": "큰 제목과 코드 블록이 여유 있게 올라가는 16:9 다크 발표 배경 캔버스를 구성합니다."
@@ -214,7 +244,10 @@
       "useCase": "presentation-backdrop",
       "palette": "profile-light-v1",
       "style": "layered-cutout-v1",
-      "size": [1600, 900],
+      "size": [
+        1600,
+        900
+      ],
       "composition": {
         "en": "Keep the left two-thirds pure white for slide copy and balance the right side with restrained geometric rings.",
         "ko": "왼쪽 2/3를 발표 텍스트 영역으로 비우고 오른쪽을 절제된 기하학 원으로 균형 있게 채웁니다."
@@ -224,7 +257,10 @@
       "useCase": "presentation-backdrop",
       "palette": "profile-light-v1",
       "style": "geometric-pattern-v1",
-      "size": [400, 400],
+      "size": [
+        400,
+        400
+      ],
       "composition": {
         "en": "Tile cleanly in both axes with low-contrast ink dots and sparse red-bean intersections.",
         "ko": "저대비 잉크 점과 드문 팥죽색 교차점으로 상하좌우 이음새 없이 반복되게 구성합니다."
@@ -234,7 +270,10 @@
       "useCase": "presentation-backdrop",
       "palette": "profile-dark-v1",
       "style": "geometric-pattern-v1",
-      "size": [400, 400],
+      "size": [
+        400,
+        400
+      ],
       "composition": {
         "en": "Tile cleanly in both axes as a quiet dark blueprint grid with subtle pink corner nodes.",
         "ko": "은은한 연분홍 교차점이 있는 차분한 다크 블루프린트 격자로 이음새 없이 반복되게 구성합니다."
@@ -244,7 +283,10 @@
       "useCase": "doc-marker",
       "palette": "profile-light-v1",
       "style": "soft-outline-v1",
-      "size": [96, 96],
+      "size": [
+        96,
+        96
+      ],
       "composition": {
         "en": "Center a small symbolic line mark inside a soft circular backdrop so it reads clearly at inline icon sizes.",
         "ko": "부드러운 원형 배경 중앙에 간결한 선 기호를 배치해 문서 본문 크기에서도 또렷하게 읽히게 합니다."
@@ -254,7 +296,10 @@
       "useCase": "persona-scene",
       "palette": "profile-light-v1",
       "style": "faceless-fineline-v1",
-      "size": [1024, 1024],
+      "size": [
+        1024,
+        1024
+      ],
       "composition": {
         "en": "Center a full-body 5.5-6 head faceless developer figure from hair to neat shoes with generous white margin. Keep the figure in #193747 ink and reserve #680C2C for active props when emphasis is needed.",
         "ko": "머리부터 단정한 신발까지 전신이 보이는 5.5-6등신 무이목구비 개발자 인물을 충분한 흰 여백 중앙에 배치합니다. 인물은 #193747 선으로 두고 강조가 필요한 작업물 선에만 #680C2C를 씁니다."
@@ -264,7 +309,10 @@
       "useCase": "persona-scene",
       "palette": "profile-light-v1",
       "style": "faceless-fineline-v1",
-      "size": [1200, 630],
+      "size": [
+        1200,
+        630
+      ],
       "composition": {
         "en": "Place the 5.5-6 head faceless developer figure on the right third with an optional #F3F6F7 or #FBE1E9 subtle backdrop shape, leaving the left two-thirds open for slide or document titles.",
         "ko": "와이드 화면 오른쪽 1/3에 5.5-6등신 무이목구비 개발자 인물을 두고 필요시 #F3F6F7 또는 #FBE1E9 보조 면을 더해 왼쪽 2/3 제목 여백을 비워 둡니다."
@@ -277,7 +325,9 @@
       "recipe": "empty-state-spot-v1",
       "status": "sample",
       "file": "quiet-tray-v1.svg",
-      "variants": ["quiet-tray-v1.png"],
+      "variants": [
+        "quiet-tray-v1.png"
+      ],
       "alt": {
         "en": "A red-bean colored dot and short strokes float above a light gray tray against a pale pink circle.",
         "ko": "연분홍 원을 배경으로 옅은 회색 트레이 위에 팥죽색 원과 짧은 선이 떠 있습니다."
@@ -289,14 +339,23 @@
       "rights": {
         "en": "For style comparison within this project.",
         "ko": "프로젝트 내 스타일 비교용 예시"
-      }
+      },
+      "tags": [
+        "empty-state",
+        "tray",
+        "ui",
+        "spot",
+        "light"
+      ]
     },
     "spot-search-empty-v1": {
       "title": "Search Empty",
       "recipe": "empty-state-spot-v1",
       "status": "sample",
       "file": "spot-search-empty-v1.svg",
-      "variants": ["spot-search-empty-v1.png"],
+      "variants": [
+        "spot-search-empty-v1.png"
+      ],
       "alt": {
         "en": "A minimal rounded card and a magnifying glass with a dashed lens and red-bean center dot sit over a pale pink circle.",
         "ko": "연분홍 원 위에 간결한 카드와 점선 렌즈·팥죽색 중심점이 있는 돋보기가 놓여 있습니다."
@@ -308,14 +367,24 @@
       "rights": {
         "en": "Original UI state asset for jyje projects.",
         "ko": "jyje 프로젝트용 자체 제작 UI 상태 자산"
-      }
+      },
+      "tags": [
+        "empty-state",
+        "search",
+        "no-results",
+        "ui",
+        "spot",
+        "light"
+      ]
     },
     "spot-syncing-orbit-v1": {
       "title": "Syncing Orbit",
       "recipe": "empty-state-spot-v1",
       "status": "sample",
       "file": "spot-syncing-orbit-v1.svg",
-      "variants": ["spot-syncing-orbit-v1.png"],
+      "variants": [
+        "spot-syncing-orbit-v1.png"
+      ],
       "alt": {
         "en": "Two circular sync arrows sit inside a dashed orbital ring marked by two red-bean nodes on a pale pink circle.",
         "ko": "연분홍 원 위의 점선 궤도 안에 순환 동기화 화살표와 2개의 팥죽색 노드가 배치되어 있습니다."
@@ -327,14 +396,25 @@
       "rights": {
         "en": "Original UI state asset for jyje projects.",
         "ko": "jyje 프로젝트용 자체 제작 UI 상태 자산"
-      }
+      },
+      "tags": [
+        "sync",
+        "loading",
+        "orbit",
+        "gitops",
+        "ui",
+        "spot",
+        "light"
+      ]
     },
     "spot-link-broken-v1": {
       "title": "Link Broken",
       "recipe": "empty-state-spot-v1",
       "status": "sample",
       "file": "spot-link-broken-v1.svg",
-      "variants": ["spot-link-broken-v1.png"],
+      "variants": [
+        "spot-link-broken-v1.png"
+      ],
       "alt": {
         "en": "Two compact node cards separated by a broken red-bean link and short alert strokes over a pale pink circle.",
         "ko": "연분홍 원 위 두 개의 노드 카드 사이에 끊어진 팥죽색 연결선과 짧은 신호선이 표시되어 있습니다."
@@ -346,14 +426,25 @@
       "rights": {
         "en": "Original UI state asset for jyje projects.",
         "ko": "jyje 프로젝트용 자체 제작 UI 상태 자산"
-      }
+      },
+      "tags": [
+        "error",
+        "offline",
+        "404",
+        "disconnect",
+        "ui",
+        "spot",
+        "light"
+      ]
     },
     "spot-access-gate-v1": {
       "title": "Access Gate",
       "recipe": "empty-state-spot-v1",
       "status": "sample",
       "file": "spot-access-gate-v1.svg",
-      "variants": ["spot-access-gate-v1.png"],
+      "variants": [
+        "spot-access-gate-v1.png"
+      ],
       "alt": {
         "en": "A clean outlined shield with a light gray inner plate and red-bean keyhole silhouette over a pale pink circle.",
         "ko": "연분홍 원 위에 옅은 회색 내부 면과 팥죽색 열쇠구멍 실루엣이 담긴 방패가 있습니다."
@@ -365,14 +456,25 @@
       "rights": {
         "en": "Original UI state asset for jyje projects.",
         "ko": "jyje 프로젝트용 자체 제작 UI 상태 자산"
-      }
+      },
+      "tags": [
+        "auth",
+        "security",
+        "rbac",
+        "shield",
+        "ui",
+        "spot",
+        "light"
+      ]
     },
     "spot-deploy-ready-v1": {
       "title": "Deploy Ready",
       "recipe": "empty-state-spot-v1",
       "status": "sample",
       "file": "spot-deploy-ready-v1.svg",
-      "variants": ["spot-deploy-ready-v1.png"],
+      "variants": [
+        "spot-deploy-ready-v1.png"
+      ],
       "alt": {
         "en": "A minimal window frame showing a crisp red-bean checkmark with celebratory spark strokes above it on a pale pink circle.",
         "ko": "연분홍 원 위 간결한 창 프레임 안에 팥죽색 체크 표시가 있고 위쪽에 짧은 스파크 선이 떠 있습니다."
@@ -384,14 +486,25 @@
       "rights": {
         "en": "Original UI state asset for jyje projects.",
         "ko": "jyje 프로젝트용 자체 제작 UI 상태 자산"
-      }
+      },
+      "tags": [
+        "success",
+        "deploy",
+        "release",
+        "check",
+        "ui",
+        "spot",
+        "light"
+      ]
     },
     "tideline-v1": {
       "title": "Tideline",
       "recipe": "editorial-cover-v1",
       "status": "sample",
       "file": "tideline-v1.svg",
-      "variants": ["tideline-v1.png"],
+      "variants": [
+        "tideline-v1.png"
+      ],
       "alt": {
         "en": "A pink sun and layered waves sit on the right against a dark blue-gray background.",
         "ko": "짙은 청회색 바탕 오른쪽에 분홍색 해와 겹겹이 쌓인 파도가 있습니다."
@@ -403,14 +516,23 @@
       "rights": {
         "en": "For style comparison within this project.",
         "ko": "프로젝트 내 스타일 비교용 예시"
-      }
+      },
+      "tags": [
+        "banner",
+        "cover",
+        "wave",
+        "editorial",
+        "dark"
+      ]
     },
     "cover-agent-mesh-v1": {
       "title": "Agent Mesh Cover",
       "recipe": "og-cover-dark-v1",
       "status": "sample",
       "file": "cover-agent-mesh-v1.svg",
-      "variants": ["cover-agent-mesh-v1.png"],
+      "variants": [
+        "cover-agent-mesh-v1.png"
+      ],
       "alt": {
         "en": "A dark slate banner leaving the left open for titles and showing an orbital network of pink and pale nodes on the right.",
         "ko": "왼쪽 제목 여백을 비운 짙은 청회색 배너 오른쪽에 분홍과 미색 노드의 순환 네트워크가 배치되어 있습니다."
@@ -422,14 +544,25 @@
       "rights": {
         "en": "Original cover banner for jyje projects.",
         "ko": "jyje 프로젝트용 자체 제작 커버 배너"
-      }
+      },
+      "tags": [
+        "og",
+        "cover",
+        "agent",
+        "llm",
+        "mesh",
+        "network",
+        "dark"
+      ]
     },
     "cover-cluster-strata-v1": {
       "title": "Cluster Strata Cover",
       "recipe": "og-cover-dark-v1",
       "status": "sample",
       "file": "cover-cluster-strata-v1.svg",
-      "variants": ["cover-cluster-strata-v1.png"],
+      "variants": [
+        "cover-cluster-strata-v1.png"
+      ],
       "alt": {
         "en": "A dark banner with three hexagonal cluster nodes linked by dashed pink lines on the right side.",
         "ko": "짙은 바탕 오른쪽에 분홍 점선으로 연결된 3개의 육각 클러스터 노드가 놓인 커버 배너입니다."
@@ -441,14 +574,25 @@
       "rights": {
         "en": "Original cover banner for jyje projects.",
         "ko": "jyje 프로젝트용 자체 제작 커버 배너"
-      }
+      },
+      "tags": [
+        "og",
+        "cover",
+        "kubernetes",
+        "k8s",
+        "cluster",
+        "infra",
+        "dark"
+      ]
     },
     "cover-pipeline-ribbon-v1": {
       "title": "Pipeline Ribbon Cover",
       "recipe": "og-cover-dark-v1",
       "status": "sample",
       "file": "cover-pipeline-ribbon-v1.svg",
-      "variants": ["cover-pipeline-ribbon-v1.png"],
+      "variants": [
+        "cover-pipeline-ribbon-v1.png"
+      ],
       "alt": {
         "en": "A dark banner showing a stepped workflow ribbon rising through three stage nodes with a pink active segment on the right.",
         "ko": "짙은 바탕 오른쪽에 분홍 활성 구간을 포함한 3단계 계단형 파이프라인 리본이 상승하는 커버 배너입니다."
@@ -460,14 +604,25 @@
       "rights": {
         "en": "Original cover banner for jyje projects.",
         "ko": "jyje 프로젝트용 자체 제작 커버 배너"
-      }
+      },
+      "tags": [
+        "og",
+        "cover",
+        "mlops",
+        "pipeline",
+        "cicd",
+        "gitops",
+        "dark"
+      ]
     },
     "cover-spatial-contour-v1": {
       "title": "Spatial Contour Cover",
       "recipe": "og-cover-dark-v1",
       "status": "sample",
       "file": "cover-spatial-contour-v1.svg",
-      "variants": ["cover-spatial-contour-v1.png"],
+      "variants": [
+        "cover-spatial-contour-v1.png"
+      ],
       "alt": {
         "en": "A dark banner with stacked isometric wireframe planes and a glowing pink top diamond on the right.",
         "ko": "짙은 바탕 오른쪽에 적층된 아이소메트릭 와이어프레임 평면과 분홍색 상단 마름모가 배치된 배너입니다."
@@ -479,14 +634,25 @@
       "rights": {
         "en": "Original cover banner for jyje projects.",
         "ko": "jyje 프로젝트용 자체 제작 커버 배너"
-      }
+      },
+      "tags": [
+        "og",
+        "cover",
+        "spatial",
+        "3d",
+        "cv",
+        "digital-twin",
+        "dark"
+      ]
     },
     "cover-garden-sheets-v1": {
       "title": "Garden Sheets Cover",
       "recipe": "og-cover-light-v1",
       "status": "sample",
       "file": "cover-garden-sheets-v1.svg",
-      "variants": ["cover-garden-sheets-v1.png"],
+      "variants": [
+        "cover-garden-sheets-v1.png"
+      ],
       "alt": {
         "en": "A light banner with open white space on the left and two overlapping note sheets linked by a dashed red-bean line on the right.",
         "ko": "왼쪽 흰 여백을 비우고 오른쪽 연분홍 원 위에 팥죽색 점선으로 이어진 두 장의 노트가 겹쳐 있는 배너입니다."
@@ -498,14 +664,25 @@
       "rights": {
         "en": "Original cover banner for jyje projects.",
         "ko": "jyje 프로젝트용 자체 제작 커버 배너"
-      }
+      },
+      "tags": [
+        "og",
+        "cover",
+        "blog",
+        "wiki",
+        "notes",
+        "digital-garden",
+        "light"
+      ]
     },
     "concept-agent-loop-v1": {
       "title": "Agent Loop Concept",
       "recipe": "concept-diagram-v1",
       "status": "sample",
       "file": "concept-agent-loop-v1.svg",
-      "variants": ["concept-agent-loop-v1.png"],
+      "variants": [
+        "concept-agent-loop-v1.png"
+      ],
       "alt": {
         "en": "Four rounded stage blocks arranged around a circular orbit with one red-bean active arc and central core.",
         "ko": "원형 궤도 둘레에 4개의 단계 블록이 배치되고 하나의 팥죽색 활성 호와 중심 코어가 강조된 개념 도식입니다."
@@ -517,14 +694,24 @@
       "rights": {
         "en": "Original architecture diagram asset for jyje projects.",
         "ko": "jyje 프로젝트용 자체 제작 아키텍처 개념 도식"
-      }
+      },
+      "tags": [
+        "architecture",
+        "diagram",
+        "agent",
+        "loop",
+        "llm",
+        "workflow"
+      ]
     },
     "concept-hybrid-bridge-v1": {
       "title": "Hybrid Bridge Concept",
       "recipe": "concept-diagram-v1",
       "status": "sample",
       "file": "concept-hybrid-bridge-v1.svg",
-      "variants": ["concept-hybrid-bridge-v1.png"],
+      "variants": [
+        "concept-hybrid-bridge-v1.png"
+      ],
       "alt": {
         "en": "A minimalist cloud outline on the left and a three-tier server rack on the right connected by a dashed red-bean bridge.",
         "ko": "왼쪽의 클라우드 윤곽과 오른쪽 3단 서버 랙이 팥죽색 점선 브리지로 연결된 개념 도식입니다."
@@ -536,14 +723,24 @@
       "rights": {
         "en": "Original architecture diagram asset for jyje projects.",
         "ko": "jyje 프로젝트용 자체 제작 아키텍처 개념 도식"
-      }
+      },
+      "tags": [
+        "architecture",
+        "diagram",
+        "hybrid",
+        "cloud",
+        "on-prem",
+        "infra"
+      ]
     },
     "concept-ml-dag-v1": {
       "title": "ML Pipeline DAG Concept",
       "recipe": "concept-diagram-v1",
       "status": "sample",
       "file": "concept-ml-dag-v1.svg",
-      "variants": ["concept-ml-dag-v1.png"],
+      "variants": [
+        "concept-ml-dag-v1.png"
+      ],
       "alt": {
         "en": "Four sequential square pipeline nodes with dashed feedback arcs and the third stage highlighted in red-bean and pale pink.",
         "ko": "점선 피드백 경로와 함께 4개의 순차 파이프라인 노드가 이어지고 세 번째 단계가 팥죽색으로 강조된 도식입니다."
@@ -555,14 +752,24 @@
       "rights": {
         "en": "Original architecture diagram asset for jyje projects.",
         "ko": "jyje 프로젝트용 자체 제작 아키텍처 개념 도식"
-      }
+      },
+      "tags": [
+        "architecture",
+        "diagram",
+        "mlops",
+        "dag",
+        "pipeline",
+        "training"
+      ]
     },
     "concept-guardrail-box-v1": {
       "title": "Guardrail Sandbox Concept",
       "recipe": "concept-diagram-v1",
       "status": "sample",
       "file": "concept-guardrail-box-v1.svg",
-      "variants": ["concept-guardrail-box-v1.png"],
+      "variants": [
+        "concept-guardrail-box-v1.png"
+      ],
       "alt": {
         "en": "Three nested rounded boundary frames with a dashed outer perimeter, a red-bean guardrail border, and a pale pink core.",
         "ko": "점선 외곽 경계, 팥죽색 가드레일 프레임, 연분홍 핵심 영역이 중첩된 샌드박스 개념 도식입니다."
@@ -574,14 +781,24 @@
       "rights": {
         "en": "Original architecture diagram asset for jyje projects.",
         "ko": "jyje 프로젝트용 자체 제작 아키텍처 개념 도식"
-      }
+      },
+      "tags": [
+        "architecture",
+        "diagram",
+        "security",
+        "sandbox",
+        "guardrail",
+        "devsecops"
+      ]
     },
     "banner-readme-light-v1": {
       "title": "README Header Light",
       "recipe": "readme-banner-light-v1",
       "status": "sample",
       "file": "banner-readme-light-v1.svg",
-      "variants": ["banner-readme-light-v1.png"],
+      "variants": [
+        "banner-readme-light-v1.png"
+      ],
       "alt": {
         "en": "A wide white README header strip with a subtle red-bean rule on the bottom left and concentric geometric rings on the right.",
         "ko": "왼쪽 하단에 팥죽색 기준선, 오른쪽에 동심원 기하학 마크가 놓인 라이트 README 헤더 스트립입니다."
@@ -593,14 +810,23 @@
       "rights": {
         "en": "Original repository asset for jyje projects.",
         "ko": "jyje 프로젝트용 자체 제작 저장소 에셋"
-      }
+      },
+      "tags": [
+        "readme",
+        "header",
+        "banner",
+        "github",
+        "light"
+      ]
     },
     "banner-readme-dark-v1": {
       "title": "README Header Dark",
       "recipe": "readme-banner-dark-v1",
       "status": "sample",
       "file": "banner-readme-dark-v1.svg",
-      "variants": ["banner-readme-dark-v1.png"],
+      "variants": [
+        "banner-readme-dark-v1.png"
+      ],
       "alt": {
         "en": "A wide dark slate README header strip paired with the light variant, featuring a pink bottom rule and concentric rings on the right.",
         "ko": "라이트 배너와 짝을 이루는 짙은 청회색 README 헤더 스트립으로, 분홍 기준선과 우측 동심원 마크가 있습니다."
@@ -612,14 +838,23 @@
       "rights": {
         "en": "Original repository asset for jyje projects.",
         "ko": "jyje 프로젝트용 자체 제작 저장소 에셋"
-      }
+      },
+      "tags": [
+        "readme",
+        "header",
+        "banner",
+        "github",
+        "dark"
+      ]
     },
     "divider-redbean-rule-v1": {
       "title": "Red-bean Rule Divider",
       "recipe": "readme-divider-v1",
       "status": "sample",
       "file": "divider-redbean-rule-v1.svg",
-      "variants": ["divider-redbean-rule-v1.png"],
+      "variants": [
+        "divider-redbean-rule-v1.png"
+      ],
       "alt": {
         "en": "A thin horizontal divider line centered on a red-bean dot flanked by two subtle slate dots.",
         "ko": "양옆의 작은 청회색 점과 중앙 팥죽색 점을 중심으로 이어진 얇은 수평 구분선입니다."
@@ -631,14 +866,23 @@
       "rights": {
         "en": "Original repository asset for jyje projects.",
         "ko": "jyje 프로젝트용 자체 제작 저장소 에셋"
-      }
+      },
+      "tags": [
+        "readme",
+        "divider",
+        "separator",
+        "rule",
+        "markdown"
+      ]
     },
     "stamp-pilot-v1": {
       "title": "Pilot Seal Stamp",
       "recipe": "status-stamp-v1",
       "status": "sample",
       "file": "stamp-pilot-v1.svg",
-      "variants": ["stamp-pilot-v1.png"],
+      "variants": [
+        "stamp-pilot-v1.png"
+      ],
       "alt": {
         "en": "A circular stamp with a dashed outer ring, solid inner ring, and four-point red-bean spark at the center.",
         "ko": "점선 외곽 원과 실선 내부 원 중앙에 4방향 팥죽색 스파크가 담긴 파일럿 스탬프입니다."
@@ -650,14 +894,23 @@
       "rights": {
         "en": "Original repository asset for jyje projects.",
         "ko": "jyje 프로젝트용 자체 제작 저장소 에셋"
-      }
+      },
+      "tags": [
+        "stamp",
+        "badge",
+        "pilot",
+        "experiment",
+        "repo"
+      ]
     },
     "stamp-active-v1": {
       "title": "Active Seal Stamp",
       "recipe": "status-stamp-v1",
       "status": "sample",
       "file": "stamp-active-v1.svg",
-      "variants": ["stamp-active-v1.png"],
+      "variants": [
+        "stamp-active-v1.png"
+      ],
       "alt": {
         "en": "A circular stamp with a pale pink border band, dark ink inner ring, and crisp red-bean checkmark at the center.",
         "ko": "연분홍 외곽 링과 진한 잉크 내부 원 중앙에 팥죽색 체크 표시가 담긴 활성 상태 스탬프입니다."
@@ -669,14 +922,24 @@
       "rights": {
         "en": "Original repository asset for jyje projects.",
         "ko": "jyje 프로젝트용 자체 제작 저장소 에셋"
-      }
+      },
+      "tags": [
+        "stamp",
+        "badge",
+        "active",
+        "production",
+        "verified",
+        "repo"
+      ]
     },
     "slide-cover-dark-v1": {
       "title": "Slide Cover Dark",
       "recipe": "slide-canvas-dark-v1",
       "status": "sample",
       "file": "slide-cover-dark-v1.svg",
-      "variants": ["slide-cover-dark-v1.png"],
+      "variants": [
+        "slide-cover-dark-v1.png"
+      ],
       "alt": {
         "en": "A 16:9 dark presentation title canvas with a pink rule at the bottom left and layered curves and a pink circle on the right.",
         "ko": "왼쪽 하단 분홍 기준선과 오른쪽 겹친 곡선·분홍 원으로 구성된 16:9 다크 발표 표지 캔버스입니다."
@@ -688,14 +951,24 @@
       "rights": {
         "en": "Original presentation backdrop for jyje projects.",
         "ko": "jyje 프로젝트용 자체 제작 발표 배경"
-      }
+      },
+      "tags": [
+        "slide",
+        "presentation",
+        "slidev",
+        "cover",
+        "16x9",
+        "dark"
+      ]
     },
     "slide-section-divider-v1": {
       "title": "Slide Section Divider",
       "recipe": "slide-canvas-dark-v1",
       "status": "sample",
       "file": "slide-section-divider-v1.svg",
-      "variants": ["slide-section-divider-v1.png"],
+      "variants": [
+        "slide-section-divider-v1.png"
+      ],
       "alt": {
         "en": "A 16:9 dark section divider slide with a vertical pink bar separating a left geometric emblem column from a wide open right area.",
         "ko": "왼쪽 기하학 엠블럼 영역과 넓은 오른쪽 본문 영역을 분홍 수직선으로 나눈 16:9 다크 챕터 전환 배경입니다."
@@ -707,14 +980,25 @@
       "rights": {
         "en": "Original presentation backdrop for jyje projects.",
         "ko": "jyje 프로젝트용 자체 제작 발표 배경"
-      }
+      },
+      "tags": [
+        "slide",
+        "presentation",
+        "slidev",
+        "divider",
+        "chapter",
+        "16x9",
+        "dark"
+      ]
     },
     "slide-cover-light-v1": {
       "title": "Slide Cover Light",
       "recipe": "slide-canvas-light-v1",
       "status": "sample",
       "file": "slide-cover-light-v1.svg",
-      "variants": ["slide-cover-light-v1.png"],
+      "variants": [
+        "slide-cover-light-v1.png"
+      ],
       "alt": {
         "en": "A 16:9 light presentation canvas with open white title space on the left and concentric pink, white, and ink circles on the right.",
         "ko": "왼쪽 순백 제목 영역과 오른쪽 연분홍·흰색·잉크 동심원 마크로 구성된 16:9 라이트 발표 표지 배경입니다."
@@ -726,14 +1010,24 @@
       "rights": {
         "en": "Original presentation backdrop for jyje projects.",
         "ko": "jyje 프로젝트용 자체 제작 발표 배경"
-      }
+      },
+      "tags": [
+        "slide",
+        "presentation",
+        "slidev",
+        "cover",
+        "16x9",
+        "light"
+      ]
     },
     "pattern-dot-light-v1": {
       "title": "Dot Matrix Pattern Light",
       "recipe": "pattern-tile-light-v1",
       "status": "sample",
       "file": "pattern-dot-light-v1.svg",
-      "variants": ["pattern-dot-light-v1.png"],
+      "variants": [
+        "pattern-dot-light-v1.png"
+      ],
       "alt": {
         "en": "A seamless white background tile dotted with faint slate coordinates and sparse red-bean intersections.",
         "ko": "옅은 청회색 좌표 점과 드문 팥죽색 교차점이 반복되는 심리스 화이트 패턴 타일입니다."
@@ -745,14 +1039,24 @@
       "rights": {
         "en": "Original background pattern for jyje projects.",
         "ko": "jyje 프로젝트용 자체 제작 배경 패턴"
-      }
+      },
+      "tags": [
+        "pattern",
+        "texture",
+        "dot-grid",
+        "background",
+        "tile",
+        "light"
+      ]
     },
     "pattern-blueprint-dark-v1": {
       "title": "Blueprint Grid Pattern Dark",
       "recipe": "pattern-tile-dark-v1",
       "status": "sample",
       "file": "pattern-blueprint-dark-v1.svg",
-      "variants": ["pattern-blueprint-dark-v1.png"],
+      "variants": [
+        "pattern-blueprint-dark-v1.png"
+      ],
       "alt": {
         "en": "A seamless dark slate architectural grid tile with major and minor lines and subtle pink corner dots.",
         "ko": "주·보조 격자선과 은은한 분홍 교차점이 반복되는 짙은 청회색 블루프린트 패턴 타일입니다."
@@ -764,14 +1068,25 @@
       "rights": {
         "en": "Original background pattern for jyje projects.",
         "ko": "jyje 프로젝트용 자체 제작 배경 패턴"
-      }
+      },
+      "tags": [
+        "pattern",
+        "texture",
+        "blueprint",
+        "grid",
+        "background",
+        "tile",
+        "dark"
+      ]
     },
     "marker-seedling-v1": {
       "title": "Seedling Note Marker",
       "recipe": "doc-marker-v1",
       "status": "sample",
       "file": "marker-seedling-v1.svg",
-      "variants": ["marker-seedling-v1.png"],
+      "variants": [
+        "marker-seedling-v1.png"
+      ],
       "alt": {
         "en": "A small minimalist single-leaf sprout outlined in ink and red-bean inside a light gray circle.",
         "ko": "옅은 회색 원 안에 잉크 줄기와 팥죽색 윤곽의 잎 하나로 표현된 초안 성숙도 마커입니다."
@@ -783,14 +1098,23 @@
       "rights": {
         "en": "Original documentation marker for jyje projects.",
         "ko": "jyje 프로젝트용 자체 제작 문서 마커"
-      }
+      },
+      "tags": [
+        "marker",
+        "docs",
+        "digital-garden",
+        "draft",
+        "seedling"
+      ]
     },
     "marker-budding-v1": {
       "title": "Budding Note Marker",
       "recipe": "doc-marker-v1",
       "status": "sample",
       "file": "marker-budding-v1.svg",
-      "variants": ["marker-budding-v1.png"],
+      "variants": [
+        "marker-budding-v1.png"
+      ],
       "alt": {
         "en": "A small minimalist two-leaf stem with one white leaf and one red-bean tinted leaf inside a light gray circle.",
         "ko": "옅은 회색 원 안에 흰 잎과 팥죽색 잎 두 장이 뻗은 발전 단계 성숙도 마커입니다."
@@ -802,14 +1126,23 @@
       "rights": {
         "en": "Original documentation marker for jyje projects.",
         "ko": "jyje 프로젝트용 자체 제작 문서 마커"
-      }
+      },
+      "tags": [
+        "marker",
+        "docs",
+        "digital-garden",
+        "wip",
+        "budding"
+      ]
     },
     "marker-evergreen-v1": {
       "title": "Evergreen Note Marker",
       "recipe": "doc-marker-v1",
       "status": "sample",
       "file": "marker-evergreen-v1.svg",
-      "variants": ["marker-evergreen-v1.png"],
+      "variants": [
+        "marker-evergreen-v1.png"
+      ],
       "alt": {
         "en": "A crisp geometric evergreen tree outline with a red-bean center dot inside a pale pink circle.",
         "ko": "연분홍 원 안에 팥죽색 중심점이 있는 기하학 상록수 윤곽으로 표현된 완성 단계 마커입니다."
@@ -821,7 +1154,14 @@
       "rights": {
         "en": "Original documentation marker for jyje projects.",
         "ko": "jyje 프로젝트용 자체 제작 문서 마커"
-      }
+      },
+      "tags": [
+        "marker",
+        "docs",
+        "digital-garden",
+        "mature",
+        "evergreen"
+      ]
     },
     "persona-coding-stool-v1": {
       "title": "Persona Coding on Stool (S01)",
@@ -839,7 +1179,16 @@
       "rights": {
         "en": "Original comparison sample for jyje personal projects.",
         "ko": "jyje 개인 프로젝트용 비교 샘플"
-      }
+      },
+      "tags": [
+        "persona",
+        "character",
+        "coding",
+        "laptop",
+        "developer",
+        "faceless",
+        "fineline"
+      ]
     },
     "persona-design-tablet-v1": {
       "title": "Persona Sketching on Tablet (S02)",
@@ -857,7 +1206,17 @@
       "rights": {
         "en": "Original comparison sample for jyje personal projects.",
         "ko": "jyje 개인 프로젝트용 비교 샘플"
-      }
+      },
+      "tags": [
+        "persona",
+        "character",
+        "design",
+        "explain",
+        "tablet",
+        "developer",
+        "faceless",
+        "fineline"
+      ]
     },
     "persona-build-nodes-v1": {
       "title": "Persona Connecting Nodes (S03)",
@@ -875,7 +1234,17 @@
       "rights": {
         "en": "Original comparison sample for jyje personal projects.",
         "ko": "jyje 개인 프로젝트용 비교 샘플"
-      }
+      },
+      "tags": [
+        "persona",
+        "character",
+        "build",
+        "nodes",
+        "architecture",
+        "developer",
+        "faceless",
+        "fineline"
+      ]
     }
   }
 }

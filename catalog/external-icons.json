@@ -27,243 +27,493 @@
       "slug": "openai",
       "name": "OpenAI",
       "category": "ai-models",
-      "usage": { "en": "LLM provider docs and model comparisons", "ko": "LLM 제공자 문서 및 모델 비교" },
+      "usage": {
+        "en": "LLM provider docs and model comparisons",
+        "ko": "LLM 제공자 문서 및 모델 비교"
+      },
       "variants": {
         "mono": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/openai.svg"
-      }
+      },
+      "tags": [
+        "llm",
+        "gpt",
+        "ai",
+        "model",
+        "api"
+      ]
     },
     {
       "slug": "claude",
       "name": "Claude",
       "category": "ai-models",
-      "usage": { "en": "Coding agent and reasoning workflow guides", "ko": "코딩 에이전트 및 추론 워크플로 가이드" },
+      "usage": {
+        "en": "Coding agent and reasoning workflow guides",
+        "ko": "코딩 에이전트 및 추론 워크플로 가이드"
+      },
       "variants": {
         "mono": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/claude.svg",
         "color": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/claude-color.svg"
-      }
+      },
+      "tags": [
+        "llm",
+        "agent",
+        "coding",
+        "anthropic",
+        "ai"
+      ]
     },
     {
       "slug": "anthropic",
       "name": "Anthropic",
       "category": "ai-models",
-      "usage": { "en": "Agent safety, prompt design, and API notes", "ko": "에이전트 안전성·프롬프트 설계 문서" },
+      "usage": {
+        "en": "Agent safety, prompt design, and API notes",
+        "ko": "에이전트 안전성·프롬프트 설계 문서"
+      },
       "variants": {
         "mono": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/anthropic.svg"
-      }
+      },
+      "tags": [
+        "llm",
+        "safety",
+        "agent",
+        "ai",
+        "lab"
+      ]
     },
     {
       "slug": "gemini",
       "name": "Gemini",
       "category": "ai-models",
-      "usage": { "en": "Multimodal AI and agent architecture guides", "ko": "멀티모달 AI 및 에이전트 아키텍처 가이드" },
+      "usage": {
+        "en": "Multimodal AI and agent architecture guides",
+        "ko": "멀티모달 AI 및 에이전트 아키텍처 가이드"
+      },
       "variants": {
         "mono": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/gemini.svg",
         "color": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/gemini-color.svg"
-      }
+      },
+      "tags": [
+        "llm",
+        "multimodal",
+        "google",
+        "ai",
+        "model"
+      ]
     },
     {
       "slug": "vertexai",
       "name": "Vertex AI",
       "category": "ai-models",
-      "usage": { "en": "Managed ML platform and serving diagrams", "ko": "관리형 ML 플랫폼 및 서빙 구성도" },
+      "usage": {
+        "en": "Managed ML platform and serving diagrams",
+        "ko": "관리형 ML 플랫폼 및 서빙 구성도"
+      },
       "variants": {
         "mono": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/vertexai.svg",
         "color": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/vertexai-color.svg"
-      }
+      },
+      "tags": [
+        "mlops",
+        "gcp",
+        "google",
+        "serving",
+        "cloud",
+        "ai"
+      ]
     },
     {
       "slug": "deepseek",
       "name": "DeepSeek",
       "category": "ai-models",
-      "usage": { "en": "Open-weight reasoning model evaluations", "ko": "오픈웨이트 추론 모델 평가 및 서빙" },
+      "usage": {
+        "en": "Open-weight reasoning model evaluations",
+        "ko": "오픈웨이트 추론 모델 평가 및 서빙"
+      },
       "variants": {
         "mono": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/deepseek.svg",
         "color": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/deepseek-color.svg"
-      }
+      },
+      "tags": [
+        "llm",
+        "open-weight",
+        "reasoning",
+        "ai",
+        "model"
+      ]
     },
     {
       "slug": "meta",
       "name": "Meta",
       "category": "ai-models",
-      "usage": { "en": "Open-weight foundation model references", "ko": "오픈웨이트 파운데이션 모델 참고" },
+      "usage": {
+        "en": "Open-weight foundation model references",
+        "ko": "오픈웨이트 파운데이션 모델 참고"
+      },
       "variants": {
         "mono": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/meta.svg",
         "color": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/meta-color.svg"
-      }
+      },
+      "tags": [
+        "llm",
+        "llama",
+        "open-weight",
+        "ai",
+        "model"
+      ]
     },
     {
       "slug": "mcp",
       "name": "MCP",
       "category": "agent-mlops",
-      "usage": { "en": "Model Context Protocol tool server diagrams", "ko": "MCP 도구 서버 연결 및 아키텍처 도식" },
+      "usage": {
+        "en": "Model Context Protocol tool server diagrams",
+        "ko": "MCP 도구 서버 연결 및 아키텍처 도식"
+      },
       "variants": {
         "mono": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/mcp.svg"
-      }
+      },
+      "tags": [
+        "agent",
+        "protocol",
+        "tools",
+        "server",
+        "llm"
+      ]
     },
     {
       "slug": "langchain",
       "name": "LangChain",
       "category": "agent-mlops",
-      "usage": { "en": "Chain, retriever, and RAG pipeline guides", "ko": "체인·리트리버·RAG 파이프라인 문서" },
+      "usage": {
+        "en": "Chain, retriever, and RAG pipeline guides",
+        "ko": "체인·리트리버·RAG 파이프라인 문서"
+      },
       "variants": {
         "mono": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/langchain.svg",
         "color": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/langchain-color.svg"
-      }
+      },
+      "tags": [
+        "agent",
+        "rag",
+        "framework",
+        "python",
+        "llm"
+      ]
     },
     {
       "slug": "langgraph",
       "name": "LangGraph",
       "category": "agent-mlops",
-      "usage": { "en": "Stateful multi-agent orchestration graphs", "ko": "상태 기반 멀티 에이전트 오케스트레이션" },
+      "usage": {
+        "en": "Stateful multi-agent orchestration graphs",
+        "ko": "상태 기반 멀티 에이전트 오케스트레이션"
+      },
       "variants": {
         "mono": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/langgraph.svg",
         "color": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/langgraph-color.svg"
-      }
+      },
+      "tags": [
+        "agent",
+        "multi-agent",
+        "graph",
+        "orchestration",
+        "llm"
+      ]
     },
     {
       "slug": "huggingface",
       "name": "Hugging Face",
       "category": "agent-mlops",
-      "usage": { "en": "Model hub, datasets, and fine-tuning posts", "ko": "모델 허브·데이터셋·파인튜닝 문서" },
+      "usage": {
+        "en": "Model hub, datasets, and fine-tuning posts",
+        "ko": "모델 허브·데이터셋·파인튜닝 문서"
+      },
       "variants": {
         "mono": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/huggingface.svg",
         "color": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/huggingface-color.svg"
-      }
+      },
+      "tags": [
+        "mlops",
+        "models",
+        "datasets",
+        "open-source",
+        "ai"
+      ]
     },
     {
       "slug": "ollama",
       "name": "Ollama",
       "category": "agent-mlops",
-      "usage": { "en": "Local LLM runtime and home-lab inference", "ko": "로컬 LLM 런타임 및 홈랩 추론 가이드" },
+      "usage": {
+        "en": "Local LLM runtime and home-lab inference",
+        "ko": "로컬 LLM 런타임 및 홈랩 추론 가이드"
+      },
       "variants": {
         "mono": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/ollama.svg"
-      }
+      },
+      "tags": [
+        "local-llm",
+        "inference",
+        "homelab",
+        "runtime",
+        "ai"
+      ]
     },
     {
       "slug": "vllm",
       "name": "vLLM",
       "category": "agent-mlops",
-      "usage": { "en": "High-throughput GPU model serving architecture", "ko": "고처리량 GPU 모델 서빙 아키텍처" },
+      "usage": {
+        "en": "High-throughput GPU model serving architecture",
+        "ko": "고처리량 GPU 모델 서빙 아키텍처"
+      },
       "variants": {
         "mono": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/vllm.svg",
         "color": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/vllm-color.svg"
-      }
+      },
+      "tags": [
+        "inference",
+        "gpu",
+        "serving",
+        "mlops",
+        "llm"
+      ]
     },
     {
       "slug": "openrouter",
       "name": "OpenRouter",
       "category": "agent-mlops",
-      "usage": { "en": "Multi-model gateway and fallback routing", "ko": "멀티 모델 게이트웨이 및 라우팅 설계" },
+      "usage": {
+        "en": "Multi-model gateway and fallback routing",
+        "ko": "멀티 모델 게이트웨이 및 라우팅 설계"
+      },
       "variants": {
         "mono": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/openrouter.svg",
         "color": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/openrouter-color.svg"
-      }
+      },
+      "tags": [
+        "gateway",
+        "routing",
+        "api",
+        "multi-model",
+        "llm"
+      ]
     },
     {
       "slug": "dify",
       "name": "Dify",
       "category": "agent-mlops",
-      "usage": { "en": "Visual LLM workflow and app prototyping", "ko": "시각적 LLM 워크플로·프로토타이핑" },
+      "usage": {
+        "en": "Visual LLM workflow and app prototyping",
+        "ko": "시각적 LLM 워크플로·프로토타이핑"
+      },
       "variants": {
         "mono": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/dify.svg",
         "color": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/dify-color.svg"
-      }
+      },
+      "tags": [
+        "workflow",
+        "app",
+        "no-code",
+        "prototype",
+        "llm"
+      ]
     },
     {
       "slug": "n8n",
       "name": "n8n",
       "category": "agent-mlops",
-      "usage": { "en": "Event-driven automation and agent triggers", "ko": "이벤트 기반 자동화 및 트리거 연동" },
+      "usage": {
+        "en": "Event-driven automation and agent triggers",
+        "ko": "이벤트 기반 자동화 및 트리거 연동"
+      },
       "variants": {
         "mono": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/n8n.svg",
         "color": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/n8n-color.svg"
-      }
+      },
+      "tags": [
+        "automation",
+        "workflow",
+        "webhook",
+        "agent",
+        "ops"
+      ]
     },
     {
       "slug": "nvidia",
       "name": "NVIDIA",
       "category": "cloud-dev",
-      "usage": { "en": "GPU clusters, CUDA, and inference optimization", "ko": "GPU 클러스터·CUDA·추론 최적화" },
+      "usage": {
+        "en": "GPU clusters, CUDA, and inference optimization",
+        "ko": "GPU 클러스터·CUDA·추론 최적화"
+      },
       "variants": {
         "mono": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/nvidia.svg",
         "color": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/nvidia-color.svg"
-      }
+      },
+      "tags": [
+        "gpu",
+        "cuda",
+        "hardware",
+        "cluster",
+        "inference"
+      ]
     },
     {
       "slug": "aws",
       "name": "AWS",
       "category": "cloud-dev",
-      "usage": { "en": "Hybrid cloud, managed Kubernetes, and Bedrock", "ko": "하이브리드 클라우드·관리형 클러스터 구성" },
+      "usage": {
+        "en": "Hybrid cloud, managed Kubernetes, and Bedrock",
+        "ko": "하이브리드 클라우드·관리형 클러스터 구성"
+      },
       "variants": {
         "mono": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/aws.svg",
         "color": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/aws-color.svg"
-      }
+      },
+      "tags": [
+        "cloud",
+        "eks",
+        "bedrock",
+        "hybrid",
+        "infra"
+      ]
     },
     {
       "slug": "azure",
       "name": "Azure",
       "category": "cloud-dev",
-      "usage": { "en": "Enterprise AI services and cloud infrastructure", "ko": "엔터프라이즈 AI 서비스 및 클라우드 인프라" },
+      "usage": {
+        "en": "Enterprise AI services and cloud infrastructure",
+        "ko": "엔터프라이즈 AI 서비스 및 클라우드 인프라"
+      },
       "variants": {
         "mono": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/azure.svg",
         "color": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/azure-color.svg"
-      }
+      },
+      "tags": [
+        "cloud",
+        "enterprise",
+        "foundry",
+        "infra",
+        "ai"
+      ]
     },
     {
       "slug": "google",
       "name": "Google",
       "category": "cloud-dev",
-      "usage": { "en": "Cloud platform and developer ecosystem notes", "ko": "클라우드 플랫폼 및 개발자 생태계 문서" },
+      "usage": {
+        "en": "Cloud platform and developer ecosystem notes",
+        "ko": "클라우드 플랫폼 및 개발자 생태계 문서"
+      },
       "variants": {
         "mono": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/google.svg",
         "color": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/google-color.svg"
-      }
+      },
+      "tags": [
+        "cloud",
+        "gcp",
+        "developer",
+        "platform"
+      ]
     },
     {
       "slug": "cloudflare",
       "name": "Cloudflare",
       "category": "cloud-dev",
-      "usage": { "en": "Edge tunnels, DNS, and zero-trust ingress", "ko": "엣지 터널·DNS·제로트러스트 인그레스" },
+      "usage": {
+        "en": "Edge tunnels, DNS, and zero-trust ingress",
+        "ko": "엣지 터널·DNS·제로트러스트 인그레스"
+      },
       "variants": {
         "mono": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/cloudflare.svg",
         "color": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/cloudflare-color.svg"
-      }
+      },
+      "tags": [
+        "edge",
+        "tunnel",
+        "dns",
+        "network",
+        "security"
+      ]
     },
     {
       "slug": "github",
       "name": "GitHub",
       "category": "cloud-dev",
-      "usage": { "en": "CI/CD workflows, GitOps, and Pages docs", "ko": "CI/CD 워크플로·GitOps·Pages 문서" },
+      "usage": {
+        "en": "CI/CD workflows, GitOps, and Pages docs",
+        "ko": "CI/CD 워크플로·GitOps·Pages 문서"
+      },
       "variants": {
         "mono": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/github.svg"
-      }
+      },
+      "tags": [
+        "git",
+        "ci",
+        "gitops",
+        "pages",
+        "repos"
+      ]
     },
     {
       "slug": "githubcopilot",
       "name": "GitHub Copilot",
       "category": "cloud-dev",
-      "usage": { "en": "AI-assisted engineering and review setups", "ko": "AI 보조 개발 및 코드 리뷰 환경" },
+      "usage": {
+        "en": "AI-assisted engineering and review setups",
+        "ko": "AI 보조 개발 및 코드 리뷰 환경"
+      },
       "variants": {
         "mono": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/githubcopilot.svg"
-      }
+      },
+      "tags": [
+        "coding",
+        "assistant",
+        "ide",
+        "agent",
+        "github"
+      ]
     },
     {
       "slug": "cursor",
       "name": "Cursor",
       "category": "cloud-dev",
-      "usage": { "en": "Agentic IDE workflows and rules sharing", "ko": "에이전트 IDE 워크플로 및 규칙 공유" },
+      "usage": {
+        "en": "Agentic IDE workflows and rules sharing",
+        "ko": "에이전트 IDE 워크플로 및 규칙 공유"
+      },
       "variants": {
         "mono": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/cursor.svg"
-      }
+      },
+      "tags": [
+        "ide",
+        "coding",
+        "agent",
+        "editor",
+        "ai"
+      ]
     },
     {
       "slug": "vercel",
       "name": "Vercel",
       "category": "cloud-dev",
-      "usage": { "en": "Frontend previews and web app deployments", "ko": "프론트엔드 프리뷰 및 웹 앱 배포" },
+      "usage": {
+        "en": "Frontend previews and web app deployments",
+        "ko": "프론트엔드 프리뷰 및 웹 앱 배포"
+      },
       "variants": {
         "mono": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/vercel.svg"
-      }
+      },
+      "tags": [
+        "frontend",
+        "deploy",
+        "web",
+        "hosting",
+        "preview"
+      ]
     }
   ]
 }

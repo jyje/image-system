@@ -28,7 +28,7 @@ pnpm check
 
 ## Static gallery preview
 
-Run `pnpm site` to build the English and Korean pages from the same catalog. Open `dist/gallery/index.html` for English or `dist/gallery/ko/index.html` for Korean. To preview language navigation locally, serve `dist/gallery/` over HTTP. When an image has multiple files, choose a format or size from its menu. **Copy URL** copies the selected file's `raw.githubusercontent.com` URL.
+Run `pnpm site` to build the English and Korean pages from the same catalog. Open `dist/gallery/index.html` for English or `dist/gallery/ko/index.html` for Korean. To preview language navigation locally, serve `dist/gallery/` over HTTP. Filter by category or search by keyword and tag, and use each asset's format buttons (`Copy SVG`, `Copy PNG`, etc.) to copy its `raw.githubusercontent.com` or external CDN URL directly.
 
 Copied Raw URLs follow the file on `main`. Pushing to `main` runs [.github/workflows/pages.yml](.github/workflows/pages.yml) to check the catalog, build `dist/gallery/`, and publish its contents to the root of `gh-pages` when the output changes.
 

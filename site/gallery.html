@@ -27,18 +27,21 @@
       <h1>{{title}}</h1>
       <p>{{description}}</p>
     </div>
-    {{categoryNav}}
+    {{toolbar}}
     {{collection}}
     {{externalIcons}}
-    <section class="brand" aria-labelledby="brand-heading" data-asset>
-      <div class="section-heading">
-        <p class="index-label">{{brandLabel}}</p>
-        <h2 id="brand-heading">{{brandTitle}}</h2>
-      </div>
-      {{logoSteps}}
-      <div class="brand-entry">
-        {{brandActions}}
-        <a class="open-file" href="{{root}}assets/jyje.svg" data-preview>{{openFile}}</a>
+    <section class="brand" id="brand-section" data-section aria-labelledby="brand-heading">
+      <div class="brand-card" data-asset data-filter-item data-category="brand" data-tags="{{brandTagsAttr}}" data-search="{{brandSearch}}">
+        <div class="section-heading">
+          <p class="index-label">{{brandLabel}}</p>
+          <h2 id="brand-heading">{{brandTitle}}</h2>
+        </div>
+        {{logoSteps}}
+        {{brandTags}}
+        <div class="brand-entry">
+          {{brandActions}}
+          <a class="open-file" href="{{root}}assets/jyje.svg" data-preview>{{openFile}}</a>
+        </div>
       </div>
     </section>
   </main>
