@@ -10,7 +10,46 @@ Default palette Profile Light (`profile-light-v1`) · Accent `#680C2C`
 
 ## Approved assets
 
-There are no approved assets yet.
+### Persona character scene
+
+#### Risograph Duo ADLC Cycle
+
+<img src="assets/riso-duo-adlc-v1.png" width="360" alt="A two-color Risograph editorial scene on warm grainy paper showing the compact CRT-head M01 robot with an angled &#62;=J screen mark and smooth fingerless capsule hands gesturing toward an abstract four-node ADLC cycle diagram beside a glasses-wearing developer at a code laptop across a burgundy desk.">
+
+- Image files · [riso-duo-adlc-v1.png](assets/riso-duo-adlc-v1.png) · 1344 × 756 px
+- Tags · `#persona` · `#character` · `#robot` · `#m01` · `#developer` · `#duo` · `#adlc` · `#cycle` · `#risograph` · `#editorial` · `#banner`
+- Palette Profile Light (`profile-light-v1`) · background `#FFFFFF` · surface `#F3F6F7` · ink `#193747` · accent `#680C2C` · accent-tint `#FBE1E9`
+- Style Risograph Editorial (`risograph-editorial-v1`) · Two-color Risograph screenprint editorial illustration on warm #F7F4EF grainy paper using #193747 deep slate ink and #680C2C burgundy accents, bold clean outlines, flat fills, and architectural window or blueprint-grid framing.
+- Avoid · Centered red or burgundy circles on light paper (avoid Hinomaru-like motifs), gradients, 3D shading, extra colors, and fingers or thumbs on the M01 companion robot.
+- Recipe `risograph-scene-wide-v1` · Frame developer and M01 companion robot scenes in 16:9 across a #680C2C desk with clean #193747 rectangular architectural window or drafting-panel framing on #F7F4EF grainy paper. Never place a centered burgundy circle behind subjects.
+- Source · Generated with gemini-nano-banana-3 in two-color Risograph editorial style and retouched locally to ensure smooth fingerless capsule hands.
+- Reuse terms · Approved original character scene for jyje personal projects.
+
+#### Risograph Developer at Desk
+
+<img src="assets/riso-developer-desk-v1.png" width="360" alt="A two-color Risograph editorial illustration of a glasses-wearing developer in a #193747 sweater sitting at a #680C2C burgundy desk with a coffee mug and code laptop in front of a clean rectangular window grid.">
+
+- Image files · [riso-developer-desk-v1.png](assets/riso-developer-desk-v1.png) · 1344 × 756 px
+- Tags · `#persona` · `#character` · `#developer` · `#coding` · `#laptop` · `#desk` · `#risograph` · `#editorial` · `#banner`
+- Palette Profile Light (`profile-light-v1`) · background `#FFFFFF` · surface `#F3F6F7` · ink `#193747` · accent `#680C2C` · accent-tint `#FBE1E9`
+- Style Risograph Editorial (`risograph-editorial-v1`) · Two-color Risograph screenprint editorial illustration on warm #F7F4EF grainy paper using #193747 deep slate ink and #680C2C burgundy accents, bold clean outlines, flat fills, and architectural window or blueprint-grid framing.
+- Avoid · Centered red or burgundy circles on light paper (avoid Hinomaru-like motifs), gradients, 3D shading, extra colors, and fingers or thumbs on the M01 companion robot.
+- Recipe `risograph-scene-wide-v1` · Frame developer and M01 companion robot scenes in 16:9 across a #680C2C desk with clean #193747 rectangular architectural window or drafting-panel framing on #F7F4EF grainy paper. Never place a centered burgundy circle behind subjects.
+- Source · Generated with gemini-nano-banana-3 in two-color Risograph editorial style with a rectangular window frame.
+- Reuse terms · Approved original character scene for jyje personal projects.
+
+#### Risograph M01 Companion Robot
+
+<img src="assets/riso-robot-m01-v1.png" width="360" alt="A compact, rounded CRT-head M01 companion robot waving with smooth fingerless capsule hands inside a rounded-square #193747 blueprint grid card, displaying a perspective-angled #680C2C &#62;=J mark on its monitor screen.">
+
+- Image files · [riso-robot-m01-v1.png](assets/riso-robot-m01-v1.png) · 1024 × 1024 px
+- Tags · `#persona` · `#character` · `#robot` · `#m01` · `#crt` · `#companion` · `#risograph` · `#editorial` · `#card`
+- Palette Profile Light (`profile-light-v1`) · background `#FFFFFF` · surface `#F3F6F7` · ink `#193747` · accent `#680C2C` · accent-tint `#FBE1E9`
+- Style Risograph Editorial (`risograph-editorial-v1`) · Two-color Risograph screenprint editorial illustration on warm #F7F4EF grainy paper using #193747 deep slate ink and #680C2C burgundy accents, bold clean outlines, flat fills, and architectural window or blueprint-grid framing.
+- Avoid · Centered red or burgundy circles on light paper (avoid Hinomaru-like motifs), gradients, 3D shading, extra colors, and fingers or thumbs on the M01 companion robot.
+- Recipe `risograph-character-card-v1` · Center a single character inside a minimal #193747 rounded-square blueprint grid frame on #F7F4EF grainy paper, reserving #680C2C for small functional accents like the angled &#62;=J CRT screen mark, antenna tip, and chest dial.
+- Source · Generated with gemini-nano-banana-3 in two-color Risograph editorial style with a rounded-square blueprint grid frame.
+- Reuse terms · Approved original companion robot asset for jyje personal projects.
 
 ## Comparison samples
 

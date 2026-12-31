@@ -17,7 +17,7 @@
 - [x] 버전이 붙은 팔레트·스타일·레시피, 샘플, 갤러리 빌드와 검증을 구성합니다.
 - [x] GitHub Raw 링크와 복사 버튼이 있는 정적 미리보기를 구성합니다.
 - [x] jyje 프로젝트에서 다음으로 실제 필요한 이미지를 고르고, 기존 샘플과 레시피를 먼저 찾아봅니다.
-- [ ] 필요하면 후보를 만들고 실제 배치를 확인한 뒤, 승인한 파일과 레시피를 등록합니다. 후보 비교가 필요하면 한 번에 조건 하나씩 바꿉니다. (진행 중: `faceless-fineline-v1`, `persona-spot-v1`, `persona-card-v1`, 초기 비교 샘플 3종 `S01`-`S03`, 20개 상황 설계 문서 `docs/persona-system-ko.md` 등록 완료. `S04`-`S20` 생성 및 실제 배치 승인은 대기 중.)
+- [ ] 필요하면 후보를 만들고 실제 배치를 확인한 뒤, 승인한 파일과 레시피를 등록합니다. 후보 비교가 필요하면 한 번에 조건 하나씩 바꿉니다. (진행 중: `risograph-editorial-v1`, `risograph-scene-wide-v1`, `risograph-character-card-v1` 및 승인 자산 3종 `riso-duo-adlc-v1`, `riso-developer-desk-v1`, `riso-robot-m01-v1`을 등록했으며, `faceless-fineline-v1`, `persona-spot-v1`, `persona-card-v1`, 비교 샘플 `S01`-`S03`, `docs/persona-system-ko.md`와 함께 관리 중입니다. `S04`-`S20` 생성은 대기 중입니다.)
 - [ ] 다음 작업에서 파일을 재사용하거나 레시피를 변형하고, 자산 또는 레시피 ID와 사용 위치를 남깁니다.
 
 수동 제작과 기존 갤러리로 시작합니다. 작업을 실제로 반복하면서 필요해진 경우에 스크립트나 검색 기능을 추가합니다.

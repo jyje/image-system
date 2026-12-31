@@ -17,7 +17,7 @@
 - [x] Set up versioned palettes, styles, recipes, and samples, with a gallery build and check.
 - [x] Build a static preview with direct GitHub Raw links and a copy button.
 - [x] Pick the next real image needed by one of jyje's projects. Search the existing samples and recipes first.
-- [ ] Make a candidate if needed, check its placement, and register the approved file and recipe. If comparing candidates helps, vary one condition at a time. (In progress: `faceless-fineline-v1`, `persona-spot-v1`, `persona-card-v1`, three initial comparison samples `S01`-`S03`, and the 20-scene plan in `docs/persona-system.md` are registered; `S04`-`S20` generation and final placement approval are pending.)
+- [ ] Make a candidate if needed, check its placement, and register the approved file and recipe. If comparing candidates helps, vary one condition at a time. (In progress: `risograph-editorial-v1`, `risograph-scene-wide-v1`, `risograph-character-card-v1`, and three approved assets `riso-duo-adlc-v1`, `riso-developer-desk-v1`, and `riso-robot-m01-v1` are registered alongside `faceless-fineline-v1`, `persona-spot-v1`, `persona-card-v1`, samples `S01`-`S03`, and `docs/persona-system.md`; `S04`-`S20` generation remains pending.)
 - [ ] In a later task, reuse the file or adapt the recipe. Record the asset or recipe ID and where it was used.
 
 Start with manual generation and the existing gallery. Add a script or search feature when a repeated task in this workflow calls for it.

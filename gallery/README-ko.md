@@ -10,7 +10,46 @@
 
 ## 승인 자산
 
-승인된 이미지가 아직 없습니다.
+### 페르소나 캐릭터 상황
+
+#### Risograph Duo ADLC Cycle
+
+<img src="assets/riso-duo-adlc-v1.png" width="360" alt="따뜻한 질감 종이 위 2색 리소그래프 에디토리얼 장면으로, 각도에 맞춘 &#62;=J 화면과 무지 캡슐 손을 가진 동글동글한 M01 로봇이 중앙의 추상 4단계 ADLC 순환 사이클을 가리키고 오른쪽의 안경 쓴 개발자가 노트북 앞에서 함께 바라보는 구도입니다.">
+
+- 이미지 파일 · [riso-duo-adlc-v1.png](assets/riso-duo-adlc-v1.png) · 1344 × 756 px
+- 태그 · `#persona` · `#character` · `#robot` · `#m01` · `#developer` · `#duo` · `#adlc` · `#cycle` · `#risograph` · `#editorial` · `#banner`
+- 팔레트 Profile Light (`profile-light-v1`) · background `#FFFFFF` · surface `#F3F6F7` · ink `#193747` · accent `#680C2C` · accent-tint `#FBE1E9`
+- 스타일 Risograph Editorial (`risograph-editorial-v1`) · 따뜻한 #F7F4EF 질감 종이 위에 #193747 잉크와 #680C2C 버건디 강조색만 쓰는 2색 리소그래프 에디토리얼 일러스트. 굵고 선명한 외곽선, 평면 색면, 건축 창틀·블루프린트 그리드 프레임 구성.
+- 피할 표현 · 밝은 바탕 중앙의 붉은·버건디 원형(일장기 연상 금지), 그라디언트, 3D 명암, 팔레트 외 색상, M01 로봇의 손가락·엄지 표현
+- 레시피 `risograph-scene-wide-v1` · 따뜻한 #F7F4EF 종이 질감 위 #680C2C 책상 구도에 개발자와 M01 로봇 장면을 16:9로 배치하고, 배경은 #193747 사각 창틀·제도 패널 프레임으로 정리합니다. 중앙 버건디 원형은 사용하지 않습니다.
+- 제작 출처 · gemini-nano-banana-3로 2색 리소그래프 에디토리얼 스타일 생성 후 M01 올린 손을 무지 캡슐 형태로 보정
+- 재사용 범위 · jyje 개인 프로젝트용 승인 캐릭터 장면
+
+#### Risograph Developer at Desk
+
+<img src="assets/riso-developer-desk-v1.png" width="360" alt="깔끔한 사각 창틀 앞에서 #193747 스웨터를 입은 안경 쓴 개발자가 #680C2C 버건디 책상 위 커피 머그와 코드 노트북 앞에 앉아 있는 2색 리소그래프 에디토리얼 일러스트입니다.">
+
+- 이미지 파일 · [riso-developer-desk-v1.png](assets/riso-developer-desk-v1.png) · 1344 × 756 px
+- 태그 · `#persona` · `#character` · `#developer` · `#coding` · `#laptop` · `#desk` · `#risograph` · `#editorial` · `#banner`
+- 팔레트 Profile Light (`profile-light-v1`) · background `#FFFFFF` · surface `#F3F6F7` · ink `#193747` · accent `#680C2C` · accent-tint `#FBE1E9`
+- 스타일 Risograph Editorial (`risograph-editorial-v1`) · 따뜻한 #F7F4EF 질감 종이 위에 #193747 잉크와 #680C2C 버건디 강조색만 쓰는 2색 리소그래프 에디토리얼 일러스트. 굵고 선명한 외곽선, 평면 색면, 건축 창틀·블루프린트 그리드 프레임 구성.
+- 피할 표현 · 밝은 바탕 중앙의 붉은·버건디 원형(일장기 연상 금지), 그라디언트, 3D 명암, 팔레트 외 색상, M01 로봇의 손가락·엄지 표현
+- 레시피 `risograph-scene-wide-v1` · 따뜻한 #F7F4EF 종이 질감 위 #680C2C 책상 구도에 개발자와 M01 로봇 장면을 16:9로 배치하고, 배경은 #193747 사각 창틀·제도 패널 프레임으로 정리합니다. 중앙 버건디 원형은 사용하지 않습니다.
+- 제작 출처 · gemini-nano-banana-3로 사각 창틀 프레임 기반 2색 리소그래프 에디토리얼 스타일 생성
+- 재사용 범위 · jyje 개인 프로젝트용 승인 캐릭터 장면
+
+#### Risograph M01 Companion Robot
+
+<img src="assets/riso-robot-m01-v1.png" width="360" alt="#193747 둥근 사각 블루프린트 그리드 카드 안에서 동글동글한 M01 CRT 로봇이 원근 각도에 맞춘 #680C2C &#62;=J 화면을 띄운 채 무지 캡슐 손으로 인사하는 2색 리소그래프 일러스트입니다.">
+
+- 이미지 파일 · [riso-robot-m01-v1.png](assets/riso-robot-m01-v1.png) · 1024 × 1024 px
+- 태그 · `#persona` · `#character` · `#robot` · `#m01` · `#crt` · `#companion` · `#risograph` · `#editorial` · `#card`
+- 팔레트 Profile Light (`profile-light-v1`) · background `#FFFFFF` · surface `#F3F6F7` · ink `#193747` · accent `#680C2C` · accent-tint `#FBE1E9`
+- 스타일 Risograph Editorial (`risograph-editorial-v1`) · 따뜻한 #F7F4EF 질감 종이 위에 #193747 잉크와 #680C2C 버건디 강조색만 쓰는 2색 리소그래프 에디토리얼 일러스트. 굵고 선명한 외곽선, 평면 색면, 건축 창틀·블루프린트 그리드 프레임 구성.
+- 피할 표현 · 밝은 바탕 중앙의 붉은·버건디 원형(일장기 연상 금지), 그라디언트, 3D 명암, 팔레트 외 색상, M01 로봇의 손가락·엄지 표현
+- 레시피 `risograph-character-card-v1` · #F7F4EF 질감 종이 위 미니멀한 #193747 둥근 사각 블루프린트 그리드 안에 단일 캐릭터를 배치하고, 각도에 맞춰 회전한 &#62;=J 화면 마크·안테나 끝·가슴 다이얼 등 작은 포인트에만 #680C2C를 씁니다.
+- 제작 출처 · gemini-nano-banana-3로 둥근 사각 블루프린트 그리드 기반 2색 리소그래프 에디토리얼 스타일 생성
+- 재사용 범위 · jyje 개인 프로젝트용 승인 컴패니언 로봇 자산
 
 ## 비교용 샘플
 

@@ -107,6 +107,17 @@
         "en": "Facial features (eyes, eyebrows, nose, mouth), solid color fills on the figure, shading, crosshatching, thick cartoon outlines, and text inside the image.",
         "ko": "이목구비(눈·눈썹·코·입), 인물 면 채색, 음영, 해칭, 굵은 만화 윤곽선, 이미지 안 문구"
       }
+    },
+    "risograph-editorial-v1": {
+      "name": "Risograph Editorial",
+      "direction": {
+        "en": "Two-color Risograph screenprint editorial illustration on warm #F7F4EF grainy paper using #193747 deep slate ink and #680C2C burgundy accents, bold clean outlines, flat fills, and architectural window or blueprint-grid framing.",
+        "ko": "따뜻한 #F7F4EF 질감 종이 위에 #193747 잉크와 #680C2C 버건디 강조색만 쓰는 2색 리소그래프 에디토리얼 일러스트. 굵고 선명한 외곽선, 평면 색면, 건축 창틀·블루프린트 그리드 프레임 구성."
+      },
+      "avoid": {
+        "en": "Centered red or burgundy circles on light paper (avoid Hinomaru-like motifs), gradients, 3D shading, extra colors, and fingers or thumbs on the M01 companion robot.",
+        "ko": "밝은 바탕 중앙의 붉은·버건디 원형(일장기 연상 금지), 그라디언트, 3D 명암, 팔레트 외 색상, M01 로봇의 손가락·엄지 표현"
+      }
     }
   },
   "recipes": {
@@ -316,6 +327,32 @@
       "composition": {
         "en": "Place the 5.5-6 head faceless developer figure on the right third with an optional #F3F6F7 or #FBE1E9 subtle backdrop shape, leaving the left two-thirds open for slide or document titles.",
         "ko": "와이드 화면 오른쪽 1/3에 5.5-6등신 무이목구비 개발자 인물을 두고 필요시 #F3F6F7 또는 #FBE1E9 보조 면을 더해 왼쪽 2/3 제목 여백을 비워 둡니다."
+      }
+    },
+    "risograph-scene-wide-v1": {
+      "useCase": "persona-scene",
+      "palette": "profile-light-v1",
+      "style": "risograph-editorial-v1",
+      "size": [
+        1344,
+        756
+      ],
+      "composition": {
+        "en": "Frame developer and M01 companion robot scenes in 16:9 across a #680C2C desk with clean #193747 rectangular architectural window or drafting-panel framing on #F7F4EF grainy paper. Never place a centered burgundy circle behind subjects.",
+        "ko": "따뜻한 #F7F4EF 종이 질감 위 #680C2C 책상 구도에 개발자와 M01 로봇 장면을 16:9로 배치하고, 배경은 #193747 사각 창틀·제도 패널 프레임으로 정리합니다. 중앙 버건디 원형은 사용하지 않습니다."
+      }
+    },
+    "risograph-character-card-v1": {
+      "useCase": "persona-scene",
+      "palette": "profile-light-v1",
+      "style": "risograph-editorial-v1",
+      "size": [
+        1024,
+        1024
+      ],
+      "composition": {
+        "en": "Center a single character inside a minimal #193747 rounded-square blueprint grid frame on #F7F4EF grainy paper, reserving #680C2C for small functional accents like the angled >=J CRT screen mark, antenna tip, and chest dial.",
+        "ko": "#F7F4EF 질감 종이 위 미니멀한 #193747 둥근 사각 블루프린트 그리드 안에 단일 캐릭터를 배치하고, 각도에 맞춰 회전한 >=J 화면 마크·안테나 끝·가슴 다이얼 등 작은 포인트에만 #680C2C를 씁니다."
       }
     }
   },
@@ -1244,6 +1281,95 @@
         "developer",
         "faceless",
         "fineline"
+      ]
+    },
+    "riso-duo-adlc-v1": {
+      "title": "Risograph Duo ADLC Cycle",
+      "recipe": "risograph-scene-wide-v1",
+      "status": "approved",
+      "file": "riso-duo-adlc-v1.png",
+      "alt": {
+        "en": "A two-color Risograph editorial scene on warm grainy paper showing the compact CRT-head M01 robot with an angled >=J screen mark and smooth fingerless capsule hands gesturing toward an abstract four-node ADLC cycle diagram beside a glasses-wearing developer at a code laptop across a burgundy desk.",
+        "ko": "따뜻한 질감 종이 위 2색 리소그래프 에디토리얼 장면으로, 각도에 맞춘 >=J 화면과 무지 캡슐 손을 가진 동글동글한 M01 로봇이 중앙의 추상 4단계 ADLC 순환 사이클을 가리키고 오른쪽의 안경 쓴 개발자가 노트북 앞에서 함께 바라보는 구도입니다."
+      },
+      "source": {
+        "en": "Generated with gemini-nano-banana-3 in two-color Risograph editorial style and retouched locally to ensure smooth fingerless capsule hands.",
+        "ko": "gemini-nano-banana-3로 2색 리소그래프 에디토리얼 스타일 생성 후 M01 올린 손을 무지 캡슐 형태로 보정"
+      },
+      "rights": {
+        "en": "Approved original character scene for jyje personal projects.",
+        "ko": "jyje 개인 프로젝트용 승인 캐릭터 장면"
+      },
+      "tags": [
+        "persona",
+        "character",
+        "robot",
+        "m01",
+        "developer",
+        "duo",
+        "adlc",
+        "cycle",
+        "risograph",
+        "editorial",
+        "banner"
+      ]
+    },
+    "riso-developer-desk-v1": {
+      "title": "Risograph Developer at Desk",
+      "recipe": "risograph-scene-wide-v1",
+      "status": "approved",
+      "file": "riso-developer-desk-v1.png",
+      "alt": {
+        "en": "A two-color Risograph editorial illustration of a glasses-wearing developer in a #193747 sweater sitting at a #680C2C burgundy desk with a coffee mug and code laptop in front of a clean rectangular window grid.",
+        "ko": "깔끔한 사각 창틀 앞에서 #193747 스웨터를 입은 안경 쓴 개발자가 #680C2C 버건디 책상 위 커피 머그와 코드 노트북 앞에 앉아 있는 2색 리소그래프 에디토리얼 일러스트입니다."
+      },
+      "source": {
+        "en": "Generated with gemini-nano-banana-3 in two-color Risograph editorial style with a rectangular window frame.",
+        "ko": "gemini-nano-banana-3로 사각 창틀 프레임 기반 2색 리소그래프 에디토리얼 스타일 생성"
+      },
+      "rights": {
+        "en": "Approved original character scene for jyje personal projects.",
+        "ko": "jyje 개인 프로젝트용 승인 캐릭터 장면"
+      },
+      "tags": [
+        "persona",
+        "character",
+        "developer",
+        "coding",
+        "laptop",
+        "desk",
+        "risograph",
+        "editorial",
+        "banner"
+      ]
+    },
+    "riso-robot-m01-v1": {
+      "title": "Risograph M01 Companion Robot",
+      "recipe": "risograph-character-card-v1",
+      "status": "approved",
+      "file": "riso-robot-m01-v1.png",
+      "alt": {
+        "en": "A compact, rounded CRT-head M01 companion robot waving with smooth fingerless capsule hands inside a rounded-square #193747 blueprint grid card, displaying a perspective-angled #680C2C >=J mark on its monitor screen.",
+        "ko": "#193747 둥근 사각 블루프린트 그리드 카드 안에서 동글동글한 M01 CRT 로봇이 원근 각도에 맞춘 #680C2C >=J 화면을 띄운 채 무지 캡슐 손으로 인사하는 2색 리소그래프 일러스트입니다."
+      },
+      "source": {
+        "en": "Generated with gemini-nano-banana-3 in two-color Risograph editorial style with a rounded-square blueprint grid frame.",
+        "ko": "gemini-nano-banana-3로 둥근 사각 블루프린트 그리드 기반 2색 리소그래프 에디토리얼 스타일 생성"
+      },
+      "rights": {
+        "en": "Approved original companion robot asset for jyje personal projects.",
+        "ko": "jyje 개인 프로젝트용 승인 컴패니언 로봇 자산"
+      },
+      "tags": [
+        "persona",
+        "character",
+        "robot",
+        "m01",
+        "crt",
+        "companion",
+        "risograph",
+        "editorial",
+        "card"
       ]
     }
   }
